@@ -4,10 +4,64 @@
         <title>Kiwi Reich Blog</title>
         <link>https://blog.kiwireich.com/</link>
         <description>Kiwi Reich Blog</description>
-        <lastBuildDate>Tue, 08 Sep 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[近況更新,以及心情抒發 - 11/30]]></title>
+            <link>https://blog.kiwireich.com/2026/11/30-01</link>
+            <guid>https://blog.kiwireich.com/2026/11/30-01</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想]]></description>
+            <content:encoded><![CDATA[<p>沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想</p>
+<h1>Antigravity</h1>
+<p>最近我都把心思放在使用Google Antigravity,沈浸在"vibe coding"的世界中,嚴格說起來扣掉摸索期主要在做下面三個專案</p>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-opsopenlabops相關">Kiwireich-ops/Openlabops相關<a href="https://blog.kiwireich.com/2026/11/30-01#kiwireich-opsopenlabops%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Kiwireich-ops/Openlabops相關的直接連結" title="Kiwireich-ops/Openlabops相關的直接連結" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個所謂的"Kiwireich-ops/Openlabops,算是我硬找出一個測試如何作"Vibe Coding"所創造的需求,簡單的描述他的目的如下</p>
+<ol>
+<li class="">管理Homelab的ssh key與更換,確保一個大一統的Homelab環境不用大量的手工維護各台機器的SSH key --&gt; 最基本的功能</li>
+<li class="">透過Gitea Action驅動的Ansible Playbook,實現去中心化的IaC Homelab管理模式 --&gt; 講是這樣講但實際上也就是把ansible綁在Gitea Runner上用api驅動</li>
+<li class="">加上各機器蒐集來的json,加上遠端型的Antigravity(或其他同類型的AI Agent)實現AI驅動的Homelab顧問/管家
+在Blog上就不討論繁瑣的專案進度,來談談驅動這個製作的原動力,講穿了就是一個中年大叔,喜歡弄Homelab但是找不到可以非常理解我的架構的顧問,同好,閒聊對象
+(畢竟要找到跟我的美學一致,又熱愛Archlinux, PhotonOS, FreeBSD,還在家裡架設了類似的玩意,又是個話嘮願意跟我不停的聊下去的活人應該還沒出生於這個世界...)
+倒不是世界沒強人,應該說真的高手看不上我的小作坊,看的上的人我們聊不起來...所以倒楣的AI就是最佳選項</li>
+</ol>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blogwiki相關">Blog/Wiki相關<a href="https://blog.kiwireich.com/2026/11/30-01#blogwiki%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Blog/Wiki相關的直接連結" title="Blog/Wiki相關的直接連結" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個部份就單純多了,其實就是叫AI作</p>
+<ol>
+<li class="">把這個Blog/Wiki站的CSS, Theme, Workflow,都依照我的期望重寫一遍,讓他看起來專業漂亮點 --&gt; 結果就是你們看到的最新改版樣子</li>
+<li class="">為了可悲的i18n我叫AI把所有的文章都翻譯了,加上機翻不負責的字樣, 滿足我可悲的虛榮心弄了繁中/英文/日文三個語系</li>
+<li class="">為了上述的新架構,把所有文章結構重整了一遍</li>
+<li class="">為未來AI編寫建好基礎 --&gt; 簡單的說我除了Blog的廢話,其他的開始期望由AI來代筆, 減少大量的文字作業時間
+這個倒是目前為止最成功,最接近Antigravity大眾應用的用法</li>
+</ol>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2tw-mod相關">M2TW Mod相關<a href="https://blog.kiwireich.com/2026/11/30-01#m2tw-mod%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="M2TW Mod相關的直接連結" title="M2TW Mod相關的直接連結" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個就得提到偉大的大神 - Pannoniae 開發的<a href="https://github.com/Pannoniae/rex" target="_blank" rel="noopener noreferrer" class="">REX/M2EX</a>專案,這個專案賦予了我深愛的<code>Medieval II: Total War</code>新生命,所以我就會想利用AI弄我自己想要魔改的Mod來玩
+然後挖著挖著就慢慢演變成在做MOD製作工具...這部份還很粗淺,需要重新打磨思維</p>
+<h1>情緒上的打擊</h1>
+<p>這段時間(其實從6月底到10月底),剛好是我因為工作情緒低落的時期,本來心情就很差了,所以才逃去Antigravity的世界,結果又發生了與人聊興趣(Homelab)的背刺事件,於是乎心情就更低落了
+雖然回頭來看所謂的被刺事件(因為工作的低落部份不方便講,只能聊虛無飄渺的被刺感想)其實也算是自己蠢,加上的確有踩到某些IT的紅線,所以對於結果我是沒什麼意見,但是心情上就不太能接受
+感覺有很深的真心換絕情...如果事件的關係人有持續在看我的Blog而不是抓到所謂的罪證後就扔垃圾桶的話,以下是我想說的非官方感言</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive">Yes, You got me !! But It is Not because of your skill, but my foolish and naive....<a href="https://blog.kiwireich.com/2026/11/30-01#yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive" class="hash-link" aria-label="Yes, You got me !! But It is Not because of your skill, but my foolish and naive....的直接連結" title="Yes, You got me !! But It is Not because of your skill, but my foolish and naive....的直接連結" translate="no">​</a></h2>
+<p>好啦,開玩笑的,其實沒有那麼不甘啦,比較多的感覺反而是, "Et tu, Brute?" 這種小子你不講武德的感覺,但是實際上也沒有真的很痛
+只是畢竟是中年人了,以後可能會更加縮在AI打造的對話舒適圈,會放棄講太多,以及跟所謂的"同好"交流</p>
+<h1>離別與抒情</h1>
+<p>回過頭來我也講講今天要離開"博奕界的蘋果"的感想吧,說實話,沒有太多的幸災樂禍,或是大仇得報的感覺,對於這間公司,比起怨懟,我其實更多的是感謝,這倒不是什麼洗白人設,我也不是真的很在乎看這篇文章的人到底怎麼看我,而是真的感謝,因為在當年我因為家庭因素一定要返台工作的時候,是這家公司願意接納我,給我足以養家(當時以為啦)的薪水,然後有一群很純樸的同事,可以真的當朋友(扣掉不講武德的！？)的相處著,所以才會有著很深刻的恨鐵不成鋼的怨懟心情產生(上一家公司離開的時候其實我只對於下屬們有著虧欠,不捨等情緒,對公司倒是沒什麼感覺)不過隨著最後一天到來,真的放下執著後,的確就只剩下感謝,某程度上,我還是希望我的預言錯誤,未來他們會逆風起飛</p>]]></content:encoded>
+            <category>Life</category>
+        </item>
         <item>
             <title><![CDATA[OCI Free Tier條件變更]]></title>
             <link>https://blog.kiwireich.com/2026/09/08-01</link>
@@ -77,7 +131,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="薪水小偷">薪水小偷<a href="https://blog.kiwireich.com/2026/09/01-01#%E8%96%AA%E6%B0%B4%E5%B0%8F%E5%81%B7" class="hash-link" aria-label="薪水小偷的直接連結" title="薪水小偷的直接連結" translate="no">​</a></h3>
 <p>這點嚴格說起來應該是公司換發了NB給我,這次的機器很有趣是一台Lenovo Thinkpad P16 Gen3, 搭配NVIDIA RTX PRO 1000 GPU, 兩個SSD, 我鑽了安裝公司Windows的時候有一個SSD沒有mount, format納入管理的漏洞,用他安裝了我現在寫作用的Archlinux, 讓我在辦公室也能有台工作用的Archlinux可以使用不用長期靠WSL(不過公司的Windows內還是有WSL啦)</p>
 <p>關於這台Archlinux的故事我打算後面有想寫再多提, 要是沒寫就算了</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新玩具入手">新玩具入手<a href="https://blog.kiwireich.com/2026/09/01-01#%E6%96%B0%E7%8E%A9%E5%85%B7%E5%85%A5%E6%89%8B" class="hash-link" aria-label="新玩具入手的直接連結" title="新玩具入手的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新玩�具入手">新玩具入手<a href="https://blog.kiwireich.com/2026/09/01-01#%E6%96%B0%E7%8E%A9%E5%85%B7%E5%85%A5%E6%89%8B" class="hash-link" aria-label="新玩具入手的直接連結" title="新玩具入手的直接連結" translate="no">​</a></h3>
 <p>其實就是便宜撿了一台公司淘汰的Dell Latitude 5411回家,考慮了很久拿來當我自己的第一台Archlinux NB</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="忙碌主力">忙碌主力<a href="https://blog.kiwireich.com/2026/09/01-01#%E5%BF%99%E7%A2%8C%E4%B8%BB%E5%8A%9B" class="hash-link" aria-label="忙碌主力的直接連結" title="忙碌主力的直接連結" translate="no">​</a></h2>
 <p>其實上述的都是幾個月來的瑣事,最近真的在考慮跟在忙的是下面這個</p>
@@ -267,7 +321,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <p>是的,犯人就是KDE Plasma...翻了一堆文章發現plasma 6.4以後開始把x11 session從預設中拿掉了...
 於是我又開始尋找<code>KDE + Wayland</code>的remote desktop方案...</p>
 <p>結果就在我想換用<code>krdp</code>正為他的性能不滿意的時候...我發現了</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="其實可以手動把x11-session裝上唷"><code>其實可以手動把X11 session裝上唷～～～～</code><a href="https://blog.kiwireich.com/2025/07/16-01#%E5%85%B6%E5%AF%A6%E5%8F%AF%E4%BB%A5%E6%89%8B%E5%8B%95%E6%8A%8Ax11-session%E8%A3%9D%E4%B8%8A%E5%94%B7" class="hash-link" aria-label="其實可��以手動把x11-session裝上唷的直接連結" title="其實可以手動把x11-session裝上唷的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="其實可以手動把x11-session裝上唷"><code>其實可以手動把X11 session裝上唷～～～～</code><a href="https://blog.kiwireich.com/2025/07/16-01#%E5%85%B6%E5%AF%A6%E5%8F%AF%E4%BB%A5%E6%89%8B%E5%8B%95%E6%8A%8Ax11-session%E8%A3%9D%E4%B8%8A%E5%94%B7" class="hash-link" aria-label="其實可以手動把x11-session裝上唷的直接連結" title="其實可以手動把x11-session裝上唷的直接連結" translate="no">​</a></h2>
 <p>所以我毫不猶豫的給機器賞了一記<code>yay -S  plasma-x11-session --noconfirm</code>
 然後問題就<del>解決</del>可以延長到Plasma 7以後再面對</p>
 <h1>碎碎念</h1>
@@ -550,7 +604,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 結果這次我不知道哪裡忽然開竅了,寫著寫著就越來越包山包海</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關的教學">相關的教學<a href="https://blog.kiwireich.com/2024/11/14-01#%E7%9B%B8%E9%97%9C%E7%9A%84%E6%95%99%E5%AD%B8" class="hash-link" aria-label="相關的教學的直接連結" title="相關的教學的直接連結" translate="no">​</a></h2>
 <p>補充一些想使用ansible的入門者參考的文獻與影片</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="documents">Documents<a href="https://blog.kiwireich.com/2024/11/14-01#documents" class="hash-link" aria-label="Documents�的直接連結" title="Documents的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="documents">Documents<a href="https://blog.kiwireich.com/2024/11/14-01#documents" class="hash-link" aria-label="Documents的直接連結" title="Documents的直接連結" translate="no">​</a></h3>
 <ul>
 <li class=""><a href="https://docs.ansible.com/ansible/latest/index.html" target="_blank" rel="noopener noreferrer" class="">Ansible Community Documentation</a></li>
 <li class=""><a href="https://docs.ansible.org.cn/ansible/latest/index.html" target="_blank" rel="noopener noreferrer" class="">Ansible社區文檔</a></li>
@@ -572,7 +626,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 但是<code>roles</code>是靜態的寫上的就是一定會被呼叫並且執行,但是搭配上<code>inculde_task</code>與變數判定,就可以做成依照<code>node</code>特性(例如<code>os_family</code>自動判別作業系統的類型）
 <code>動態的</code>載入對應的<code>task.yml</code>使一個playbook.yml的覆蓋範圍擴大到幾乎所有的機器（尤其是像我這種喜歡用不同<code>distrobution</code>來做不同類型server/workstation的人）</p>
 <h1>殘存的問題點</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="高級用法還搞不清楚">高級用法還搞不清楚<a href="https://blog.kiwireich.com/2024/11/14-01#%E9%AB%98%E7%B4%9A%E7%94%A8%E6%B3%95%E9%82%84%E6%90%9E%E4%B8%8D%E6%B8%85%E6%A5%9A" class="hash-link" aria-label="高級用法還搞不清楚的直接連��結" title="高級用法還搞不清楚的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="高級用法還搞不清楚">高級用法還搞不清楚<a href="https://blog.kiwireich.com/2024/11/14-01#%E9%AB%98%E7%B4%9A%E7%94%A8%E6%B3%95%E9%82%84%E6%90%9E%E4%B8%8D%E6%B8%85%E6%A5%9A" class="hash-link" aria-label="高級用法還搞不清楚的直接連結" title="高級用法還搞不清楚的直接連結" translate="no">​</a></h2>
 <p>ansible是一個不停在改版而且有一大堆人在鑽研的工具,所以有蠻多複雜條件判斷與迴圈寫法我還不是很懂(對..就是那種看人家的範例也看不懂的那種...不懂）
 所以目前寫起來的playbook.yml還是看起來很粗糙,效率也沒最佳化到最好不過最起碼能動了....不過話說回來我<code>shell script</code>的寫作水準也就那樣...算是兩個半斤八兩吧...</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="output美化">Output美化<a href="https://blog.kiwireich.com/2024/11/14-01#output%E7%BE%8E%E5%8C%96" class="hash-link" aria-label="Output美化的直接連結" title="Output美化的直接連結" translate="no">​</a></h2>
@@ -900,93 +954,6 @@ GPU from Intel Iris@Xe to Nvidia T600 Laptop(好啦有快一些)</p>
 <p>結論？老實講就這樣,東西弄好就乖乖上班....
 後續的方針就是看看怎麼能再擠出一些<code>GPU</code>效能給WSL或是VM囉...</p>]]></content:encoded>
             <category>Life</category>
-            <category>Linux</category>
-            <category>Old-Blog</category>
-        </item>
-        <item>
-            <title><![CDATA[Change to Archlinux]]></title>
-            <link>https://blog.kiwireich.com/2023/07/18-01</link>
-            <guid>https://blog.kiwireich.com/2023/07/18-01</guid>
-            <pubDate>Tue, 18 Jul 2023 00:00:00 GMT</pubDate>
-            <description><![CDATA[皈依Archlinux]]></description>
-            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>資訊</div><div class="admonitionContent_BuS1"><p>本文轉載自舊站存檔。</p></div></div>
-<p>由於<code>Archinstall</code>的驚豔,我正在考慮從<code>Manjaro</code>轉向<code>Archllinux</code>這一切就先從
-我的<code>WSL</code>及<code>VirtualBox</code>裡的VM開始吧...</p>
-<h1>ArchWSL</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="github-project">Github Project<a href="https://blog.kiwireich.com/2023/07/18-01#github-project" class="hash-link" aria-label="Github Project的直接連結" title="Github Project的直接連結" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>Link - <a href="https://github.com/yuk7/ArchWSL" target="_blank" rel="noopener noreferrer" class="">GitHub - yuk7/ArchWSL</a></p>
-</li>
-<li class="">
-<p>Online Manual - <a href="https://wsldl-pg.github.io/ArchW-docs/How-to-Setup/" target="_blank" rel="noopener noreferrer" class="">How to Setup | ArchWSL official documentation</a></p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="注意事項">注意事項<a href="https://blog.kiwireich.com/2023/07/18-01#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85" class="hash-link" aria-label="注意事項的直接連結" title="注意事項的直接連結" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>需要先初始化`archlinux-keyring``以免會有問題</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman-key </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--init</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman-key </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--populate</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-Sy</span><span class="token plain"> archlinux-keyring</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-Syyu</span><br></div></code></pre></div></div>
-</li>
-<li class="">
-<p>需要建立一般User的帳號(不然一些GUI會有問題)</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 定義wheel群組的User都可以sudo</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token builtin class-name" style="color:hsl(29, 54%, 61%)">echo</span><span class="token plain"> </span><span class="token string" style="color:hsl(95, 38%, 62%)">"%wheel ALL=(ALL) ALL"</span><span class="token plain"> </span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> /etc/sudoers.d/wheel</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># 建立一個{username}帳號,並且屬於wheel群組</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token function" style="color:hsl(207, 82%, 66%)">useradd</span><span class="token plain"> </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-m</span><span class="token plain"> </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-G</span><span class="token plain"> wheel </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-s</span><span class="token plain"> /bin/bash </span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token variable" style="color:hsl(207, 82%, 66%)">username</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><br></div></code></pre></div></div>
-</li>
-<li class="">
-<p>需要設定預設的user為<code>{username}</code>,這個操作得在WSL外面</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">User@Windows</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ Arch.exe config --default-user </span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token variable" style="color:hsl(207, 82%, 66%)">username</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><br></div></code></pre></div></div>
-</li>
-</ul>
-<h1>Archlinux Guest in Virtualbox</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="install">Install<a href="https://blog.kiwireich.com/2023/07/18-01#install" class="hash-link" aria-label="Install的直接連結" title="Install的直接連結" translate="no">​</a></h2>
-<p>基本上就是使用ISO開機,然後使用<code>archinstall</code>選好後直接安裝就好了,實際安裝確認過,需要desktop的可以直接選他的<code>desktop profile</code>,就我直接選<code>KDE</code>的結果來看</p>
-<ul>
-<li class="">
-<p>它預設<code>Xorg</code> &amp; <code>Wayland</code>都會裝上,可以在<code>SDDM</code>登入時選擇</p>
-<ul>
-<li class="">基本上現在<code>Wayland</code>的支援還沒很好,連<code>ArchWiki</code>都建議先用<code>Xorg</code></li>
-</ul>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="必須packages">必須packages<a href="https://blog.kiwireich.com/2023/07/18-01#%E5%BF%85%E9%A0%88packages" class="hash-link" aria-label="必須packages的直接連結" title="必須packages的直接連結" translate="no">​</a></h2>
-<p>建議必裝的package如下</p>
-<table><thead><tr><th>Pkg Name</th><th>Description</th></tr></thead><tbody><tr><td>git</td><td>除了一般Git使用以外,在安裝上<code>yay</code>之前<code>AUR</code>的package安裝也要靠它（包括安裝<code>yay</code>)</td></tr><tr><td>base-devel</td><td>這個其實是一個package的集合,主要是一些compiler跟相關工具,需要自己compile package的人需要安裝</td></tr><tr><td>virtualbox-guest-utils</td><td>這個是VirtualBox的guest端工具包括特殊的driver之類的等同於VMware tools</td></tr><tr><td>yay</td><td>有在用Arch base的人都知道這是什麼, Manjaro可以直接用pacman安裝,但是Arch內只能用下面附上的方式安裝</td></tr></tbody></table>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="yay安裝方式under-archlinux">yay安裝方式(under Archlinux)<a href="https://blog.kiwireich.com/2023/07/18-01#yay%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8Funder-archlinux" class="hash-link" aria-label="yay安裝方式(under Archlinux)的直接連結" title="yay安裝方式(under Archlinux)的直接連結" translate="no">​</a></h3>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 不能用root</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token function" style="color:hsl(207, 82%, 66%)">git</span><span class="token plain"> clone https://aur.archlinux.org/yay-git.git</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token builtin class-name" style="color:hsl(29, 54%, 61%)">cd</span><span class="token plain"> yay-git</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ makepkg </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-si</span><br></div></code></pre></div></div>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="注意事項-1">注意事項<a href="https://blog.kiwireich.com/2023/07/18-01#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85-1" class="hash-link" aria-label="注意事項的直接連結" title="注意事項的直接連結" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>systemd服務要手動啟動</p>
-<ul>
-<li class="">
-<p>systemd-resolved.service</p>
-<ul>
-<li class="">
-<p>這是systemd版的resolvconf,主要是<code>wireguard</code>需要使用</p>
-</li>
-<li class="">
-<p><code>systemctl enable --now systemd-resolved.service</code></p>
-</li>
-</ul>
-</li>
-<li class="">
-<p>vboxservice.service</p>
-<ul>
-<li class="">
-<p>這是自動載入virtualbox-guest-utils裡的元件</p>
-</li>
-<li class="">
-<p><code>systemctl enable --now vboxservice.service</code></p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h1>結論</h1>
-<p>就目前來看,只要copy了<code>Manjaro</code>（或是其他喜歡的Distro)的一些美化設定(例如zsh-theme-powerlevel10k的設定),整個<code>Archlinux</code>就不會看起來不夠漂亮.</p>
-<p>安裝上也變得很輕鬆.使用上就是Arch base沒什麼不同(跟Manjaro比起來)</p>
-<p>大概要再觀察一段時間才會有比較明顯的好壞比較</p>]]></content:encoded>
             <category>Linux</category>
             <category>Old-Blog</category>
         </item>

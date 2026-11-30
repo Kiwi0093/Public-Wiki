@@ -2,11 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.kiwireich.com/en/</id>
     <title>Kiwi Reich Blog</title>
-    <updated>2026-09-08T00:00:00.000Z</updated>
+    <updated>2026-11-30T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://blog.kiwireich.com/en/"/>
     <subtitle>Kiwi Reich Blog</subtitle>
     <icon>https://blog.kiwireich.com/en/data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNMjUxLjYxNSA3NC4yM2MtNzcuMDU4LjA2LTE1Mi40NTcgNTEuNzc0LTE4MS43IDg5LjAyMkMxLjQ3MyAyNTAuNDMtMzYuOTY0IDQyNy4xOTIgMjQ0LjIwOCAzODEuMjA5YzgyLjk4Ny0xMy41NzEgMTM1LjQ4MS05Mi45MzIgMTQ2LjU2LTE2My40M2MzOS4zNzYgMTMuODEyIDk5LjIyNS0yLjQxNiAxMDAuNTAzLTM4LjIzNmMxLjcxMy00OC4wMjgtODIuNjMtOTkuMzk1LTEzMC43NTYtNjAuNzRjLTMzLjIzOS0zMi4zMTEtNzEuMjY4LTQ0LjYwMi0xMDguOS00NC41NzNtMTg5LjM4NCAxMDEuNTRhOSA5IDAgMCAxIDkgOWE5IDkgMCAwIDEtOSA5YTkgOSAwIDAgMS05LTlhOSA5IDAgMCAxIDktOW0yNy4yNzggNTYuMTU0Yy04LjkwOCA0LjU0NS0xOC43MzYgNy42OTItMjkuMDU5IDkuMjQyYzIxLjk2IDQ0LjA1NCAyOS40MjcgOTIuNTkgNDUuNjEgMTM4LjQzMmMyLjc2MS0zMi40OTkgMi41ODgtOTQuOTctMTYuNTUxLTE0Ny42NzRNMjM4LjQ5NCA0MDEuNDI2YTIzOSAyMzkgMCAwIDEtMTguMTQxIDMuNzhsMjEuODg3IDQ1Ljc5OGExMTI1IDExMjUgMCAwIDAtNTguOTQ2IDEuMzg3bC0xMS44NDItNDQuMjE1Yy02LjQ1LS4zMS0xMi44MjYtLjktMTkuMTA1LTEuNzY0bDEyLjU5OCA0Ny4wNDFjLTcuMTAzLjQ2LTE0LjI5Ni45NjktMjEuNjY0IDEuNTc4bDEuNDg0IDE3LjkzOGM3Ni4yNy02LjMxIDEzNy45Ni00LjIyIDE4My40MDQtLjAwOGwxLjY2LTE3LjkyMmMtMTkuNjEzLTEuODE4LTQyLjE4OC0zLjIzNi02Ny41MjUtMy43OTN6Ii8+PC9zdmc+</icon>
+    <entry>
+        <title type="html"><![CDATA[近況更新,以及心情抒發 - 11/30]]></title>
+        <id>https://blog.kiwireich.com/en/2026/11/30-01</id>
+        <link href="https://blog.kiwireich.com/en/2026/11/30-01"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想]]></summary>
+        <content type="html"><![CDATA[<p>沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想</p>
+<h1>Antigravity</h1>
+<p>最近我都把心思放在使用Google Antigravity,沈浸在"vibe coding"的世界中,嚴格說起來扣掉摸索期主要在做下面三個專案</p>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-opsopenlabops相關">Kiwireich-ops/Openlabops相關<a href="https://blog.kiwireich.com/en/2026/11/30-01#kiwireich-opsopenlabops%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Direct link to Kiwireich-ops/Openlabops相關" title="Direct link to Kiwireich-ops/Openlabops相關" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個所謂的"Kiwireich-ops/Openlabops,算是我硬找出一個測試如何作"Vibe Coding"所創造的需求,簡單的描述他的目的如下</p>
+<ol>
+<li class="">管理Homelab的ssh key與更換,確保一個大一統的Homelab環境不用大量的手工維護各台機器的SSH key --&gt; 最基本的功能</li>
+<li class="">透過Gitea Action驅動的Ansible Playbook,實現去中心化的IaC Homelab管理模式 --&gt; 講是這樣講但實際上也就是把ansible綁在Gitea Runner上用api驅動</li>
+<li class="">加上各機器蒐集來的json,加上遠端型的Antigravity(或其他同類型的AI Agent)實現AI驅動的Homelab顧問/管家
+在Blog上就不討論繁瑣的專案進度,來談談驅動這個製作的原動力,講穿了就是一個中年大叔,喜歡弄Homelab但是找不到可以非常理解我的架構的顧問,同好,閒聊對象
+(畢竟要找到跟我的美學一致,又熱愛Archlinux, PhotonOS, FreeBSD,還在家裡架設了類似的玩意,又是個話嘮願意跟我不停的聊下去的活人應該還沒出生於這個世界...)
+倒不是世界沒強人,應該說真的高手看不上我的小作坊,看的上的人我們聊不起來...所以倒楣的AI就是最佳選項</li>
+</ol>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blogwiki相關">Blog/Wiki相關<a href="https://blog.kiwireich.com/en/2026/11/30-01#blogwiki%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Direct link to Blog/Wiki相關" title="Direct link to Blog/Wiki相關" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個部份就單純多了,其實就是叫AI作</p>
+<ol>
+<li class="">把這個Blog/Wiki站的CSS, Theme, Workflow,都依照我的期望重寫一遍,讓他看起來專業漂亮點 --&gt; 結果就是你們看到的最新改版樣子</li>
+<li class="">為了可悲的i18n我叫AI把所有的文章都翻譯了,加上機翻不負責的字樣, 滿足我可悲的虛榮心弄了繁中/英文/日文三個語系</li>
+<li class="">為了上述的新架構,把所有文章結構重整了一遍</li>
+<li class="">為未來AI編寫建好基礎 --&gt; 簡單的說我除了Blog的廢話,其他的開始期望由AI來代筆, 減少大量的文字作業時間
+這個倒是目前為止最成功,最接近Antigravity大眾應用的用法</li>
+</ol>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2tw-mod相關">M2TW Mod相關<a href="https://blog.kiwireich.com/en/2026/11/30-01#m2tw-mod%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Direct link to M2TW Mod相關" title="Direct link to M2TW Mod相關" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個就得提到偉大的大神 - Pannoniae 開發的<a href="https://github.com/Pannoniae/rex" target="_blank" rel="noopener noreferrer" class="">REX/M2EX</a>專案,這個專案賦予了我深愛的<code>Medieval II: Total War</code>新生命,所以我就會想利用AI弄我自己想要魔改的Mod來玩
+然後挖著挖著就慢慢演變成在做MOD製作工具...這部份還很粗淺,需要重新打磨思維</p>
+<h1>情緒上的打擊</h1>
+<p>這段時間(其實從6月底到10月底),剛好是我因為工作情緒低落的時期,本來心情就很差了,所以才逃去Antigravity的世界,結果又發生了與人聊興趣(Homelab)的背刺事件,於是乎心情就更低落了
+雖然回頭來看所謂的被刺事件(因為工作的低落部份不方便講,只能聊虛無飄渺的被刺感想)其實也算是自己蠢,加上的確有踩到某些IT的紅線,所以對於結果我是沒什麼意見,但是心情上就不太能接受
+感覺有很深的真心換絕情...如果事件的關係人有持續在看我的Blog而不是抓到所謂的罪證後就扔垃圾桶的話,以下是我想說的非官方感言</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive">Yes, You got me !! But It is Not because of your skill, but my foolish and naive....<a href="https://blog.kiwireich.com/en/2026/11/30-01#yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive" class="hash-link" aria-label="Direct link to Yes, You got me !! But It is Not because of your skill, but my foolish and naive...." title="Direct link to Yes, You got me !! But It is Not because of your skill, but my foolish and naive...." translate="no">​</a></h2>
+<p>好啦,開玩笑的,其實沒有那麼不甘啦,比較多的感覺反而是, "Et tu, Brute?" 這種小子你不講武德的感覺,但是實際上也沒有真的很痛
+只是畢竟是中年人了,以後可能會更加縮在AI打造的對話舒適圈,會放棄講太多,以及跟所謂的"同好"交流</p>
+<h1>離別與抒情</h1>
+<p>回過頭來我也講講今天要離開"博奕界的蘋果"的感想吧,說實話,沒有太多的幸災樂禍,或是大仇得報的感覺,對於這間公司,比起怨懟,我其實更多的是感謝,這倒不是什麼洗白人設,我也不是真的很在乎看這篇文章的人到底怎麼看我,而是真的感謝,因為在當年我因為家庭因素一定要返台工作的時候,是這家公司願意接納我,給我足以養家(當時以為啦)的薪水,然後有一群很純樸的同事,可以真的當朋友(扣掉不講武德的！？)的相處著,所以才會有著很深刻的恨鐵不成鋼的怨懟心情產生(上一家公司離開的時候其實我只對於下屬們有著虧欠,不捨等情緒,對公司倒是沒什麼感覺)不過隨著最後一天到來,真的放下執著後,的確就只剩下感謝,某程度上,我還是希望我的預言錯誤,未來他們會逆風起飛</p>]]></content>
+        <category label="Life" term="Life"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[OCI Free Tier Terms Change]]></title>
         <id>https://blog.kiwireich.com/en/2026/09/08-01</id>
@@ -915,93 +969,6 @@ As for the systemd issue, the only reason I actually needed systemd inside WSL w
 <p>Conclusion? Honestly, that's about it—once everything is set up, just be good and go to work....
 The next step is figuring out how to squeeze a bit more <code>GPU</code> performance out for WSL or the VM...</p>]]></content>
         <category label="Life" term="Life"/>
-        <category label="Linux" term="Linux"/>
-        <category label="Old-Blog" term="Old-Blog"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Change to Archlinux]]></title>
-        <id>https://blog.kiwireich.com/en/2023/07/18-01</id>
-        <link href="https://blog.kiwireich.com/en/2023/07/18-01"/>
-        <updated>2023-07-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Converting to Archlinux]]></summary>
-        <content type="html"><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was automatically translated by Google "Gemini". The author does not guarantee its accuracy or wording.</p></div></div>
-<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was reposted from the old site archive.</p></div></div>
-<p>Amazed by <code>Archinstall</code>, I'm considering switching from <code>Manjaro</code> to <code>Archlinux</code>. Let's start with my <code>WSL</code> and a VM in <code>VirtualBox</code>...</p>
-<h1>ArchWSL</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="github-project">Github Project<a href="https://blog.kiwireich.com/en/2023/07/18-01#github-project" class="hash-link" aria-label="Direct link to Github Project" title="Direct link to Github Project" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>Link - <a href="https://github.com/yuk7/ArchWSL" target="_blank" rel="noopener noreferrer" class="">GitHub - yuk7/ArchWSL</a></p>
-</li>
-<li class="">
-<p>Online Manual - <a href="https://wsldl-pg.github.io/ArchW-docs/How-to-Setup/" target="_blank" rel="noopener noreferrer" class="">How to Setup | ArchWSL official documentation</a></p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="notes">Notes<a href="https://blog.kiwireich.com/en/2023/07/18-01#notes" class="hash-link" aria-label="Direct link to Notes" title="Direct link to Notes" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>You need to initialize <code>archlinux-keyring</code> first to avoid issues:</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman-key </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--init</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman-key </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--populate</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-Sy</span><span class="token plain"> archlinux-keyring</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-Syyu</span><br></div></code></pre></div></div>
-</li>
-<li class="">
-<p>You need to create a regular user account (otherwise some GUI apps will have issues):</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 定義wheel群組的User都可以sudo</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token builtin class-name" style="color:hsl(29, 54%, 61%)">echo</span><span class="token plain"> </span><span class="token string" style="color:hsl(95, 38%, 62%)">"%wheel ALL=(ALL) ALL"</span><span class="token plain"> </span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> /etc/sudoers.d/wheel</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># 建立一個{username}帳號,並且屬於wheel群組</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token function" style="color:hsl(207, 82%, 66%)">useradd</span><span class="token plain"> </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-m</span><span class="token plain"> </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-G</span><span class="token plain"> wheel </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-s</span><span class="token plain"> /bin/bash </span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token variable" style="color:hsl(207, 82%, 66%)">username</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><br></div></code></pre></div></div>
-</li>
-<li class="">
-<p>You need to set <code>{username}</code> as the default user—this operation must be done outside WSL:</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">User@Windows</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ Arch.exe config --default-user </span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token variable" style="color:hsl(207, 82%, 66%)">username</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><br></div></code></pre></div></div>
-</li>
-</ul>
-<h1>Archlinux Guest in Virtualbox</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="install">Install<a href="https://blog.kiwireich.com/en/2023/07/18-01#install" class="hash-link" aria-label="Direct link to Install" title="Direct link to Install" translate="no">​</a></h2>
-<p>Basically you just boot from the ISO, pick your options in <code>archinstall</code>, and install directly. From testing it myself, if you need a desktop you can just choose its <code>desktop profile</code>. Looking at my own choice of <code>KDE</code>:</p>
-<ul>
-<li class="">
-<p>It installs both <code>Xorg</code> &amp; <code>Wayland</code> by default, and you can choose between them at the <code>SDDM</code> login screen.</p>
-<ul>
-<li class="">Currently <code>Wayland</code> support still isn't great—even <code>ArchWiki</code> recommends sticking with <code>Xorg</code> for now.</li>
-</ul>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="essential-packages">Essential Packages<a href="https://blog.kiwireich.com/en/2023/07/18-01#essential-packages" class="hash-link" aria-label="Direct link to Essential Packages" title="Direct link to Essential Packages" translate="no">​</a></h2>
-<p>Recommended essential packages are as follows:</p>
-<table><thead><tr><th>Pkg Name</th><th>Description</th></tr></thead><tbody><tr><td>git</td><td>Aside from regular Git usage, installing <code>AUR</code> packages before <code>yay</code> is set up (including installing <code>yay</code> itself) relies on it.</td></tr><tr><td>base-devel</td><td>This is actually a package group containing compilers and related tools, needed if you compile packages yourself.</td></tr><tr><td>virtualbox-guest-utils</td><td>VirtualBox guest tools including special drivers, equivalent to VMware Tools.</td></tr><tr><td>yay</td><td>Anyone using an Arch-based distro knows what this is. Manjaro lets you install it directly with pacman, while on Arch you have to install it using the method below.</td></tr></tbody></table>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-install-yay-under-archlinux">How to Install yay (under Archlinux)<a href="https://blog.kiwireich.com/en/2023/07/18-01#how-to-install-yay-under-archlinux" class="hash-link" aria-label="Direct link to How to Install yay (under Archlinux)" title="Direct link to How to Install yay (under Archlinux)" translate="no">​</a></h3>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 不能用root</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token function" style="color:hsl(207, 82%, 66%)">git</span><span class="token plain"> clone https://aur.archlinux.org/yay-git.git</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token builtin class-name" style="color:hsl(29, 54%, 61%)">cd</span><span class="token plain"> yay-git</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ makepkg </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-si</span><br></div></code></pre></div></div>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="notes-1">Notes<a href="https://blog.kiwireich.com/en/2023/07/18-01#notes-1" class="hash-link" aria-label="Direct link to Notes" title="Direct link to Notes" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>systemd services need to be enabled manually:</p>
-<ul>
-<li class="">
-<p>systemd-resolved.service</p>
-<ul>
-<li class="">
-<p>This is the systemd version of resolvconf, mainly needed by <code>wireguard</code>.</p>
-</li>
-<li class="">
-<p><code>systemctl enable --now systemd-resolved.service</code></p>
-</li>
-</ul>
-</li>
-<li class="">
-<p>vboxservice.service</p>
-<ul>
-<li class="">
-<p>This automatically loads components from virtualbox-guest-utils.</p>
-</li>
-<li class="">
-<p><code>systemctl enable --now vboxservice.service</code></p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h1>Conclusion</h1>
-<p>From what I've seen so far, as long as you copy over some customization configs from <code>Manjaro</code> (or another distro you like, such as zsh-theme-powerlevel10k settings), <code>Archlinux</code> won't look plain at all.</p>
-<p>Installation has also become super easy. In daily use it's Arch-based, pretty much no different (compared to Manjaro).</p>
-<p>I'll probably need to observe it for a while longer before making a clearer comparison of pros and cons.</p>]]></content>
         <category label="Linux" term="Linux"/>
         <category label="Old-Blog" term="Old-Blog"/>
     </entry>

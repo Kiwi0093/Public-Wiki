@@ -2,11 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.kiwireich.com/ja/</id>
     <title>Kiwi Reich Blog</title>
-    <updated>2026-09-08T00:00:00.000Z</updated>
+    <updated>2026-11-30T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://blog.kiwireich.com/ja/"/>
     <subtitle>Kiwi Reich Blog</subtitle>
     <icon>https://blog.kiwireich.com/ja/data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNMjUxLjYxNSA3NC4yM2MtNzcuMDU4LjA2LTE1Mi40NTcgNTEuNzc0LTE4MS43IDg5LjAyMkMxLjQ3MyAyNTAuNDMtMzYuOTY0IDQyNy4xOTIgMjQ0LjIwOCAzODEuMjA5YzgyLjk4Ny0xMy41NzEgMTM1LjQ4MS05Mi45MzIgMTQ2LjU2LTE2My40M2MzOS4zNzYgMTMuODEyIDk5LjIyNS0yLjQxNiAxMDAuNTAzLTM4LjIzNmMxLjcxMy00OC4wMjgtODIuNjMtOTkuMzk1LTEzMC43NTYtNjAuNzRjLTMzLjIzOS0zMi4zMTEtNzEuMjY4LTQ0LjYwMi0xMDguOS00NC41NzNtMTg5LjM4NCAxMDEuNTRhOSA5IDAgMCAxIDkgOWE5IDkgMCAwIDEtOSA5YTkgOSAwIDAgMS05LTlhOSA5IDAgMCAxIDktOW0yNy4yNzggNTYuMTU0Yy04LjkwOCA0LjU0NS0xOC43MzYgNy42OTItMjkuMDU5IDkuMjQyYzIxLjk2IDQ0LjA1NCAyOS40MjcgOTIuNTkgNDUuNjEgMTM4LjQzMmMyLjc2MS0zMi40OTkgMi41ODgtOTQuOTctMTYuNTUxLTE0Ny42NzRNMjM4LjQ5NCA0MDEuNDI2YTIzOSAyMzkgMCAwIDEtMTguMTQxIDMuNzhsMjEuODg3IDQ1Ljc5OGExMTI1IDExMjUgMCAwIDAtNTguOTQ2IDEuMzg3bC0xMS44NDItNDQuMjE1Yy02LjQ1LS4zMS0xMi44MjYtLjktMTkuMTA1LTEuNzY0bDEyLjU5OCA0Ny4wNDFjLTcuMTAzLjQ2LTE0LjI5Ni45NjktMjEuNjY0IDEuNTc4bDEuNDg0IDE3LjkzOGM3Ni4yNy02LjMxIDEzNy45Ni00LjIyIDE4My40MDQtLjAwOGwxLjY2LTE3LjkyMmMtMTkuNjEzLTEuODE4LTQyLjE4OC0zLjIzNi02Ny41MjUtMy43OTN6Ii8+PC9zdmc+</icon>
+    <entry>
+        <title type="html"><![CDATA[近況更新,以及心情抒發 - 11/30]]></title>
+        <id>https://blog.kiwireich.com/ja/2026/11/30-01</id>
+        <link href="https://blog.kiwireich.com/ja/2026/11/30-01"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想]]></summary>
+        <content type="html"><![CDATA[<p>沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想</p>
+<h1>Antigravity</h1>
+<p>最近我都把心思放在使用Google Antigravity,沈浸在"vibe coding"的世界中,嚴格說起來扣掉摸索期主要在做下面三個專案</p>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-opsopenlabops相關">Kiwireich-ops/Openlabops相關<a href="https://blog.kiwireich.com/ja/2026/11/30-01#kiwireich-opsopenlabops%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Kiwireich-ops/Openlabops相關 への直接リンク" title="Kiwireich-ops/Openlabops相關 への直接リンク" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個所謂的"Kiwireich-ops/Openlabops,算是我硬找出一個測試如何作"Vibe Coding"所創造的需求,簡單的描述他的目的如下</p>
+<ol>
+<li class="">管理Homelab的ssh key與更換,確保一個大一統的Homelab環境不用大量的手工維護各台機器的SSH key --&gt; 最基本的功能</li>
+<li class="">透過Gitea Action驅動的Ansible Playbook,實現去中心化的IaC Homelab管理模式 --&gt; 講是這樣講但實際上也就是把ansible綁在Gitea Runner上用api驅動</li>
+<li class="">加上各機器蒐集來的json,加上遠端型的Antigravity(或其他同類型的AI Agent)實現AI驅動的Homelab顧問/管家
+在Blog上就不討論繁瑣的專案進度,來談談驅動這個製作的原動力,講穿了就是一個中年大叔,喜歡弄Homelab但是找不到可以非常理解我的架構的顧問,同好,閒聊對象
+(畢竟要找到跟我的美學一致,又熱愛Archlinux, PhotonOS, FreeBSD,還在家裡架設了類似的玩意,又是個話嘮願意跟我不停的聊下去的活人應該還沒出生於這個世界...)
+倒不是世界沒強人,應該說真的高手看不上我的小作坊,看的上的人我們聊不起來...所以倒楣的AI就是最佳選項</li>
+</ol>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blogwiki相關">Blog/Wiki相關<a href="https://blog.kiwireich.com/ja/2026/11/30-01#blogwiki%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Blog/Wiki相關 への直接リンク" title="Blog/Wiki相關 への直接リンク" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個部份就單純多了,其實就是叫AI作</p>
+<ol>
+<li class="">把這個Blog/Wiki站的CSS, Theme, Workflow,都依照我的期望重寫一遍,讓他看起來專業漂亮點 --&gt; 結果就是你們看到的最新改版樣子</li>
+<li class="">為了可悲的i18n我叫AI把所有的文章都翻譯了,加上機翻不負責的字樣, 滿足我可悲的虛榮心弄了繁中/英文/日文三個語系</li>
+<li class="">為了上述的新架構,把所有文章結構重整了一遍</li>
+<li class="">為未來AI編寫建好基礎 --&gt; 簡單的說我除了Blog的廢話,其他的開始期望由AI來代筆, 減少大量的文字作業時間
+這個倒是目前為止最成功,最接近Antigravity大眾應用的用法</li>
+</ol>
+<ul>
+<li class="">
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2tw-mod相關">M2TW Mod相關<a href="https://blog.kiwireich.com/ja/2026/11/30-01#m2tw-mod%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="M2TW Mod相關 への直接リンク" title="M2TW Mod相關 への直接リンク" translate="no">​</a></h2>
+</li>
+</ul>
+<p>這個就得提到偉大的大神 - Pannoniae 開發的<a href="https://github.com/Pannoniae/rex" target="_blank" rel="noopener noreferrer" class="">REX/M2EX</a>專案,這個專案賦予了我深愛的<code>Medieval II: Total War</code>新生命,所以我就會想利用AI弄我自己想要魔改的Mod來玩
+然後挖著挖著就慢慢演變成在做MOD製作工具...這部份還很粗淺,需要重新打磨思維</p>
+<h1>情緒上的打擊</h1>
+<p>這段時間(其實從6月底到10月底),剛好是我因為工作情緒低落的時期,本來心情就很差了,所以才逃去Antigravity的世界,結果又發生了與人聊興趣(Homelab)的背刺事件,於是乎心情就更低落了
+雖然回頭來看所謂的被刺事件(因為工作的低落部份不方便講,只能聊虛無飄渺的被刺感想)其實也算是自己蠢,加上的確有踩到某些IT的紅線,所以對於結果我是沒什麼意見,但是心情上就不太能接受
+感覺有很深的真心換絕情...如果事件的關係人有持續在看我的Blog而不是抓到所謂的罪證後就扔垃圾桶的話,以下是我想說的非官方感言</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive">Yes, You got me !! But It is Not because of your skill, but my foolish and naive....<a href="https://blog.kiwireich.com/ja/2026/11/30-01#yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive" class="hash-link" aria-label="Yes, You got me !! But It is Not because of your skill, but my foolish and naive.... への直接リンク" title="Yes, You got me !! But It is Not because of your skill, but my foolish and naive.... への直接リンク" translate="no">​</a></h2>
+<p>好啦,開玩笑的,其實沒有那麼不甘啦,比較多的感覺反而是, "Et tu, Brute?" 這種小子你不講武德的感覺,但是實際上也沒有真的很痛
+只是畢竟是中年人了,以後可能會更加縮在AI打造的對話舒適圈,會放棄講太多,以及跟所謂的"同好"交流</p>
+<h1>離別與抒情</h1>
+<p>回過頭來我也講講今天要離開"博奕界的蘋果"的感想吧,說實話,沒有太多的幸災樂禍,或是大仇得報的感覺,對於這間公司,比起怨懟,我其實更多的是感謝,這倒不是什麼洗白人設,我也不是真的很在乎看這篇文章的人到底怎麼看我,而是真的感謝,因為在當年我因為家庭因素一定要返台工作的時候,是這家公司願意接納我,給我足以養家(當時以為啦)的薪水,然後有一群很純樸的同事,可以真的當朋友(扣掉不講武德的！？)的相處著,所以才會有著很深刻的恨鐵不成鋼的怨懟心情產生(上一家公司離開的時候其實我只對於下屬們有著虧欠,不捨等情緒,對公司倒是沒什麼感覺)不過隨著最後一天到來,真的放下執著後,的確就只剩下感謝,某程度上,我還是希望我的預言錯誤,未來他們會逆風起飛</p>]]></content>
+        <category label="Life" term="Life"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[OCI Free Tier 条件変更]]></title>
         <id>https://blog.kiwireich.com/ja/2026/09/08-01</id>
@@ -74,12 +128,12 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="会社関連">会社関連<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E4%BC%9A%E7%A4%BE%E9%96%A2%E9%80%A3" class="hash-link" aria-label="会社関連 への直接リンク" title="会社関連 への直接リンク" translate="no">​</a></h2>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="オフィス政治">オフィス政治<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%94%BF%E6%B2%BB" class="hash-link" aria-label="オフィス政治 への直接リンク" title="オフィス政治 への直接リンク" translate="no">​</a></h3>
 <p>何か書くと思いましたか？？ 答えはノーです。こんな場所で仕事上の情報を漏らすほど愚かではありません。ただ感情的な記録として、この時期の仕事に関してはかなり不愉快な記憶が残っている、という脚注だけ残しておきます。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="給料泥棒">給料泥棒<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E7%B5%A6%E6%96%99%E6%B3%A5%EF%BF%BD%EF%BF%BD%E6%A3%92" class="hash-link" aria-label="給料泥棒 への直接リンク" title="給料泥棒 への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="給料泥棒">給料泥棒<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E7%B5%A6%E6%96%99%E6%B3%A5%E6%A3%92" class="hash-link" aria-label="給料泥棒 への直接リンク" title="給料泥棒 への直接リンク" translate="no">​</a></h3>
 <p>これについて厳密に言うと、会社から新しいノート PC が支給された話です。今回のマシンは面白くて、Lenovo Thinkpad P16 Gen3 に NVIDIA RTX PRO 1000 GPU と SSD を2基搭載した構成でした。会社の Windows をセットアップした際に、SSD の1本がマウントもフォーマットもされず管理対象外になっている抜け穴を突いて、そこに今この執筆にも使っている Arch Linux をインストールしました。おかげで職場でも、ずっと WSL に頼りきりにならず仕事用の Arch Linux 環境を使えるようになりました（もっとも会社の Windows 側にも WSL は入っていますが）。</p>
 <p>この Arch Linux マシンにまつわる話は、気が向いたら後日もっと詳しく書こうと思います。書かなければそれまでということで。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新しいおもちゃを入手">新しいおもちゃを入手<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E6%96%B0%E3%81%97%E3%81%84%E3%81%8A%E3%82%82%E3%81%A1%E3%82%83%E3%82%92%E5%85%A5%E6%89%8B" class="hash-link" aria-label="新しいおもちゃを入手 への直接リンク" title="新しいおもちゃを入手 への直接リンク" translate="no">​</a></h3>
 <p>要するに、会社で廃棄予定だった Dell Latitude 5411 を安く引き取って持ち帰っただけです。いろいろ悩んだ末に、自分専用の最初の Arch Linux ノート PC として使うことにしました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="今一番力を入れていること">今一番力を入れていること<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E4%BB%8A%E4%B8%80%E7%95%AA%E5%8A%9B%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8" class="hash-link" aria-label="今一番力を入れていること への直接リンク" title="今一番力を入れていること への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="今一番力を入れていること">今一番力を入れていること<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E4%BB%8A%E4%B8%80%E7%95%AA%E5%8A%9B%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8" class="hash-link" aria-label="今一番力を入れていること への直接リンク" title="今一番力を入れてい�ること への直接リンク" translate="no">​</a></h2>
 <p>実のところ、上で挙げたのはここ数ヶ月の些末な出来事にすぎず、最近本気で考えながら進めているのは以下の件です。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ホームエンターテインメント環境の再構築">ホームエンターテインメント環境の再構築<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88%E7%92%B0%E5%A2%83%E3%81%AE%E5%86%8D%E6%A7%8B%E7%AF%89" class="hash-link" aria-label="ホームエンターテインメント環境の再構築 への直接リンク" title="ホームエンターテインメント環境の再構築 への直接リンク" translate="no">​</a></h3>
 <p>以前からずっと、自宅のゲーム環境を徹底的に整理し直したいと考えていました。理想は、リビングにストリーミング端末またはある程度の性能で動作する専用機を置き、重めの PC 大作ゲームは書斎の PC で直接プレイするか、リビングへストリーミングして遊べるようにする構成です。そこで手持ちのマシン（どれも古い機種ですが）を棚卸しして再構築することにしました。</p>
@@ -156,7 +210,7 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="字幕関連">字幕関連<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E5%AD%97%E5%B9%95%E9%96%A2%E9%80%A3" class="hash-link" aria-label="字幕関連 への直接リンク" title="字幕関連 への直接リンク" translate="no">​</a></h2>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="経緯">経緯<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E7%B5%8C%E7%B7%AF" class="hash-link" aria-label="経緯 への直接リンク" title="経緯 への直接リンク" translate="no">​</a></h3>
 <p>大した理由ではありませんが、以前使っていた <code>ChineseSubtitle</code> の作者が忙しすぎて開発を放棄してしまったからです...</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="乗り換え先">乗り換え先<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E5%85%88" class="hash-link" aria-label="�乗り換え先 への直接リンク" title="乗り換え先 への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="乗り換え先">乗り換え先<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E5%85%88" class="hash-link" aria-label="乗り換え先 への直接リンク" title="乗り換え先 への直接リンク" translate="no">​</a></h3>
 <p>少し探して <a href="https://www.bazarr.media/" target="_blank" rel="noopener noreferrer" class="">Bazarr</a> に乗り換えました。手順は同じようにシンプルで、docker で動かすだけです。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="使用感">使用感<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E4%BD%BF%E7%94%A8%E6%84%9F" class="hash-link" aria-label="使用感 への直接リンク" title="使用感 への直接リンク" translate="no">​</a></h3>
 <p>Bazarr も基本的には Xrr ファミリーなので、他のマルチメディアシステムと非常によく連携します。ただ、字幕というものは何というか、見つかるものは見つかるし、見つからないものは見つからないので、「得票数の多い方が勝ち、少ない方が負け」と同じく真理ではあるけれど当たり前の話ですね...</p>
@@ -270,7 +324,7 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <p>そう、犯人は KDE Plasma だった……。いろいろ記事を漁ってみると、plasma 6.4 以降からデフォルトで x11 session が外されるようになったらしい……。
 そこで再び <code>KDE + Wayland</code> でのリモートデスクトップ手段を探し始めた。</p>
 <p>ところが、<code>krdp</code> を試そうとしてそのパフォーマンスに不満を感じていた矢先……ある事実に気づいた。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="実は手動で-x11-セッションを入れられるんですよね"><code>実は手動で X11 セッションを入れられるんですよね～～～～</code><a href="https://blog.kiwireich.com/ja/2025/07/16-01#%E5%AE%9F%E3%81%AF%E6%89%8B%E5%8B%95%E3%81%A7-x11-%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%EF%BF%BD%E3%83%B3%E3%82%92%E5%85%A5%E3%82%8C%E3%82%89%E3%82%8C%E3%82%8B%E3%82%93%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD" class="hash-link" aria-label="実は手動で-x11-セッションを入れられるんですよね への直接リンク" title="実は手動で-x11-セッションを入れられるんですよね への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="実は手動で-x11-セッションを入れられるんですよね"><code>実は手動で X11 セッションを入れられるんですよね～～～～</code><a href="https://blog.kiwireich.com/ja/2025/07/16-01#%E5%AE%9F%E3%81%AF%E6%89%8B%E5%8B%95%E3%81%A7-x11-%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%85%A5%E3%82%8C%E3%82%89%E3%82%8C%E3%82%8B%E3%82%93%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD" class="hash-link" aria-label="実は手動で-x11-セッションを入れられるんですよね への直接リンク" title="実は手動で-x11-セッションを入れられるんですよね への直接リンク" translate="no">​</a></h2>
 <p>というわけで、迷わずマシンに <code>yay -S  plasma-x11-session --noconfirm</code> を叩き込んだ。
 これで問題は<del>解決</del> Plasma 7 以降まで先延ばしにできるようになった。</p>
 <h1>独り言</h1>
@@ -468,7 +522,7 @@ Windows のような滑らかさには及ばないのだから……。</p>]]></
 この件が心の中にちょっとした不安の種として残っていたこともあり、<code>Ivon のブログ</code>で Gluetun の紹介記事を見かけたとき、思わず試してみたくなりました。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="実装">実装<a href="https://blog.kiwireich.com/ja/2025/01/03-01#%E5%AE%9F%E8%A3%85" class="hash-link" aria-label="実装 への直接リンク" title="実装 への直接リンク" translate="no">​</a></h2>
 <p>すでに <span style="color:#e06c75"><del><a href="https://kiwi0093.github.io/wiki/wiki/VM&amp;Container/Service%20Container/Home%20Lab/3-auto-chasing-drama/" target="_blank" rel="noopener noreferrer" class="">私の Wiki</a></del></span> <em>(Updated 2026-11-27: <a href="https://blog.kiwireich.com/docs/HomeLab/Docker/Media/ArrStack/w-0060" target="_blank" rel="noopener noreferrer" class="">自動動画視聴・番組追跡 Wiki</a>)</em> の方にアップデートしておいたので、興味がある方は私のやり方を参考にしてみてください。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="感想">感想<a href="https://blog.kiwireich.com/ja/2025/01/03-01#%E6%84%9F%E6%83%B3" class="hash-link" aria-label="感想 への直接リンク" title="感想 ��への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="感想">感想<a href="https://blog.kiwireich.com/ja/2025/01/03-01#%E6%84%9F%E6%83%B3" class="hash-link" aria-label="感想 への直接リンク" title="感想 への直接リンク" translate="no">​</a></h2>
 <p>今のところ動作自体はしていますが、qBittorrent の速度があまり出ないうえに、<code>port forwarding</code> の機能もうまく設定できていません。なので正直、ProtonVPN の有料プランに課金しようか少し迷っています……。
 実際、ProtonVPN のプランと価格（VPN Plus 2年契約で 4.99 USD/month）はかなり魅力的に見えますしね……。</p>
 <h1>V2Ray on Cloudflare</h1>
@@ -484,7 +538,7 @@ Windows のような滑らかさには及ばないのだから……。</p>]]></
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="client">Client<a href="https://blog.kiwireich.com/ja/2025/01/03-01#client" class="hash-link" aria-label="Client への直接リンク" title="Client への直接リンク" translate="no">​</a></h2>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="windows">Windows<a href="https://blog.kiwireich.com/ja/2025/01/03-01#windows" class="hash-link" aria-label="Windows への直接リンク" title="Windows への直接リンク" translate="no">​</a></h3>
 <p>基本的には <code>V2RayN</code> でそのまま使えます。サブスクリプション（グループ）をインポートして更新すれば利用可能です。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="android">Android<a href="https://blog.kiwireich.com/ja/2025/01/03-01#android" class="hash-link" aria-label="Android への直接リンク" title="Android への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="android">Android<a href="https://blog.kiwireich.com/ja/2025/01/03-01#android" class="hash-link" aria-label="Android へ��の直接リンク" title="Android への直接リンク" translate="no">​</a></h3>
 <p>残念ながら <code>V2Rayng</code> はグループ購読機能に対応していないため、代わりに <a href="https://github.com/MetaCubeX/ClashMetaForAndroid" target="_blank" rel="noopener noreferrer" class="">ClashMeta for Android</a> を試しました（<code>Obtainium</code> を使って GitHub から直接インストールしました）。
 詳しい設定方法は……書くのが面倒なので省略します。基本的に <code>V2rayng</code> を使える人なら URL からの設定方法はすぐ分かるはずなので、<code>https://your.domain.or.workers.dev/UUID</code> を URL 欄に入力するだけです……。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ios">iOS<a href="https://blog.kiwireich.com/ja/2025/01/03-01#ios" class="hash-link" aria-label="iOS への直接リンク" title="iOS への直接リンク" translate="no">​</a></h3>
@@ -685,7 +739,7 @@ Updated: 同僚の iOS 端末を借りて <code>singbox</code> アプリを試�
 </li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="iptv">IPTV<a href="https://blog.kiwireich.com/ja/2024/09/05-01#iptv" class="hash-link" aria-label="IPTV への直接リンク" title="IPTV への直接リンク" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="jellyfin">Jellyfin<a href="https://blog.kiwireich.com/ja/2024/09/05-01#jellyfin" class="hash-link" aria-label="Jellyfin への��直接リンク" title="Jellyfin への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="jellyfin">Jellyfin<a href="https://blog.kiwireich.com/ja/2024/09/05-01#jellyfin" class="hash-link" aria-label="Jellyfin への直接リンク" title="Jellyfin への直接リンク" translate="no">​</a></h3>
 <p><code>Emby</code> のライブ TV 機能は有料ロックされているため……ちょうど TubeArchivist の流れで Jellyfin に目をつけました。</p>
 <p>結果として、苦労して IPTV の事前設定をあれこれ済ませたものの（厳密には番組表にまだ問題があったので完了とは言えませんが）、
 最後まで再生できませんでした……（同じリンクを <code>VLC</code> や、さらには Emby の IPTV プラグインで開くと普通にテレビ番組が再生できるのに、
@@ -698,7 +752,7 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
 <li class=""><a href="https://xmltv.host/" target="_blank" rel="noopener noreferrer" class="">XMLTV Source</a></li>
 <li class=""><a href="https://epg.pw/xmltv.html?lang=zh-hant" target="_blank" rel="noopener noreferrer" class="">EPG.PW</a></li>
 </ul>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="emby">Emby<a href="https://blog.kiwireich.com/ja/2024/09/05-01#emby" class="hash-link" aria-label="Emby への直接リンク" title="Emby への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="emby">Emby<a href="https://blog.kiwireich.com/ja/2024/09/05-01#emby" class="hash-link" aria-label="Emby への��直接リンク" title="Emby への直接リンク" translate="no">​</a></h3>
 <p>ライブ TV 自体は有料ですが、無料の <code>IPTV</code> プラグインをインストールすれば、基本的に iptv-org にある有効な m3u リンクを 1 つずつ登録して視聴することはできます……ただ、帯域が足りないのか、画質が 480p しかなく惨憺たるものだったので……やはり諦めた方が賢明でした……。</p>
 <h1>結論 Again....</h1>
 <p>失敗に終わりましたが……まあ時間も潰せたことですし……また今度ほかに掘り下げられそうなネタがないか探してみます……。</p>]]></content>
@@ -850,7 +904,7 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
 <h1>苦戦したポイントまとめ</h1>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas-に-temp-ドライブを追加できない問題">XigmaNAS に Temp ドライブを追加できない問題<a href="https://blog.kiwireich.com/ja/2024/01/30-01#xigmanas-%E3%81%AB-temp-%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C" class="hash-link" aria-label="XigmaNAS に Temp ドライブを追加できない問題 への直接リンク" title="XigmaNAS に Temp ドライブを追加できない問題 への直接リンク" translate="no">​</a></h2>
 <p>原因はよく分かりませんが、どうしても既存の XigmaNAS に Temp 用ドライブを追加できなかったため、最終的には独立した VM をもう 1 台立てて対応ハードウェアを PCI パススルーし、Temp エクスポート専用の XigmaNAS を別途走らせる羽目になりました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-シリーズ-1">Unifi シリーズ<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-1" class="hash-link" aria-label="Unifi シリーズ への直接リンク" title="Unifi シリーズ への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-シ�リーズ-1">Unifi シリーズ<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-1" class="hash-link" aria-label="Unifi シリーズ への直接リンク" title="Unifi シリーズ への直接リンク" translate="no">​</a></h2>
 <p>前述の通り、問題の Unifi-Network-Application がどうしても Docker 上でまともに動かず、さらに Dnsmasq も不調だったため、最終的に VM を 1 台余計に立てることになりました。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wifi-ap-の設置場所ミス">WiFi AP の設置場所ミス<a href="https://blog.kiwireich.com/ja/2024/01/30-01#wifi-ap-%E3%81%AE%E8%A8%AD%E7%BD%AE%E5%A0%B4%E6%89%80%E3%83%9F%E3%82%B9" class="hash-link" aria-label="WiFi AP の設置場所ミス への直接リンク" title="WiFi AP の設置場所ミス への直接リンク" translate="no">​</a></h2>
 <p>内装設計のとき、自分の頭はいったい何かに齧られていたのか、U6 In-Wall の設置場所が悪く、2 つの寝室と 2 つのトイレに背中を向ける形になって電波が弱くなってしまいました……。おかげで U6 Pro を 1 台買い足し、早くも Unifi の無性生殖が始まってしまいました……。</p>
@@ -911,93 +965,6 @@ GPU：Intel Iris@Xe → Nvidia T600 Laptop（まあ多少は速くなりまし�
 <p>結論？正直なところこれだけです。環境を整えたら素直に仕事をするのみ....
 今後の方針としては、どうにかしてもう少し <code>GPU</code> のパフォーマンスを WSL や VM に割り当てられないか試してみるつもりです...</p>]]></content>
         <category label="Life" term="Life"/>
-        <category label="Linux" term="Linux"/>
-        <category label="Old-Blog" term="Old-Blog"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Change to Archlinux]]></title>
-        <id>https://blog.kiwireich.com/ja/2023/07/18-01</id>
-        <link href="https://blog.kiwireich.com/ja/2023/07/18-01"/>
-        <updated>2023-07-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Arch Linux への帰依]]></summary>
-        <content type="html"><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。</p></div></div>
-<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は旧サイトのアーカイブから転載されたものです。</p></div></div>
-<p><code>Archinstall</code> の素晴らしさに感動し、<code>Manjaro</code> から <code>Archlinux</code> へ移行しようかと考え始めています。まずは自分の <code>WSL</code> と <code>VirtualBox</code> 上の VM から試してみることにしました……。</p>
-<h1>ArchWSL</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="github-プロジェクト">GitHub プロジェクト<a href="https://blog.kiwireich.com/ja/2023/07/18-01#github-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88" class="hash-link" aria-label="GitHub プロジェクト への直接リンク" title="GitHub プロジェクト への直接リンク" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>Link - <a href="https://github.com/yuk7/ArchWSL" target="_blank" rel="noopener noreferrer" class="">GitHub - yuk7/ArchWSL</a></p>
-</li>
-<li class="">
-<p>Online Manual - <a href="https://wsldl-pg.github.io/ArchW-docs/How-to-Setup/" target="_blank" rel="noopener noreferrer" class="">How to Setup | ArchWSL official documentation</a></p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="注意事項">注意事項<a href="https://blog.kiwireich.com/ja/2023/07/18-01#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85" class="hash-link" aria-label="注意事項 への直接リンク" title="注意事項 への直接リンク" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>問題が起きないよう、先に <code>archlinux-keyring</code> を初期化しておく必要があります</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman-key </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--init</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman-key </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--populate</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-Sy</span><span class="token plain"> archlinux-keyring</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ pacman </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-Syyu</span><br></div></code></pre></div></div>
-</li>
-<li class="">
-<p>一般ユーザーアカウントを作成する必要があります（そうしないと一部の GUI アプリで問題が発生します）</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 定義wheel群組的User都可以sudo</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token builtin class-name" style="color:hsl(29, 54%, 61%)">echo</span><span class="token plain"> </span><span class="token string" style="color:hsl(95, 38%, 62%)">"%wheel ALL=(ALL) ALL"</span><span class="token plain"> </span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> /etc/sudoers.d/wheel</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># 建立一個{username}帳號,並且屬於wheel群組</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">root@wsl</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token function" style="color:hsl(207, 82%, 66%)">useradd</span><span class="token plain"> </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-m</span><span class="token plain"> </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-G</span><span class="token plain"> wheel </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-s</span><span class="token plain"> /bin/bash </span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token variable" style="color:hsl(207, 82%, 66%)">username</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><br></div></code></pre></div></div>
-</li>
-<li class="">
-<p>デフォルトユーザーを <code>{username}</code> に設定する必要があります。この操作は WSL の外（Windows 側）から行います</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">User@Windows</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ Arch.exe config --default-user </span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token variable" style="color:hsl(207, 82%, 66%)">username</span><span class="token variable punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token variable" style="color:hsl(207, 82%, 66%)">`</span><br></div></code></pre></div></div>
-</li>
-</ul>
-<h1>Archlinux Guest in VirtualBox</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="インストール">インストール<a href="https://blog.kiwireich.com/ja/2023/07/18-01#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB" class="hash-link" aria-label="インストール への直接リンク" title="インストール への直接リンク" translate="no">​</a></h2>
-<p>基本的には ISO から起動し、<code>archinstall</code> で項目を選んでそのままインストールするだけです。実際にインストールして確認したところ、デスクトップ環境が必要な場合は <code>desktop profile</code> を選べばそのまま入ります。私が直接 <code>KDE</code> を選択した結果は以下の通りです。</p>
-<ul>
-<li class="">
-<p>デフォルトで <code>Xorg</code> と <code>Wayland</code> の両方がインストールされ、<code>SDDM</code> のログイン画面で選択できます</p>
-<ul>
-<li class="">今のところ <code>Wayland</code> のサポートはまだ十分とは言えず、<code>ArchWiki</code> でもまずは <code>Xorg</code> を使うことが推奨されています</li>
-</ul>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="必須パッケージ">必須パッケージ<a href="https://blog.kiwireich.com/ja/2023/07/18-01#%E5%BF%85%E9%A0%88%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8" class="hash-link" aria-label="必須パッケージ への直接リンク" title="必須パッケージ への直接リンク" translate="no">​</a></h2>
-<p>インストールを推奨する必須パッケージは以下の通りです。</p>
-<table><thead><tr><th>Pkg Name</th><th>Description</th></tr></thead><tbody><tr><td>git</td><td>通常の Git 利用だけでなく、<code>yay</code> を導入する前に <code>AUR</code> パッケージをインストールする際（<code>yay</code> 自体のビルド含む）にも必要です</td></tr><tr><td>base-devel</td><td>コンパイラや関連ツールのパッケージグループで、自分でパッケージをビルドする人は導入が必要です</td></tr><tr><td>virtualbox-guest-utils</td><td>VirtualBox のゲスト用ツールで、専用ドライバなどを含み VMware Tools に相当するものです</td></tr><tr><td>yay</td><td>Arch ベースを使っている人ならおなじみのツール。Manjaro なら pacman で直接入りますが、Arch では下記の方法で導入する必要があります</td></tr></tbody></table>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="yay-のインストール方法-under-archlinux">yay のインストール方法 (under Archlinux)<a href="https://blog.kiwireich.com/ja/2023/07/18-01#yay-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95-under-archlinux" class="hash-link" aria-label="yay のインストール方法 (under Archlinux) への直接リンク" title="yay のインストール方法 (under Archlinux) への直接リンク" translate="no">​</a></h3>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 不能用root</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token function" style="color:hsl(207, 82%, 66%)">git</span><span class="token plain"> clone https://aur.archlinux.org/yay-git.git</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ </span><span class="token builtin class-name" style="color:hsl(29, 54%, 61%)">cd</span><span class="token plain"> yay-git</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">[</span><span class="token plain">user@archlinux</span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">]</span><span class="token plain">$ makepkg </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-si</span><br></div></code></pre></div></div>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="注意事項-1">注意事項<a href="https://blog.kiwireich.com/ja/2023/07/18-01#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85-1" class="hash-link" aria-label="注意事項 への直接リンク" title="注意事項 への直接リンク" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>systemd サービスを手動で有効化する必要があります</p>
-<ul>
-<li class="">
-<p>systemd-resolved.service</p>
-<ul>
-<li class="">
-<p>systemd 版の resolvconf で、主に <code>wireguard</code> を使用する際に必要となります</p>
-</li>
-<li class="">
-<p><code>systemctl enable --now systemd-resolved.service</code></p>
-</li>
-</ul>
-</li>
-<li class="">
-<p>vboxservice.service</p>
-<ul>
-<li class="">
-<p><code>virtualbox-guest-utils</code> 内のコンポーネントを自動ロードするためのサービスです</p>
-</li>
-<li class="">
-<p><code>systemctl enable --now vboxservice.service</code></p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h1>まとめ</h1>
-<p>今のところ、<code>Manjaro</code>（あるいは好みの他のディストロ）のカスタマイズ設定（たとえば <code>zsh-theme-powerlevel10k</code> の設定など）をコピーしてしまえば、<code>Archlinux</code> でも見栄えが物足りなくなることはありません。</p>
-<p>インストールも非常に手軽になりましたし、使い勝手も（Manjaro と比べて）Arch ベースとして何ら変わりはありません。</p>
-<p>明確なメリット・デメリットの比較については、もう少し使い続けて様子を見てみる必要がありそうです。</p>]]></content>
         <category label="Linux" term="Linux"/>
         <category label="Old-Blog" term="Old-Blog"/>
     </entry>
