@@ -1,7 +1,7 @@
 ---
 slug: /
 title: "Kiwi Wiki へようこそ"
-description: "Kiwi の個人ナレッジベースです。HomeLab インフラ、Dev 開発実践、Games のメモを収録しています。"
+description: "HomeLab インフラ、Dev 開発ノート、Games メモをまとめた Kiwi の個人ナレッジベース。"
 ---
 
 > :::info
@@ -10,11 +10,11 @@ description: "Kiwi の個人ナレッジベースです。HomeLab インフラ�
 
 # Kiwi Wiki へようこそ
 
-> この Wiki は主に自分用の個人メモです。歳をとって頭だけではいろいろ覚えておけなくなり、かといってローカルに置いておくのも不安なのでオンラインに公開することにしました。他の人にとっても役に立つ部分があれば参考にしてみてください。
+> この Wiki は主に自分用の備忘録です。年齢とともに記憶力だけでは追いつかなくなり、ローカルだけに置くのも危険なので公開しています。どなたかの参考になれば幸いです。
 
 ---
 
-### ナレッジベースの 3 大カテゴリ
+### 3 つのメインカテゴリ
 
 <div className="row">
 
@@ -25,14 +25,14 @@ description: "Kiwi の個人ナレッジベースです。HomeLab インフラ�
       </div>
       <div className="card__body" style={{ fontSize: '0.9rem', paddingTop: '0.2rem' }}>
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
-          <li><a href="./HomeLab/Architecture/w-0001"><strong>Architecture（アーキテクチャ概要）</strong></a></li>
-          <li><strong>Linux / FreeBSD / Windows</strong></li>
-          <li><strong>Docker / Network</strong></li>
-          <li><strong>Automation / Tools</strong></li>
+          <li><a href="./HomeLab/Architecture/w-0001"><strong>Architecture（全体構成）</strong></a></li>
+          <li><a href="./HomeLab/Linux/ArchLinux/w-0002"><strong>Linux</strong></a> / <a href="./HomeLab/FreeBSD/System/w-0042"><strong>FreeBSD</strong></a> / <a href="./HomeLab/Windows/w-0105"><strong>Windows</strong></a></li>
+          <li><a href="./HomeLab/Docker/Core/w-0048"><strong>Docker</strong></a> / <a href="./HomeLab/Network/Proxy/w-0076"><strong>Network</strong></a></li>
+          <li><a href="./HomeLab/Automation/KiwireichOps/w-0126"><strong>Automation (kiwireich-ops)</strong></a> / <a href="./HomeLab/Tools/SSH/w-0097"><strong>Tools</strong></a></li>
         </ul>
       </div>
       <div className="card__footer" style={{ borderTop: '1px solid var(--ifm-color-emphasis-100)', padding: '0.8rem 1rem' }}>
-        <small><a href="./HomeLab/Architecture/w-0001">HomeLab アーキテクチャへ →</a></small>
+        <small><a href="./HomeLab/Architecture/w-0001">HomeLab 構成を見る →</a></small>
       </div>
     </div>
   </div>
@@ -40,17 +40,17 @@ description: "Kiwi の個人ナレッジベースです。HomeLab インフラ�
   <div className="col col--4 margin-bottom--lg">
     <div className="card" style={{ height: '100%', border: '1px solid var(--ifm-color-emphasis-200)', borderRadius: '12px' }}>
       <div className="card__header" style={{ paddingBottom: '0.5rem' }}>
-        <h3>💻 Dev</h3>
+        <h3>💻 <a href="./Dev/VibeCoding/Methodology/w-0122">Dev</a></h3>
       </div>
       <div className="card__body" style={{ fontSize: '0.9rem', paddingTop: '0.2rem' }}>
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
-          <li><strong>VibeCoding</strong></li>
-          <li><strong>Python / Tooling</strong></li>
-          <li><strong>プロジェクトマニュアル・開発ログ（DevLog）</strong></li>
+          <li><a href="./Dev/VibeCoding/Methodology/w-0122"><strong>Vibe Coding 実践メモ</strong></a></li>
+          <li><a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops 振り返り</strong></a></li>
+          <li><a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev</strong></a> / <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog & Wiki 改修</strong></a></li>
         </ul>
       </div>
       <div className="card__footer" style={{ borderTop: '1px solid var(--ifm-color-emphasis-100)', padding: '0.8rem 1rem' }}>
-        <small>順次構築中</small>
+        <small><a href="./Dev/VibeCoding/Methodology/w-0122">Dev ノートを見る →</a></small>
       </div>
     </div>
   </div>
@@ -62,13 +62,14 @@ description: "Kiwi の個人ナレッジベースです。HomeLab インフラ�
       </div>
       <div className="card__body" style={{ fontSize: '0.9rem', paddingTop: '0.2rem' }}>
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
+          <li><a href="./Games/PC/M2TW/w-0138"><strong>M2TW (M2EX-Mod-Factory)</strong></a></li>
           <li><a href="./Games/PC/Battletech/w-0107"><strong>PC（Battletech / Pathfinder）</strong></a></li>
           <li><a href="./Games/PS2/BerwickSaga/w-0115"><strong>PS2（Berwick Saga）</strong></a></li>
           <li><a href="./Games/EmuDeck/w-0117"><strong>EmuDeck</strong></a></li>
         </ul>
       </div>
       <div className="card__footer" style={{ borderTop: '1px solid var(--ifm-color-emphasis-100)', padding: '0.8rem 1rem' }}>
-        <small><a href="./Games/PC/Battletech/w-0107">ゲームメモへ →</a></small>
+        <small><a href="./Games/PC/Battletech/w-0107">ゲームノートを見る →</a></small>
       </div>
     </div>
   </div>
@@ -77,4 +78,4 @@ description: "Kiwi の個人ナレッジベースです。HomeLab インフラ�
 
 ---
 
-*最終更新：**Kiwi0093** · Built with Docusaurus.*
+*Last updated by **Kiwi0093** · Built with Docusaurus.*
