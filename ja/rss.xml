@@ -9,57 +9,52 @@
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <item>
-            <title><![CDATA[近況更新,以及心情抒發 - 11/30]]></title>
+            <title><![CDATA[近況報告と心境の吐露 - 11/30]]></title>
             <link>https://blog.kiwireich.com/ja/2026/11/30-01</link>
             <guid>https://blog.kiwireich.com/ja/2026/11/30-01</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想]]></description>
-            <content:encoded><![CDATA[<p>沈寂了一段時間(大約兩個月),今天剛好是我在"博奕界的蘋果"上班的最後一天,所以除了講一下最近這段時間作的事情以外,也順便釋放一點心情上的垃圾/感想</p>
+            <description><![CDATA[この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。]]></description>
+            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。</p></div></div>
+<p>しばらく（約 2 か月）更新が止まっていましたが、今日がちょうど「ギャンブル界の Apple」での最終出社日です。最近取り組んでいたことと、溜まっていた気持ちを少し吐き出しておこうと思います。</p>
 <h1>Antigravity</h1>
-<p>最近我都把心思放在使用Google Antigravity,沈浸在"vibe coding"的世界中,嚴格說起來扣掉摸索期主要在做下面三個專案</p>
+<p>最近は Google Antigravity を使って「Vibe Coding」の世界に没頭していました。試行錯誤の時期を除くと、主に次の 3 つのプロジェクトを進めていました。</p>
 <ul>
 <li class="">
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-opsopenlabops相關">Kiwireich-ops/Openlabops相關<a href="https://blog.kiwireich.com/ja/2026/11/30-01#kiwireich-opsopenlabops%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Kiwireich-ops/Openlabops相關 への直接リンク" title="Kiwireich-ops/Openlabops相關 への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-ops--openlabops-関連">Kiwireich-ops / Openlabops 関連<a href="https://blog.kiwireich.com/ja/2026/11/30-01#kiwireich-ops--openlabops-%E9%96%A2%E9%80%A3" class="hash-link" aria-label="Kiwireich-ops / Openlabops 関連 への直接リンク" title="Kiwireich-ops / Openlabops 関連 への直接リンク" translate="no">​</a></h2>
 </li>
 </ul>
-<p>這個所謂的"Kiwireich-ops/Openlabops,算是我硬找出一個測試如何作"Vibe Coding"所創造的需求,簡單的描述他的目的如下</p>
+<p>この「Kiwireich-ops / Openlabops」は、Vibe Coding を試すために無理やり作ったとも言えるプロジェクトです。目的はシンプルに 3 つ：</p>
 <ol>
-<li class="">管理Homelab的ssh key與更換,確保一個大一統的Homelab環境不用大量的手工維護各台機器的SSH key --&gt; 最基本的功能</li>
-<li class="">透過Gitea Action驅動的Ansible Playbook,實現去中心化的IaC Homelab管理模式 --&gt; 講是這樣講但實際上也就是把ansible綁在Gitea Runner上用api驅動</li>
-<li class="">加上各機器蒐集來的json,加上遠端型的Antigravity(或其他同類型的AI Agent)實現AI驅動的Homelab顧問/管家
-在Blog上就不討論繁瑣的專案進度,來談談驅動這個製作的原動力,講穿了就是一個中年大叔,喜歡弄Homelab但是找不到可以非常理解我的架構的顧問,同好,閒聊對象
-(畢竟要找到跟我的美學一致,又熱愛Archlinux, PhotonOS, FreeBSD,還在家裡架設了類似的玩意,又是個話嘮願意跟我不停的聊下去的活人應該還沒出生於這個世界...)
-倒不是世界沒強人,應該說真的高手看不上我的小作坊,看的上的人我們聊不起來...所以倒楣的AI就是最佳選項</li>
+<li class="">HomeLab 全体の SSH 鍵管理とローテーションを統一し、各マシンでの手作業を減らすこと（最も基本的な機能）。</li>
+<li class="">Gitea Actions 経由で Ansible Playbook を動かし、分散型 IaC の HomeLab 管理を実現すること（実態は Gitea Runner に Ansible を紐づけて API 駆動しているだけですが）。</li>
+<li class="">各ホストから収集した JSON とリモート型 Antigravity（または同等の AI Agent）を組み合わせ、AI 駆動の HomeLab コンサルタント／執事を作ること。</li>
 </ol>
+<p>細かい進捗は省いて本音の動機を言うと、要するに「Arch Linux、Photon OS、FreeBSD を愛し、同じような HomeLab を組んでいて、延々と語り合える話し相手」が見つからない中年のおじさんが、仕方なく AI を相手にしたという話です。</p>
 <ul>
 <li class="">
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blogwiki相關">Blog/Wiki相關<a href="https://blog.kiwireich.com/ja/2026/11/30-01#blogwiki%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="Blog/Wiki相關 への直接リンク" title="Blog/Wiki相關 への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blog--wiki-関連">Blog / Wiki 関連<a href="https://blog.kiwireich.com/ja/2026/11/30-01#blog--wiki-%E9%96%A2%E9%80%A3" class="hash-link" aria-label="Blog / Wiki 関連 への直接リンク" title="Blog / Wiki 関連 への直接リンク" translate="no">​</a></h2>
 </li>
 </ul>
-<p>這個部份就單純多了,其實就是叫AI作</p>
+<p>こちらはもっと単純で、AI に以下をやらせました：</p>
 <ol>
-<li class="">把這個Blog/Wiki站的CSS, Theme, Workflow,都依照我的期望重寫一遍,讓他看起來專業漂亮點 --&gt; 結果就是你們看到的最新改版樣子</li>
-<li class="">為了可悲的i18n我叫AI把所有的文章都翻譯了,加上機翻不負責的字樣, 滿足我可悲的虛榮心弄了繁中/英文/日文三個語系</li>
-<li class="">為了上述的新架構,把所有文章結構重整了一遍</li>
-<li class="">為未來AI編寫建好基礎 --&gt; 簡單的說我除了Blog的廢話,其他的開始期望由AI來代筆, 減少大量的文字作業時間
-這個倒是目前為止最成功,最接近Antigravity大眾應用的用法</li>
+<li class="">この Blog/Wiki サイトの CSS、Theme、Workflow を好みに合わせて書き直し、見栄えを良くすること（今の新しいデザインです）。</li>
+<li class="">つまらない見栄のために全記事を繁中／英語／日本語へ翻訳（自動翻訳の免責文付き）すること。</li>
+<li class="">新構成に合わせて記事構造をすべて整理し直すこと。</li>
+<li class="">今後の AI 執筆基盤を整えること（Blog の雑記以外は AI に下書きを任せて作業時間を減らす）。</li>
 </ol>
+<p>今のところ、これが一番成功していて実用的な Antigravity の使い方になっています。</p>
 <ul>
 <li class="">
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2tw-mod相關">M2TW Mod相關<a href="https://blog.kiwireich.com/ja/2026/11/30-01#m2tw-mod%E7%9B%B8%E9%97%9C" class="hash-link" aria-label="M2TW Mod相關 への直接リンク" title="M2TW Mod相關 への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2tw-mod-関連">M2TW Mod 関連<a href="https://blog.kiwireich.com/ja/2026/11/30-01#m2tw-mod-%E9%96%A2%E9%80%A3" class="hash-link" aria-label="M2TW Mod 関連 への直接リンク" title="M2TW Mod 関連 への直接リンク" translate="no">​</a></h2>
 </li>
 </ul>
-<p>這個就得提到偉大的大神 - Pannoniae 開發的<a href="https://github.com/Pannoniae/rex" target="_blank" rel="noopener noreferrer" class="">REX/M2EX</a>專案,這個專案賦予了我深愛的<code>Medieval II: Total War</code>新生命,所以我就會想利用AI弄我自己想要魔改的Mod來玩
-然後挖著挖著就慢慢演變成在做MOD製作工具...這部份還很粗淺,需要重新打磨思維</p>
-<h1>情緒上的打擊</h1>
-<p>這段時間(其實從6月底到10月底),剛好是我因為工作情緒低落的時期,本來心情就很差了,所以才逃去Antigravity的世界,結果又發生了與人聊興趣(Homelab)的背刺事件,於是乎心情就更低落了
-雖然回頭來看所謂的被刺事件(因為工作的低落部份不方便講,只能聊虛無飄渺的被刺感想)其實也算是自己蠢,加上的確有踩到某些IT的紅線,所以對於結果我是沒什麼意見,但是心情上就不太能接受
-感覺有很深的真心換絕情...如果事件的關係人有持續在看我的Blog而不是抓到所謂的罪證後就扔垃圾桶的話,以下是我想說的非官方感言</p>
+<p>偉大な Pannoniae 氏が開発した <a href="https://github.com/Pannoniae/rex" target="_blank" rel="noopener noreferrer" class="">REX/M2EX</a> プロジェクトのおかげで、大好きな『Medieval II: Total War』に新たな命が吹き込まれました。そこで AI を使って自分好みの魔改造 Mod を作ろうと掘り進めた結果、いつの間にか Mod 制作ツールチェーン自体を作ることになってしまいました。この部分はまだ粗削りなので、設計の練り直しが必要です。</p>
+<h1>精神的な打撃</h1>
+<p>6 月末から 10 月末にかけて仕事で落ち込んでおり、現実逃避で Antigravity に潜っていたところ、さらに趣味（HomeLab）の話をしていた相手からの裏切り事件が重なりました。振り返れば自分自身の迂闊さや IT のレッドラインを踏んだ面もあったので結果自体に異論はありませんが、やはり心境としては「真心に冷や水を浴びせられた」ような苦さがありました。もし関係者がまだこのブログを見ているなら一言だけ：</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive">Yes, You got me !! But It is Not because of your skill, but my foolish and naive....<a href="https://blog.kiwireich.com/ja/2026/11/30-01#yes-you-got-me--but-it-is-not-because-of-your-skill-but-my-foolish-and-naive" class="hash-link" aria-label="Yes, You got me !! But It is Not because of your skill, but my foolish and naive.... への直接リンク" title="Yes, You got me !! But It is Not because of your skill, but my foolish and naive.... への直接リンク" translate="no">​</a></h2>
-<p>好啦,開玩笑的,其實沒有那麼不甘啦,比較多的感覺反而是, "Et tu, Brute?" 這種小子你不講武德的感覺,但是實際上也沒有真的很痛
-只是畢竟是中年人了,以後可能會更加縮在AI打造的對話舒適圈,會放棄講太多,以及跟所謂的"同好"交流</p>
-<h1>離別與抒情</h1>
-<p>回過頭來我也講講今天要離開"博奕界的蘋果"的感想吧,說實話,沒有太多的幸災樂禍,或是大仇得報的感覺,對於這間公司,比起怨懟,我其實更多的是感謝,這倒不是什麼洗白人設,我也不是真的很在乎看這篇文章的人到底怎麼看我,而是真的感謝,因為在當年我因為家庭因素一定要返台工作的時候,是這家公司願意接納我,給我足以養家(當時以為啦)的薪水,然後有一群很純樸的同事,可以真的當朋友(扣掉不講武德的！？)的相處著,所以才會有著很深刻的恨鐵不成鋼的怨懟心情產生(上一家公司離開的時候其實我只對於下屬們有著虧欠,不捨等情緒,對公司倒是沒什麼感覺)不過隨著最後一天到來,真的放下執著後,的確就只剩下感謝,某程度上,我還是希望我的預言錯誤,未來他們會逆風起飛</p>]]></content:encoded>
+<p>まあ冗談です。そこまでの未練はなく、ただ「ブルータス、お前もか」という武士道に反するやり方への違和感だけですね。いい歳の中年なので、これからは AI との対話という安全圏にもっと引きこもって、いわゆる「同好の士」との深い交流は控えようと思います。</p>
+<h1>別れと感謝</h1>
+<p>「ギャンブル界の Apple」を去る最終日を迎えて、正直なところざまあみろといった感情はなく、あるのは感謝だけです。家族の事情で台湾に戻らざるを得なかったとき、この会社が受け入れて家族を養える給与をくれ、素朴で本当に友人と呼べる同僚たち（裏切り者を除く！？）にも恵まれました。だからこそ「もっと良くなれるはずなのに」という歯がゆさから不満も生まれましたが、最終日を迎えて執着を手放すと、残るのは感謝ばかりです。ある意味で、私の悲観的な予想が外れて、これから逆風の中でも飛躍してくれることを願っています。</p>]]></content:encoded>
             <category>Life</category>
         </item>
         <item>
@@ -621,7 +616,7 @@ Updated: 同僚の iOS 端末を借りて <code>singbox</code> アプリを試�
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="youtube-チュートリアル動画">YouTube チュートリアル動画<a href="https://blog.kiwireich.com/ja/2024/11/14-01#youtube-%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E5%8B%95%E7%94%BB" class="hash-link" aria-label="YouTube チュートリアル動画 への直接リンク" title="YouTube チュートリアル動画 への直接リンク" translate="no">​</a></h2>
 <p><a href="https://www.youtube.com/playlist?list=PLT98CRl2KxKEUHie1m24-wkyHpEsa4Y70" target="_blank" rel="noopener noreferrer" title="Playlist - Getting started with Ansible" class=""><img decoding="async" loading="lazy" src="http://img.youtube.com/vi/3RiVKs8GHYQ/0.jpg" alt="Getting Started with Ansible - Learn Linux TV" class="img_ev3q"></a></p>
 <p>Learn Linux TV の Jay は役に立つ Linux 解説動画をたくさん出しています（基本的には比較的基礎的な内容ですが）。Ansible 以外にも他のテーマの動画を漁ってみる価値があります。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="以前のつまずきポイント">以前のつまずきポイント<a href="https://blog.kiwireich.com/ja/2024/11/14-01#%E4%BB%A5%E5%89%8D%E3%81%AE%E3%81%A4%E3%81%BE%E3%81%9A%E3%81%8D%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88" class="hash-link" aria-label="以前のつまずきポイント への直接リンク" title="以前のつまずきポイント への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="以前のつまずきポイント">以前のつまずきポイント<a href="https://blog.kiwireich.com/ja/2024/11/14-01#%E4%BB%A5%E5%89%8D%E3%81%AE%E3%81%A4%E3%81%BE%E3%81%9A%E3%81%8D%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88" class="hash-link" aria-label="以�前のつまずきポイント への直接リンク" title="以前のつまずきポイント への直接リンク" translate="no">​</a></h2>
 <p>私が以前 Ansible を使っていた時は、主に以下の 2 点でつまずいていました。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="変数ループの使い方">変数・ループの使い方<a href="https://blog.kiwireich.com/ja/2024/11/14-01#%E5%A4%89%E6%95%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9" class="hash-link" aria-label="変数・ループの使い方 への直接リンク" title="変数・ループの使い方 への直接リンク" translate="no">​</a></h3>
 <p>Ansible のループ機能は基本的に変数とセットになっており、<code>"{{  }}"</code> という Jinja2 の変数フォーマットを定義できなければループも使えません。
@@ -753,7 +748,7 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
 <li class=""><a href="https://xmltv.host/" target="_blank" rel="noopener noreferrer" class="">XMLTV Source</a></li>
 <li class=""><a href="https://epg.pw/xmltv.html?lang=zh-hant" target="_blank" rel="noopener noreferrer" class="">EPG.PW</a></li>
 </ul>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="emby">Emby<a href="https://blog.kiwireich.com/ja/2024/09/05-01#emby" class="hash-link" aria-label="Emby への��直接リンク" title="Emby への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="emby">Emby<a href="https://blog.kiwireich.com/ja/2024/09/05-01#emby" class="hash-link" aria-label="Emby への直接リンク" title="Emby への直接リンク" translate="no">​</a></h3>
 <p>ライブ TV 自体は有料ですが、無料の <code>IPTV</code> プラグインをインストールすれば、基本的に iptv-org にある有効な m3u リンクを 1 つずつ登録して視聴することはできます……ただ、帯域が足りないのか、画質が 480p しかなく惨憺たるものだったので……やはり諦めた方が賢明でした……。</p>
 <h1>結論 Again....</h1>
 <p>失敗に終わりましたが……まあ時間も潰せたことですし……また今度ほかに掘り下げられそうなネタがないか探してみます……。</p>]]></content:encoded>
@@ -905,7 +900,7 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
 <h1>苦戦したポイントまとめ</h1>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas-に-temp-ドライブを追加できない問題">XigmaNAS に Temp ドライブを追加できない問題<a href="https://blog.kiwireich.com/ja/2024/01/30-01#xigmanas-%E3%81%AB-temp-%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C" class="hash-link" aria-label="XigmaNAS に Temp ドライブを追加できない問題 への直接リンク" title="XigmaNAS に Temp ドライブを追加できない問題 への直接リンク" translate="no">​</a></h2>
 <p>原因はよく分かりませんが、どうしても既存の XigmaNAS に Temp 用ドライブを追加できなかったため、最終的には独立した VM をもう 1 台立てて対応ハードウェアを PCI パススルーし、Temp エクスポート専用の XigmaNAS を別途走らせる羽目になりました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-シ�リーズ-1">Unifi シリーズ<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-1" class="hash-link" aria-label="Unifi シリーズ への直接リンク" title="Unifi シリーズ への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-シリ�ーズ-1">Unifi シリーズ<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-1" class="hash-link" aria-label="Unifi シリーズ への直接リンク" title="Unifi シリーズ への直接リンク" translate="no">​</a></h2>
 <p>前述の通り、問題の Unifi-Network-Application がどうしても Docker 上でまともに動かず、さらに Dnsmasq も不調だったため、最終的に VM を 1 台余計に立てることになりました。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wifi-ap-の設置場所ミス">WiFi AP の設置場所ミス<a href="https://blog.kiwireich.com/ja/2024/01/30-01#wifi-ap-%E3%81%AE%E8%A8%AD%E7%BD%AE%E5%A0%B4%E6%89%80%E3%83%9F%E3%82%B9" class="hash-link" aria-label="WiFi AP の設置場所ミス への直接リンク" title="WiFi AP の設置場所ミス への直接リンク" translate="no">​</a></h2>
 <p>内装設計のとき、自分の頭はいったい何かに齧られていたのか、U6 In-Wall の設置場所が悪く、2 つの寝室と 2 つのトイレに背中を向ける形になって電波が弱くなってしまいました……。おかげで U6 Pro を 1 台買い足し、早くも Unifi の無性生殖が始まってしまいました……。</p>
