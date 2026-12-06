@@ -17,6 +17,9 @@
 
 ## 2. Repo 職責邊界與禁止事項
 
+- **用語與操作對象約定（「Wiki」= `Private-Vault/`）**：
+  - 使用者提及「Wiki」或要求檢查、更新、新增文章內容時，一律指 **`Private-Vault/`**（`00_Publish/`、`10_Drafts/` 等），而非 `Public-Wiki`。
+  - **`Public-Wiki` 僅在需要調整 Docusaurus 的 layout、CSS（`src/css/`、`src/theme/`、`src/pages/`、`docusaurus.config.js`）或 workflow（`.github/workflows/`、`fix-mdx.py`）時才允許修改**；任何文章內容調整皆不得在 `Public-Wiki` 進行。
 - **`Public-Wiki` 的唯一職責（網站編譯引擎）**：
   - Docusaurus 核心設定：`docusaurus.config.js`、`sidebars.js`、`package.json`、`package-lock.json`
   - 客製化外觀與主題元件：`src/css/`、`src/theme/`、`src/pages/`
