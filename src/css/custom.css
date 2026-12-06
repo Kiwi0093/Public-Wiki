@@ -1,8 +1,8 @@
 /* ============================================================
-   CORE FONT: Noto Sans Mono & 程式碼區塊防歪設定
+   CORE FONT: 微軟正黑體 / Noto Sans TC (內文) + Noto Sans Mono (程式碼)
    ============================================================ */
 :root {
-  --ifm-font-family-base: 'Noto Sans Mono', 'Sarasa Mono TC', monospace;
+  --ifm-font-family-base: 'Microsoft JhengHei', '微軟正黑體', 'PingFang TC', 'Noto Sans TC', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --ifm-font-family-monospace: 'Noto Sans Mono', 'Sarasa Mono TC', monospace;
 }
 
