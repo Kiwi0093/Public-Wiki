@@ -4,10 +4,41 @@
         <title>Kiwi Reich Blog</title>
         <link>https://blog.kiwireich.com/en/</link>
         <description>Kiwi Reich Blog</description>
-        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[A Happy December?]]></title>
+            <link>https://blog.kiwireich.com/en/2026/12/15-01</link>
+            <guid>https://blog.kiwireich.com/en/2026/12/15-01</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Adjusting to life after starting a new job: more breathing room on the morning commute, a sudden iced Americano habit, and using Antigravity to push Kiwireich-ops, M2EX-Mod-Factory, and Blog/Wiki semi-automation forward.]]></description>
+            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was automatically translated by Google "Gemini". The author does not guarantee its accuracy or wording.</p></div></div>
+<p>Since I don't want to talk much about the new job itself, there's no workplace gossip in this post—just some notes on lifestyle adjustments and my current state of mind.</p>
+<h1>New Daily Routine</h1>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="commute-breathing-room">Commute Breathing Room<a href="https://blog.kiwireich.com/en/2026/12/15-01#commute-breathing-room" class="hash-link" aria-label="Direct link to Commute Breathing Room" title="Direct link to Commute Breathing Room" translate="no">​</a></h2>
+<p>If there's one thing that changed the most in my daily routine, it's having way more breathing room in the morning. Before, I had to rush to the parking lot around 8:00 AM and clock in on the way to work. Now, I leisurely stroll to the bus stop around 8:20 AM and take the 8:45 AM bus, swaying all the way to the area near the office.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="diet">Diet<a href="https://blog.kiwireich.com/en/2026/12/15-01#diet" class="hash-link" aria-label="Direct link to Diet" title="Direct link to Diet" translate="no">​</a></h2>
+<p>I'm someone who doesn't like coffee—that hasn't changed even after switching jobs. Yet, and here's the big "BUT," I now grab an extra-large iced Americano from 7-Eleven every single morning...</p>
+<p>Honestly, I don't even know why. I originally just wanted to do 16:8 intermittent fasting and stick to tea, but somehow I started drinking coffee, and now I only buy a cup of coffee in the morning. Maybe, subconsciously, I'm just trying to blend in with the pretentious Tier 1 big-tech crowd—walking into the office with a coffee in hand looks pretty high-status, right?!</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ai-addiction">AI Addiction<a href="https://blog.kiwireich.com/en/2026/12/15-01#ai-addiction" class="hash-link" aria-label="Direct link to AI Addiction" title="Direct link to AI Addiction" translate="no">​</a></h2>
+<p>This one probably has nothing to do with the new job—I'm just flat-out addicted to Antigravity... AI really is the ultimate digital <del>aphrodisiac</del> narcotic. Right now, I'm using Antigravity in three places at once:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-ops">Kiwireich-ops<a href="https://blog.kiwireich.com/en/2026/12/15-01#kiwireich-ops" class="hash-link" aria-label="Direct link to Kiwireich-ops" title="Direct link to Kiwireich-ops" translate="no">​</a></h3>
+<p>To some extent, I've half-given up on being the nice guy maintaining "openlabops," but as for my actual management tool "kiwireich-ops," I'm steadily pushing it in an AI-powered direction.</p>
+<p>Just yesterday while waiting for the bus, I finished tuning the token and SSH key rotation mechanism and updated it to <code>1.0.6</code>, and several HomeLab integrations are still moving forward. As for openlabops—nobody views or clones it anyway, so I'll just leave it there and sync whatever gets distilled out of my setup later.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-mod-factory">M2EX-Mod-Factory<a href="https://blog.kiwireich.com/en/2026/12/15-01#m2ex-mod-factory" class="hash-link" aria-label="Direct link to M2EX-Mod-Factory" title="Direct link to M2EX-Mod-Factory" translate="no">​</a></h3>
+<p>This one is actually starting to feel rewarding. For a 20-year-old game to keep me this invested, the only way to describe it is <del>still a MILF</del> aging like fine wine...</p>
+<p>Right now I've paused stacking new features. Last night I successfully stitched 15 historical mods together, and this <code>1.0</code> build actually looks like it runs. Next, I'll focus on core content like units and buildings, then tweak the corresponding UI, and after that add the feature scripts and their UIs piece by piece.</p>
+<p>Come to think of it, going through all this trouble just to play my ideal mod is pretty exhausting.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="blogwiki-semi-automation">Blog/Wiki Semi-Automation<a href="https://blog.kiwireich.com/en/2026/12/15-01#blogwiki-semi-automation" class="hash-link" aria-label="Direct link to Blog/Wiki Semi-Automation" title="Direct link to Blog/Wiki Semi-Automation" translate="no">​</a></h3>
+<p>This is the most successful one so far—currently still "winning"~~ (a word picked up from some Tier 1 big tech company??)</p>
+<p>That said, because the new company doesn't give much flexibility, writing blog posts seems to eat heavily into my after-work hours... Hopefully WFH will take up a larger share of my total working hours in the future so I can multitask a bit from home.</p>
+<hr>
+<p>Writing directly in GitHub's web editor is really a hassle... Obsidian is still much better.</p>]]></content:encoded>
+            <category>Life</category>
+            <category>AI</category>
+        </item>
         <item>
             <title><![CDATA[Life Update & Some Thoughts - 11/30]]></title>
             <link>https://blog.kiwireich.com/en/2026/11/30-01</link>
@@ -911,59 +942,6 @@ Since my kid seems to love eating pasta, I'll probably spend some time figuring 
 <h1>Conclusion</h1>
 <p>Living in a new home is wonderful, though the moving process itself is not... Getting new servers and redesigning the architecture is fun(?), whereas emergency-rescuing dying hardware and migrating mountains of data is definitely not...</p>
 <p>I'll update the wiki with the detailed config changes later on.</p>]]></content:encoded>
-            <category>Life</category>
-            <category>Linux</category>
-            <category>Old-Blog</category>
-        </item>
-        <item>
-            <title><![CDATA[Fight! New Working NB]]></title>
-            <link>https://blog.kiwireich.com/en/2023/07/27-01</link>
-            <guid>https://blog.kiwireich.com/en/2023/07/27-01</guid>
-            <pubDate>Thu, 27 Jul 2023 00:00:00 GMT</pubDate>
-            <description><![CDATA[New toy, and the company paid for it]]></description>
-            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was automatically translated by Google "Gemini". The author does not guarantee its accuracy or wording.</p></div></div>
-<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was migrated from the old blog archive.</p></div></div>
-<p>Due to <ruby><font color="lightblue"><del>unknown reasons</del></font><rp>(</rp><rt><font color="red">an 80% chance my kids did it</font></rt><rp>)</rp></ruby>, the screen on my company-issued laptop completely died,
-leaving me living with an external monitor only for quite a while...</p>
-<p>With the help of our <ruby><font color="lightblue"><del>partner-in-crime</del></font><rp>(</rp><rt><font color="red">kind-hearted</font></rt><rp>)</rp></ruby> IT guy, I got another laptop replacement..</p>
-<p>Naturally, I had to do some <ruby><font color="lightblue"><del>Fine Tune</del></font><rp>(</rp><rt><font color="red">illegal modification</font></rt><rp>)</rp></ruby>..</p>
-<h1>Machine Introduction</h1>
-<p>I guess I got lucky this time—not only is this batch not <ruby><font color="lightblue"><del>Lenovo</del></font><rp>(</rp><rt><font color="red">the evil CCP brand</font></rt><rp>)</rp></ruby>, it was originally meant for an ME, so they gave me a <code>Dell Precision 3561</code>.</p>
-<p>It turned out to be a blessing in disguise with an overall spec bump:
-CPU from 11th gen i5 to 11th gen i7 (okay, I know both are CPUs from several generations ago)
-RAM from 16GB to 32GB (this actually makes a real difference... since I like running all sorts of random stuff)
-GPU from Intel Iris@Xe to Nvidia T600 Laptop (alright, a bit faster)</p>
-<h1>Machine Setup</h1>
-<p>Basically this is still a company laptop, so I can't modify it too drastically (though the kind IT guy did give me Admin privileges so I could do some tuning first).</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="basic">Basic<a href="https://blog.kiwireich.com/en/2023/07/27-01#basic" class="hash-link" aria-label="Direct link to Basic" title="Direct link to Basic" translate="no">​</a></h2>
-<p>Since it's a company machine, it naturally runs <code>Windows 11 pro</code>.
-When I got it, the company's work software was already pre-installed (what? You thought my job only needed a browser? How could that be, I still need Office too!), so I just used <code>Winget</code> to install the following:</p>
-<ul>
-<li class="">
-<p>Open-shell - Okay, this isn't the most important thing, I just hate the post-<code>Win10</code> Start menu so I installed it.</p>
-</li>
-<li class="">
-<p>VirtualBox - This is actually one of the core pieces; with vbox I can pretty much do my own thing.</p>
-</li>
-<li class="">
-<p>WSL - This is also quite important, though I ran into some issues this time.</p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vitrualbox">VitrualBox<a href="https://blog.kiwireich.com/en/2023/07/27-01#vitrualbox" class="hash-link" aria-label="Direct link to VitrualBox" title="Direct link to VitrualBox" translate="no">​</a></h2>
-<p>This is really simple—just installing Arch Linux inside a VM...</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wsl">WSL<a href="https://blog.kiwireich.com/en/2023/07/27-01#wsl" class="hash-link" aria-label="Direct link to WSL" title="Direct link to WSL" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="dilemma">Dilemma<a href="https://blog.kiwireich.com/en/2023/07/27-01#dilemma" class="hash-link" aria-label="Direct link to Dilemma" title="Direct link to Dilemma" translate="no">​</a></h3>
-<p>This Windows installation is super weird—I actually couldn't install the new version of WSL from anywhere... it kept throwing <code>error code  0x80070490</code>.
-Running <code>wsl --update</code> just told me element not found....
-The price of that is... WSL Distros can't properly use <code>systemd</code> (which is absurd, since one of Windows 11's selling points is built-in <code>systemd</code> support in the new WSL).</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="workaround-and-result">Workaround and Result<a href="https://blog.kiwireich.com/en/2023/07/27-01#workaround-and-result" class="hash-link" aria-label="Direct link to Workaround and Result" title="Direct link to Workaround and Result" translate="no">​</a></h3>
-<p>I basically switched to <a href="https://github.com/sileshn/ArchWSL2" target="_blank" rel="noopener noreferrer" class="">ArchWSL2 from Sileshn</a> because that version is actively maintained...
-As for the systemd issue, the only reason I actually needed systemd inside WSL was for <code>systemd-resolved.service</code> for <code>Wireguard</code>, so switching <code>resolvconf</code> to <code>oopenresolv</code> solved it.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="little-discovery">Little Discovery<a href="https://blog.kiwireich.com/en/2023/07/27-01#little-discovery" class="hash-link" aria-label="Direct link to Little Discovery" title="Direct link to Little Discovery" translate="no">​</a></h3>
-<p>I really love the default customized zsh theme in <code>Manjaro KDE</code>. Previously I always copied the customization files directly from <code>/usr/share/zsh/</code>, until I recently discovered that <code>AUR</code> actually has <code>manjaro-zsh-config</code>. After installing it, you just need to make sure <code>~/.zshrc</code> has the right contents. The only minor downside is that its console color is <code>Manjaro green</code> instead of <code>Arch blue</code>.</p>
-<h1>Conclusion and Future Plans</h1>
-<p>Conclusion? Honestly, that's about it—once everything is set up, just be good and go to work....
-The next step is figuring out how to squeeze a bit more <code>GPU</code> performance out for WSL or the VM...</p>]]></content:encoded>
             <category>Life</category>
             <category>Linux</category>
             <category>Old-Blog</category>

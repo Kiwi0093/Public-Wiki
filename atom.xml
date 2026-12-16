@@ -2,11 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.kiwireich.com/</id>
     <title>Kiwi Reich Blog</title>
-    <updated>2026-11-30T00:00:00.000Z</updated>
+    <updated>2026-12-15T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://blog.kiwireich.com/"/>
     <subtitle>Kiwi Reich Blog</subtitle>
     <icon>https://blog.kiwireich.com/data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNMjUxLjYxNSA3NC4yM2MtNzcuMDU4LjA2LTE1Mi40NTcgNTEuNzc0LTE4MS43IDg5LjAyMkMxLjQ3MyAyNTAuNDMtMzYuOTY0IDQyNy4xOTIgMjQ0LjIwOCAzODEuMjA5YzgyLjk4Ny0xMy41NzEgMTM1LjQ4MS05Mi45MzIgMTQ2LjU2LTE2My40M2MzOS4zNzYgMTMuODEyIDk5LjIyNS0yLjQxNiAxMDAuNTAzLTM4LjIzNmMxLjcxMy00OC4wMjgtODIuNjMtOTkuMzk1LTEzMC43NTYtNjAuNzRjLTMzLjIzOS0zMi4zMTEtNzEuMjY4LTQ0LjYwMi0xMDguOS00NC41NzNtMTg5LjM4NCAxMDEuNTRhOSA5IDAgMCAxIDkgOWE5IDkgMCAwIDEtOSA5YTkgOSAwIDAgMS05LTlhOSA5IDAgMCAxIDktOW0yNy4yNzggNTYuMTU0Yy04LjkwOCA0LjU0NS0xOC43MzYgNy42OTItMjkuMDU5IDkuMjQyYzIxLjk2IDQ0LjA1NCAyOS40MjcgOTIuNTkgNDUuNjEgMTM4LjQzMmMyLjc2MS0zMi40OTkgMi41ODgtOTQuOTctMTYuNTUxLTE0Ny42NzRNMjM4LjQ5NCA0MDEuNDI2YTIzOSAyMzkgMCAwIDEtMTguMTQxIDMuNzhsMjEuODg3IDQ1Ljc5OGExMTI1IDExMjUgMCAwIDAtNTguOTQ2IDEuMzg3bC0xMS44NDItNDQuMjE1Yy02LjQ1LS4zMS0xMi44MjYtLjktMTkuMTA1LTEuNzY0bDEyLjU5OCA0Ny4wNDFjLTcuMTAzLjQ2LTE0LjI5Ni45NjktMjEuNjY0IDEuNTc4bDEuNDg0IDE3LjkzOGM3Ni4yNy02LjMxIDEzNy45Ni00LjIyIDE4My40MDQtLjAwOGwxLjY2LTE3LjkyMmMtMTkuNjEzLTEuODE4LTQyLjE4OC0zLjIzNi02Ny41MjUtMy43OTN6Ii8+PC9zdmc+</icon>
+    <entry>
+        <title type="html"><![CDATA[愉快的 12 月？]]></title>
+        <id>https://blog.kiwireich.com/2026/12/15-01</id>
+        <link href="https://blog.kiwireich.com/2026/12/15-01"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[換了新工作後的生活步調調整：從通勤裕度、莫名染上的冰美式習慣，到同時用 Antigravity 推進 Kiwireich-ops、M2EX-Mod-Factory 與 Blog/Wiki 半自動化的近況隨筆。]]></summary>
+        <content type="html"><![CDATA[<p>由於我不想多講新工作的事情，所以這篇沒有工作相關的八卦，大概就是聊聊最近的一些生活調整跟心境吧。</p>
+<h1>新生活模式</h1>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="時間裕度">時間裕度<a href="https://blog.kiwireich.com/2026/12/15-01#%E6%99%82%E9%96%93%E8%A3%95%E5%BA%A6" class="hash-link" aria-label="時間裕度的直接連結" title="時間裕度的直接連結" translate="no">​</a></h2>
+<p>要說生活模式變更最多的，應該是出門的時間變得更有裕度了。以前 8:00 AM 左右就要快步趕到停車場、路上打個卡再去上班；現在則是慢悠悠地 8:20 左右散步去公車站，搭 8:45 左右的公車一路晃晃晃到公司附近。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="飲食">飲食<a href="https://blog.kiwireich.com/2026/12/15-01#%E9%A3%B2%E9%A3%9F" class="hash-link" aria-label="飲食的直接連結" title="飲食的直接連結" translate="no">​</a></h2>
+<p>我是個不喜歡喝咖啡的人，這點其實換了工作也一樣。但是——就是這個「BUT」——現在的我每天早上都會來杯 7-11 的特大冰美式……</p>
+<p>其實我也不知道為什麼，本來只是想執行 168 斷食，喝茶就好了，不知怎麼著就開始喝起咖啡，然後更進一步變成現在早上也只買一杯咖啡。也許，下意識裡我就是想對齊一下裝逼的 Tier 1 大廠員工，上班的時候手拿一杯咖啡看起來逼格滿滿！？</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ai-成癮">AI 成癮<a href="https://blog.kiwireich.com/2026/12/15-01#ai-%E6%88%90%E7%99%AE" class="hash-link" aria-label="AI 成癮的直接連結" title="AI 成癮的直接連結" translate="no">​</a></h2>
+<p>這個應該跟新工作沒關係，單純就是我 Antigravity 用上癮了……AI 真的是最棒的電子<del>春藥</del>麻藥。現在我同時把 Antigravity 用在三個地方：</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwireich-ops">Kiwireich-ops<a href="https://blog.kiwireich.com/2026/12/15-01#kiwireich-ops" class="hash-link" aria-label="Kiwireich-ops的直接連結" title="Kiwireich-ops的直接連結" translate="no">​</a></h3>
+<p>其實某種程度上，我已經半放棄當好人的「openlabops」了，但作為實際管理工具的「kiwireich-ops」，我可是持續在往 AI-powered 的方向推進中。</p>
+<p>昨天等公車的時候才把 Token、SSH Key 的輪換機制調整好，更新到 <code>1.0.6</code> 版了，後續的幾個 HomeLab 整合也在持續進行。至於 openlabops 呢——反正也沒人 view、沒人 clone，就先擺著，之後有 distill 出來的東西再一併更新囉。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-mod-factory">M2EX-Mod-Factory<a href="https://blog.kiwireich.com/2026/12/15-01#m2ex-mod-factory" class="hash-link" aria-label="M2EX-Mod-Factory的直接連結" title="M2EX-Mod-Factory的直接連結" translate="no">​</a></h3>
+<p>這個就真的是開始慢慢有成就感了。作為一款 20 年前的遊戲還能讓我這麼投入，只能用<del>風韻猶存</del>寶刀未老來形容……</p>
+<p>目前我暫停了新功能的堆疊，昨晚成功把 15 個歷史 Mod 縫合在一起，而這個 <code>1.0</code> 版本看起來已經會動了。所以後面應該會先集中在兵種與建築這些基礎內容，接著調整對應的 UI，之後再一塊一塊把功能 Script 以及對應的 UI 加進來。</p>
+<p>仔細想想，為了玩個理想中的 Mod，還真累。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="blogwiki-半自動化">Blog/Wiki 半自動化<a href="https://blog.kiwireich.com/2026/12/15-01#blogwiki-%E5%8D%8A%E8%87%AA%E5%8B%95%E5%8C%96" class="hash-link" aria-label="Blog/Wiki 半自動化的直接連結" title="Blog/Wiki 半自動化的直接連結" translate="no">​</a></h3>
+<p>這個是最成功的，目前持續 winning~~（被某 Tier 1 大公司影響的用字？？）</p>
+<p>不過因為新公司的自由度不高，寫 Blog 這件事似乎蠻壓縮我下班後的時間……希望未來 WFH 在總工時裡的佔比能高一些，這樣在家裡就可以順便分心作業了。</p>
+<hr>
+<p>用 GitHub 網頁版編寫真的蠻麻煩的……還是 Obsidian 好用點。</p>]]></content>
+        <category label="Life" term="Life"/>
+        <category label="AI" term="AI"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[近況更新,以及心情抒發 - 11/30]]></title>
         <id>https://blog.kiwireich.com/2026/11/30-01</id>
@@ -130,7 +160,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="薪水小偷">薪水小偷<a href="https://blog.kiwireich.com/2026/09/01-01#%E8%96%AA%E6%B0%B4%E5%B0%8F%E5%81%B7" class="hash-link" aria-label="薪水小偷的直接連結" title="薪水小偷的直接連結" translate="no">​</a></h3>
 <p>這點嚴格說起來應該是公司換發了NB給我,這次的機器很有趣是一台Lenovo Thinkpad P16 Gen3, 搭配NVIDIA RTX PRO 1000 GPU, 兩個SSD, 我鑽了安裝公司Windows的時候有一個SSD沒有mount, format納入管理的漏洞,用他安裝了我現在寫作用的Archlinux, 讓我在辦公室也能有台工作用的Archlinux可以使用不用長期靠WSL(不過公司的Windows內還是有WSL啦)</p>
 <p>關於這台Archlinux的故事我打算後面有想寫再多提, 要是沒寫就算了</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新玩�具入手">新玩具入手<a href="https://blog.kiwireich.com/2026/09/01-01#%E6%96%B0%E7%8E%A9%E5%85%B7%E5%85%A5%E6%89%8B" class="hash-link" aria-label="新玩具入手的直接連結" title="新玩具入手的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新玩具入手">新玩具入手<a href="https://blog.kiwireich.com/2026/09/01-01#%E6%96%B0%E7%8E%A9%E5%85%B7%E5%85%A5%E6%89%8B" class="hash-link" aria-label="新玩具入手的直接連結" title="新玩具入手的直接連結" translate="no">​</a></h3>
 <p>其實就是便宜撿了一台公司淘汰的Dell Latitude 5411回家,考慮了很久拿來當我自己的第一台Archlinux NB</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="忙碌主力">忙碌主力<a href="https://blog.kiwireich.com/2026/09/01-01#%E5%BF%99%E7%A2%8C%E4%B8%BB%E5%8A%9B" class="hash-link" aria-label="忙碌主力的直接連結" title="忙碌主力的直接連結" translate="no">​</a></h2>
 <p>其實上述的都是幾個月來的瑣事,最近真的在考慮跟在忙的是下面這個</p>
@@ -396,7 +426,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="轉檔epub">轉檔<code>epub</code><a href="https://blog.kiwireich.com/2025/04/08-01#%E8%BD%89%E6%AA%94epub" class="hash-link" aria-label="轉檔epub的直接連結" title="轉檔epub的直接連結" translate="no">​</a></h2>
 <p>因為我都是用<code>kindle</code>在看書的,所以我會強制把txt轉成epub後保存起來,加上我現在大多數都在企鵝環境下工作,所以轉換用的程式自然就是企鵝可以用的
 你說為什麼不用網頁轉檔？主要是中式爽文的文字太多,網路上免費的轉檔網頁轉不了,而我又只想當免費仔..</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="txt2epub"><del>txt2epub</del><a href="https://blog.kiwireich.com/2025/04/08-01#txt2epub" class="hash-link" aria-label="txt2epub的直接連結" title="txt2epub的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="txt2epub"><del>txt2epub</del><a href="https://blog.kiwireich.com/2025/04/08-01#txt2epub" class="hash-link" aria-label="txt2epub的直接連結" title="txt2epub��的直接連結" translate="no">​</a></h3>
 <p><del><a href="https://github.com/kevinboone/txt2epub" target="_blank" rel="noopener noreferrer" class="">txt2epub github</a> - 有很多個同名的,我選了可以用<code>yay</code>安裝的這個,其他的基本上都是用<code>pip</code>安裝
 我在<code>Archlinux</code>下直接<code>yay -S txt2epub</code>就好了...</del></p>
 <p>~~基本語法</p>
@@ -441,7 +471,7 @@ Amazon官方的<a href="https://www.amazon.com/sendtokindle" target="_blank" rel
 <p>去年年底,我終於決定把客廳的電視補上,因為我實在受不了全家人擠在我的書房一起盯著一台32"寸的螢幕看電影....
 再三考慮下買了這台86"的便宜電視</p>
 <p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/000001_1737016623.webp" alt="" class="img_ev3q"></p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tv-box">TV BOX<a href="https://blog.kiwireich.com/2025/02/26-01#tv-box" class="hash-link" aria-label="TV BOX的直接連結" title="TV BOX的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tv-box">TV BOX<a href="https://blog.kiwireich.com/2025/02/26-01#tv-box" class="hash-link" aria-label="TV BOX的直接連結" title="TV BOX��的直接連結" translate="no">​</a></h2>
 <p>過了一陣子使用電視內建的Google TV後,發現我有分離字幕的影片很容易出現字幕不同步等問題,所以內心的野獸又忍不住了買了現時號稱最強效能的TV BOX - <code>Nvidia Shield TV Pro 2019</code>
 是的,雖然是2019年的東西但是居然還是目前效能最好的..真不知道是當初性能過剩還是其他家使用的硬體太摳門..</p>
 <img src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/000001_1739785749.webp" alt="" style="width:640px;height:auto">
@@ -453,7 +483,7 @@ Amazon官方的<a href="https://www.amazon.com/sendtokindle" target="_blank" rel
 <li class="">Gaming stream - 因為我沒用<code>Geforce Now</code>所以沒辦法給與評論但是我有使用<code>moonlight</code>串流過我的steam遊戲(Ace Combat 7)看起來還行而且他連結藍牙把手很順暢</li>
 </ul>
 <p>下一步大概就是開始在android不亂搞的前提下逐步改裝成娛樂中心的一部分(除了現在有用的emby以外,可能會透過moonlight把遊戲功能串流出來...或是另外跑類似什麼模擬器合集類的東西)</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gaming-server考慮中">Gaming Server(考慮中)<a href="https://blog.kiwireich.com/2025/02/26-01#gaming-server%E8%80%83%E6%85%AE%E4%B8%AD" class="hash-link" aria-label="Gaming Server(考慮中)的直接連結" title="Gaming Server(考慮中)的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gaming-server��考慮中">Gaming Server(考慮中)<a href="https://blog.kiwireich.com/2025/02/26-01#gaming-server%E8%80%83%E6%85%AE%E4%B8%AD" class="hash-link" aria-label="Gaming Server(考慮中)的直接連結" title="Gaming Server(考慮中)的直接連結" translate="no">​</a></h2>
 <p>最近我一直陷入<code>To be or Not to be</code>的狀態...
 起因是我其實真的想要的是弄一台有獨立GPU的NB來跑Linux的host(因為我現在除了用Steam deck的desktop mode以外就沒有實體的linux terminal可以用)而我其實是想要弄台企鵝來當daily drive（可作業用的玩具)
 考慮到單獨去買台新的NB似乎效益沒有弄台新的Gaming Server把現在擔任此角色的電競NB空出來改裝來的好,所以我就一頭栽進survey desktop的狀態
@@ -601,7 +631,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <p>Ansible是RedHat開發的一個自動化工具,透過python跟ssh,實現了一台<code>control machine</code> rules them all
 之前我也不是沒有試著用過,但是當時的我只覺得ansible是個又慢又複雜又難懂的東西....所以就稍微弄了點入門的就放棄了
 結果這次我不知道哪裡忽然開竅了,寫著寫著就越來越包山包海</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關的教學">相關的教學<a href="https://blog.kiwireich.com/2024/11/14-01#%E7%9B%B8%E9%97%9C%E7%9A%84%E6%95%99%E5%AD%B8" class="hash-link" aria-label="相關的教學的直接連結" title="相關的教學的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關的教學">相關的教學<a href="https://blog.kiwireich.com/2024/11/14-01#%E7%9B%B8%E9%97%9C%E7%9A%84%E6%95%99%E5%AD%B8" class="hash-link" aria-label="相關的教學的直接連結" title="相關的教學的直接�連結" translate="no">​</a></h2>
 <p>補充一些想使用ansible的入門者參考的文獻與影片</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="documents">Documents<a href="https://blog.kiwireich.com/2024/11/14-01#documents" class="hash-link" aria-label="Documents的直接連結" title="Documents的直接連結" translate="no">​</a></h3>
 <ul>
@@ -716,7 +746,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-plugin-for-metadata">TubeArchivist-Plugin for metadata<a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-plugin-for-metadata" class="hash-link" aria-label="TubeArchivist-Plugin for metadata的直接連結" title="TubeArchivist-Plugin for metadata的直接連結" translate="no">​</a></h2>
 <p>雖然Tubearchivist抓下來的已經是影片檔,但是檔名是依Youtube ID建立的,根本不是給人看得metadata
 所以就會有人開發把youtube metadata弄下來轉到<code>emby/jellyfin</code>上讓人看到的是正確的東西的Plugin</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-emby"><a href="https://github.com/xinmans/tubearchivist-emby" target="_blank" rel="noopener noreferrer" class="">TubeArchivist-emby</a><a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-emby" class="hash-link" aria-label="tubearchivist-emby的直接連結" title="tubearchivist-emby的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-emby"><a href="https://github.com/xinmans/tubearchivist-emby" target="_blank" rel="noopener noreferrer" class="">TubeArchivist-emby</a><a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-emby" class="hash-link" aria-label="tubearchivist-emby的直接連結" title="tubearchivist-emby��的直接連結" translate="no">​</a></h3>
 <p>因為<code>emby</code>沒有做成plugin的形式,所以得外掛一個Python的service去轉,基本上我弄了一個早上都沒成功,我又不想去debug python code...所以就打上放棄的印章</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-jf-plugin"><a href="https://github.com/tubearchivist/tubearchivist-jf-plugin" target="_blank" rel="noopener noreferrer" class="">TubeArchivist-JF-Plugin</a><a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-jf-plugin" class="hash-link" aria-label="tubearchivist-jf-plugin的直接連結" title="tubearchivist-jf-plugin的直接連結" translate="no">​</a></h3>
 <p>為了可以動,我還去裝了<code>jellyfin</code>結果很成功...眉角就是</p>
@@ -734,7 +764,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <p>結論上來說,在我好不容易搞定IPTV一堆前置設定(嚴格說起來也不算搞定,因為最終我的節目表還是有問題)
 最後還是不能撥放...(同樣的連結我用<code>VLC</code>, 甚至Emby的IPTV Plugin都可以撥放電視節目
 但是Jellyfin就是error不能撥...所以我也放棄了..連同弄好的TA一起消滅</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xetve">Xetve<a href="https://blog.kiwireich.com/2024/09/05-01#xetve" class="hash-link" aria-label="Xetve的直接連結" title="Xetve的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xetve">Xetve<a href="https://blog.kiwireich.com/2024/09/05-01#xetve" class="hash-link" aria-label="Xetve的直接連結" title="Xetve的直接連�結" translate="no">​</a></h3>
 <p>這是一個IPTV用的Tuner跟Guide聚合工具,不過我到最後還是沒搞懂...</p>
 <h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關網頁">相關網頁<a href="https://blog.kiwireich.com/2024/09/05-01#%E7%9B%B8%E9%97%9C%E7%B6%B2%E9%A0%81" class="hash-link" aria-label="相關網頁的直接連結" title="相關網頁的直接連結" translate="no">​</a></h4>
 <ul>
@@ -900,58 +930,6 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <h1>結論</h1>
 <p>住在新家是個很高興的事情,但是過程中的搬家卻不是....使用新的Server及變更架構是很高興(?)的事情,但是硬體爆掉得緊急救援以及大量資料搬遷卻不是....</p>
 <p>一些詳細的設定變更部份我會再update到wiki裡面去</p>]]></content>
-        <category label="Life" term="Life"/>
-        <category label="Linux" term="Linux"/>
-        <category label="Old-Blog" term="Old-Blog"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fight! New Working NB]]></title>
-        <id>https://blog.kiwireich.com/2023/07/27-01</id>
-        <link href="https://blog.kiwireich.com/2023/07/27-01"/>
-        <updated>2023-07-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[新的玩具,而且是公司出錢的]]></summary>
-        <content type="html"><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>資訊</div><div class="admonitionContent_BuS1"><p>本文轉載自舊站存檔。</p></div></div>
-<p>由於<ruby><font color="lightblue"><del>不知名原因</del></font><rp>(</rp><rt><font color="red">高達八成是我家小孩幹的</font></rt><rp>)</rp></ruby>我的公司配給NB的螢幕整個死透
-讓我過了一段只能外接的日子...</p>
-<p>在敝司<ruby><font color="lightblue"><del>狼狽為奸</del></font><rp>(</rp><rt><font color="red">心地善良</font></rt><rp>)</rp></ruby>的IT大大的協助下,我又換了一台NB..</p>
-<p>想當然爾,我就得來<ruby><font color="lightblue"><del>Fine Tune</del></font><rp>(</rp><rt><font color="red">違法改造</font></rt><rp>)</rp></ruby>..</p>
-<h1>機器介紹</h1>
-<p>這次算是我運氣好,更換的這批不僅不是<ruby><font color="lightblue"><del>Lenovo</del></font><rp>(</rp><rt><font color="red">萬惡的阿共牌</font></rt><rp>)</rp></ruby>還是原來預計要給ME的機器,所以給了我一台<code>Dell Precision 3561</code></p>
-<p>我算是因禍得福整個Spec UP
-CPU from 11th gen i5 to 11 gen i7(好啦我知道都是好幾個世代前的cpu了)
-RAM from 16GB to 32GB(這個就真的有差..畢竟我喜歡跑一堆亂七八糟的)
-GPU from Intel Iris@Xe to Nvidia T600 Laptop(好啦有快一些)</p>
-<h1>機器整理</h1>
-<p>基本上這台機器還是公司的NB所以不能亂改的太嚴重,(不過好心的IT還是有給我Admin的權限可以先做Tuning)</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="basic">Basic<a href="https://blog.kiwireich.com/2023/07/27-01#basic" class="hash-link" aria-label="Basic的直接連結" title="Basic的直接連結" translate="no">​</a></h2>
-<p>因為是公司的機器所以基本上就是<code>Windows 11 pro</code>
-所以拿到的時候是已經預裝了公司工作用的軟體(什麼？你說我的工作不是只要一個Browser就可以了？怎麼可能,我還是會需要用到Office的唷),所以我就只需要用<code>Winget</code>裝一下以下幾個</p>
-<ul>
-<li class="">
-<p>Open-shell - 好啦這個其實不是最重要的,單純只是我不喜歡<code>Win10</code>後的選單所以才裝的</p>
-</li>
-<li class="">
-<p>VirtualBox - 這個其實是核心之一,有vbox就可以很大程度上做自己了</p>
-</li>
-<li class="">
-<p>WSL - 這個其實也很重要不過這次有些問題</p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vitrualbox">VitrualBox<a href="https://blog.kiwireich.com/2023/07/27-01#vitrualbox" class="hash-link" aria-label="VitrualBox的直接連結" title="VitrualBox的直接連結" translate="no">​</a></h2>
-<p>其實這個很單純就是VM內再裝個Archlinux而已...</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wsl">WSL<a href="https://blog.kiwireich.com/2023/07/27-01#wsl" class="hash-link" aria-label="WSL的直接連結" title="WSL的直接連結" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="困境">困境<a href="https://blog.kiwireich.com/2023/07/27-01#%E5%9B%B0%E5%A2%83" class="hash-link" aria-label="困境的直接連結" title="困境的直接連結" translate="no">​</a></h3>
-<p>這台Windows很奇怪,我其實是沒辦法從任何地方安裝新版的WSL...都會跑出 <code>error code  0x80070490</code>
-用<code>wsl --update</code>則是會跟我說找不到元素....
-代價就是..WSL Distro沒辦法正常使用<code>systemd</code>(這個很傻眼,因為Windows11的其中一個賣點就是新版的WSL有內建<code>systemd</code>的功能)</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="對策與結果">對策與結果<a href="https://blog.kiwireich.com/2023/07/27-01#%E5%B0%8D%E7%AD%96%E8%88%87%E7%B5%90%E6%9E%9C" class="hash-link" aria-label="對策與結果的直接連結" title="對策與結果的直接連結" translate="no">​</a></h3>
-<p>我基本上是改用<a href="https://github.com/sileshn/ArchWSL2" target="_blank" rel="noopener noreferrer" class="">ArchWSL2 from Sileshn</a>因為這個版本有持續再更新...
-至於systemd問題,其實我真的需要WSL內的systemd只是為了<code>systemd-resolved.service</code> for <code>Wireguard</code>所以只要把<code>resolvconf</code>裝成<code>oopenresolv</code>就好了</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="小發現">小發現<a href="https://blog.kiwireich.com/2023/07/27-01#%E5%B0%8F%E7%99%BC%E7%8F%BE" class="hash-link" aria-label="小發現的直接連結" title="小發現的直接連結" translate="no">​</a></h3>
-<p>我很愛<code>Manjaro KDE</code>預設改好的zsh theme,之前我都是直接copy <code>/usr/share/zsh/</code>下的customize檔來用,直到最近我發現<code>AUR</code>內其實也有<code>manjaro-zsh-config</code>,裝上後只要確定<code>~/.zshrc</code>內容正確就可以了,唯一的小缺點就是他的console顏色是<code>Manjaro綠</code>而不是<code>Arch藍</code></p>
-<h1>結論與後續方針</h1>
-<p>結論？老實講就這樣,東西弄好就乖乖上班....
-後續的方針就是看看怎麼能再擠出一些<code>GPU</code>效能給WSL或是VM囉...</p>]]></content>
         <category label="Life" term="Life"/>
         <category label="Linux" term="Linux"/>
         <category label="Old-Blog" term="Old-Blog"/>
