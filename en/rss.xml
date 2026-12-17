@@ -4,10 +4,50 @@
         <title>Kiwi Reich Blog</title>
         <link>https://blog.kiwireich.com/en/</link>
         <description>Kiwi Reich Blog</description>
-        <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[M2TW Mod Breakthrough!]]></title>
+            <link>https://blog.kiwireich.com/en/2026/12/17-01</link>
+            <guid>https://blog.kiwireich.com/en/2026/12/17-01</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[M2TW mod milestones after burning through plenty of tokens: faction switching, strategic-goods-driven Re-Arm and unit promotion, a 38-faction mashup validating M2EX-Mod-Factory's architecture, and launching a visual unit codex.]]></description>
+            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was automatically translated by Google "Gemini". The author does not guarantee its accuracy or wording.</p></div></div>
+<p>After burning through a massive pile of tokens, my dream mod just took another big step forward.</p>
+<h1>Current Experimental Milestones</h1>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="faction-switching">Faction Switching<a href="https://blog.kiwireich.com/en/2026/12/17-01#faction-switching" class="hash-link" aria-label="Direct link to Faction Switching" title="Direct link to Faction Switching" translate="no">​</a></h2>
+<p>This part was actually finished last week: I can now reliably switch the player's faction via Script. The test target was <strong>Teutonic Order → Duchy of Prussia</strong>. It works cleanly, which means future regime changes and state reforms can all be built as standard Events.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unit-re-arm--promoting-units-to-generals-leader--heir">Unit Re-Arm &amp; Promoting Units to Generals (Leader / Heir)<a href="https://blog.kiwireich.com/en/2026/12/17-01#unit-re-arm--promoting-units-to-generals-leader--heir" class="hash-link" aria-label="Direct link to Unit Re-Arm &amp; Promoting Units to Generals (Leader / Heir)" title="Direct link to Unit Re-Arm &amp; Promoting Units to Generals (Leader / Heir)" translate="no">​</a></h2>
+<p>This is the new Script completed this week—and it's actually much more complex than the title sounds. It marks the successful verification of several core mechanics:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="background-strategic-goods--requirements">Background Strategic Goods &amp; Requirements<a href="https://blog.kiwireich.com/en/2026/12/17-01#background-strategic-goods--requirements" class="hash-link" aria-label="Direct link to Background Strategic Goods &amp; Requirements" title="Direct link to Background Strategic Goods &amp; Requirements" translate="no">​</a></h3>
+<p>Re-Arm isn't just about spending gold; it requires sufficient strategic goods stockpiles (a system that doesn't exist in vanilla). Getting this test to pass means the core foundation of the background logistics and goods system is now wired up.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="script-driven-unit-conversion">Script-Driven Unit Conversion<a href="https://blog.kiwireich.com/en/2026/12/17-01#script-driven-unit-conversion" class="hash-link" aria-label="Direct link to Script-Driven Unit Conversion" title="Direct link to Script-Driven Unit Conversion" translate="no">​</a></h3>
+<p>This part leverages M2EX's scripting capabilities to handle the actual unit transformation.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="adding-re-arm--promote-buttons-in-the-unitinfo-ui">Adding Re-Arm / Promote Buttons in the UnitInfo UI<a href="https://blog.kiwireich.com/en/2026/12/17-01#adding-re-arm--promote-buttons-in-the-unitinfo-ui" class="hash-link" aria-label="Direct link to Adding Re-Arm / Promote Buttons in the UnitInfo UI" title="Direct link to Adding Re-Arm / Promote Buttons in the UnitInfo UI" translate="no">​</a></h3>
+<p>This was a huge pain to pull off, but it's working now.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="checking-leader--heir-position--conditions-for-promotion">Checking Leader / Heir Position &amp; Conditions for Promotion<a href="https://blog.kiwireich.com/en/2026/12/17-01#checking-leader--heir-position--conditions-for-promotion" class="hash-link" aria-label="Direct link to Checking Leader / Heir Position &amp; Conditions for Promotion" title="Direct link to Checking Leader / Heir Position &amp; Conditions for Promotion" translate="no">​</a></h3>
+<p>I stumbled a few times here too, but eventually got it sorted out.</p>
+<p>Put together, the foundational pillars of my mod—faction transformation and the entire unit conversion/promotion loop—are now firmly in place.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwi-mod-10">Kiwi Mod 1.0<a href="https://blog.kiwireich.com/en/2026/12/17-01#kiwi-mod-10" class="hash-link" aria-label="Direct link to Kiwi Mod 1.0" title="Direct link to Kiwi Mod 1.0" translate="no">​</a></h2>
+<p>This might not look like much on the surface, but it's a huge milestone. What I'm calling <code>Kiwi Mod 1.0</code> is basically a "Frankenstein mod": built on top of <code>ROCSS@M2EX 1.0</code>, stitching 15 other mods together into a 38-faction test mod.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-spec-in-practice">M2EX Spec in Practice<a href="https://blog.kiwireich.com/en/2026/12/17-01#m2ex-spec-in-practice" class="hash-link" aria-label="Direct link to M2EX Spec in Practice" title="Direct link to M2EX Spec in Practice" translate="no">​</a></h3>
+<p>Even though M2EX's docs talk a lot about breaking the faction cap and whatnot, no existing mod has actually gone past the vanilla 31-faction limit—until now. On the map side, huge credit goes to the <code>ROCSS</code> team for building a massive 981-province map, proving that the vanilla 199-province limit can indeed be broken.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="validating-m2ex-mod-factorys-core-architecture">Validating M2EX-Mod-Factory's Core Architecture<a href="https://blog.kiwireich.com/en/2026/12/17-01#validating-m2ex-mod-factorys-core-architecture" class="hash-link" aria-label="Direct link to Validating M2EX-Mod-Factory's Core Architecture" title="Direct link to Validating M2EX-Mod-Factory's Core Architecture" translate="no">​</a></h3>
+<p>Even though <code>M2EX-Mod-Factory</code>'s UI is still a mess, this experimental <code>Kiwi Mod 1.0</code> proves that the underlying architecture and workflow of the tool are sound and efficient. Strictly speaking, this mod wasn't made by having <code>Antigravity</code> manually edit ROCSS config files—instead, each mod was parsed first, and then assembled via the tool using JSON specs (just with AI invoking the Python code and JSON configs directly rather than clicking through the unfinished UI).</p>
+<p>Once I modularize each feature further, I can start using this pipeline to build the real <code>Kiwi Mod 1.x</code> and even <code>2.x</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mod-unit-visual-codex">Mod Unit Visual Codex<a href="https://blog.kiwireich.com/en/2026/12/17-01#mod-unit-visual-codex" class="hash-link" aria-label="Direct link to Mod Unit Visual Codex" title="Direct link to Mod Unit Visual Codex" translate="no">​</a></h2>
+<p>Anyone who has modded M2TW or RTW knows that aside from verbose, error-prone text configs, one of the most exhausting parts is picking and porting unit models. That part is basically solved by <code>M2EX-Mod-Factory</code> (check my Wiki if you want to see how).</p>
+<p>Still, the tool runs into one final bottleneck: it doesn't know what role a modder wants a model to play, which faction should own it, or which buildings and conditions should unlock it. In the old days, modders had to dig through files, boot the game to inspect models, and tweak everything by hand. Now the tool can batch-generate tons of model configs, EDU alignments, and building mappings from JSON—which narrows the problem down to one thing: without a reliable visual catalog, it's hard for an author to browse and pick models while writing specs.</p>
+<p>To solve that, I spun up a visual codex site: <a href="https://codex.kiwireich.com/" target="_blank" rel="noopener noreferrer" class="">Codex for M2TW Mods</a>. It's still being refined, and once finished it will serve as a full visual encyclopedia—eventually covering not just unit models, but related art assets as well.</p>
+<h1>Closing Thoughts</h1>
+<p>Alright, I know for non-M2TW players this probably reads like <em>"WTF are you even talking about?!"</em> But for anyone whose mind was blown by M2TW back in 2006, who has carried a dream mod idea for 20 years, and who is still salty that CA refuses to make M3TW—you're probably just as hyped as I am!!</p>
+<p>Jokes aside, I'd still recommend veteran players go grab M2EX and try it out. Of course, my ultimate hope is that M2EX eventually evolves into something like OpenTW—an open-source engine where we can load M2TW mod formats directly and turn it into a true 2026-era release.</p>]]></content:encoded>
+            <category>M2TW</category>
+            <category>AI</category>
+            <category>VibeCoding</category>
+        </item>
         <item>
             <title><![CDATA[A Happy December?]]></title>
             <link>https://blog.kiwireich.com/en/2026/12/15-01</link>
@@ -850,100 +890,6 @@ Since my kid seems to love eating pasta, I'll probably spend some time figuring 
             <category>Linux</category>
             <category>Windows</category>
             <category>FreeBSD</category>
-            <category>Old-Blog</category>
-        </item>
-        <item>
-            <title><![CDATA[New Server! New IT Device!]]></title>
-            <link>https://blog.kiwireich.com/en/2024/01/30-01</link>
-            <guid>https://blog.kiwireich.com/en/2024/01/30-01</guid>
-            <pubDate>Tue, 30 Jan 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[New toys~~~]]></description>
-            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was automatically translated by Google "Gemini". The author does not guarantee its accuracy or wording.</p></div></div>
-<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>This article was reposted from the old blog archive.</p></div></div>
-<p>A little while ago I finally finished renovating and moving into my new place. Staying true to the spirit of <ruby><font color="lightblue"><del>hardware lifecycle upgrades</del></font><rp>(</rp><rt><font color="red">chasing shiny new toys</font></rt><rp>)</rp></ruby>, I replaced almost all the networking gear and servers at the new house, so naturally it's time to jot down some notes on the hardware swaps and setup changes.</p>
-<h1>Hardware Overview</h1>
-<ul>
-<li class="">
-<p>ASUS TS110-E14</p>
-<ul>
-<li class="">
-<p>This is now my main ESXi Server, currently running the following VMs:</p>
-<ul>
-<li class="">
-<p>FreeBSD 14-release x1: Gateway + Firewall</p>
-</li>
-<li class="">
-<p>Archlinux x1: DHCPd + DNS + UniFi Network Application</p>
-</li>
-<li class="">
-<p>PhotonOS 5 x3: Docker hosts for Containers</p>
-</li>
-<li class="">
-<p>XigmaNAS 13 With PCI passthrough x2: Server Backup and Temp</p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li class="">
-<p>HPE MicroServer Gen8</p>
-<ul>
-<li class="">XigmaNAS 13: Main NAS for Media Center</li>
-</ul>
-</li>
-<li class="">
-<p>UniFi Switch Enterprise 8 PoE</p>
-<ul>
-<li class="">Main Switch</li>
-</ul>
-</li>
-<li class="">
-<p>Access Point U6 In-Wall</p>
-</li>
-<li class="">
-<p>Access Point U6 Pro (in transit)</p>
-</li>
-</ul>
-<h1>Detailed Notes</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-series">UniFi Series<a href="https://blog.kiwireich.com/en/2024/01/30-01#unifi-series" class="hash-link" aria-label="Direct link to UniFi Series" title="Direct link to UniFi Series" translate="no">​</a></h2>
-<p>Honestly, the main motivation here was just showing off...</p>
-<p>I figured I'd upgrade my new home's IT infrastructure to prosumer/semi-enterprise grade, and being able to push settings to APs from a single central controller seemed much more convenient. Plus I got burned by the <strong>TP-Link Deco X75</strong> I bought for my parents' place earlier—a pricey Mesh AP that didn't even have a whitelist mode for MAC Address filtering...</p>
-<p>Originally I thought the apartment wasn't big so a single <strong>U6 In-Wall</strong> would cover everything, but unfortunately the placement wasn't great and the signal behind the TV wall ended up weak.</p>
-<p>So I bought a <strong>U6 Pro</strong> to fill in the dead zone.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="hpe-microserver-gen8">HPE MicroServer Gen8<a href="https://blog.kiwireich.com/en/2024/01/30-01#hpe-microserver-gen8" class="hash-link" aria-label="Direct link to HPE MicroServer Gen8" title="Direct link to HPE MicroServer Gen8" translate="no">​</a></h2>
-<p>This is an older box—I used to have two of them, but my parents' ASUS Server died (after ~10 years, it definitely earned its keep), so I had to move one back there to serve as their NAS. The remaining one got a <strong>10GbE NIC + 16TB HDD x4</strong> upgrade, turning it into a <strong>48TB</strong> usable <strong>raidz1</strong> NAS.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="asus-ts110-e14">ASUS TS110-E14<a href="https://blog.kiwireich.com/en/2024/01/30-01#asus-ts110-e14" class="hash-link" aria-label="Direct link to ASUS TS110-E14" title="Direct link to ASUS TS110-E14" translate="no">​</a></h2>
-<p>No surprises here—this is the <strong>ESXi Server</strong>, though setting up the foundational network environment was still quite a headache.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="freebsd-14-gateway">FreeBSD 14 Gateway<a href="https://blog.kiwireich.com/en/2024/01/30-01#freebsd-14-gateway" class="hash-link" aria-label="Direct link to FreeBSD 14 Gateway" title="Direct link to FreeBSD 14 Gateway" translate="no">​</a></h3>
-<p>Sticking with old habits, I still went with the tried-and-true FreeBSD + pf + ipfw for the gateway.</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="network-architecture">Network Architecture<a href="https://blog.kiwireich.com/en/2024/01/30-01#network-architecture" class="hash-link" aria-label="Direct link to Network Architecture" title="Direct link to Network Architecture" translate="no">​</a></h4>
-<p>Initially I wanted to put everything on a single Class C subnet to keep things simple (which meant no DMZ isolation, though DMZ was basically half-baked in my hands anyway). Turns out I hit a <strong>NAT Loopback</strong> issue where internal hosts couldn't access <del>my external-facing services, so I had to revert back to the original WAN+LAN+DMZ layout</del>—after tweaking the pf rules, I fixed it by referring to <a href="https://www.twbsd.org/cht/book/new/ch12.htm" target="_blank" rel="noopener noreferrer" class="">this guide</a>:</p>
-<div class="language-shell codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-shell codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># Nat Loopback</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">no nat on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> to </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">rdr on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"> to </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$ext_ip</span><span class="token plain"> port </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">25</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">165</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">993</span><span class="token plain"> </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token plain"> -</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">192.168</span><span class="token plain">.0.2</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">nat on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"> to </span><span class="token number" style="color:hsl(29, 54%, 61%)">192.168</span><span class="token plain">.0.2 port </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">25</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">165</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">993</span><span class="token plain"> </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token plain"> -</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><br></div></code></pre></div></div>
-<p>So in the end, I still managed to consolidate everything back onto a single Class C subnet.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="archlinux-dnsmasq--unifi">Archlinux Dnsmasq + UniFi<a href="https://blog.kiwireich.com/en/2024/01/30-01#archlinux-dnsmasq--unifi" class="hash-link" aria-label="Direct link to Archlinux Dnsmasq + UniFi" title="Direct link to Archlinux Dnsmasq + UniFi" translate="no">​</a></h3>
-<p>This turned out to be part of the big landmine of this build. My original plan was to just spin up both <strong>dnsmasq</strong> and <strong>UniFi Network Application</strong> in Docker containers and call it a day, and well...</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="dnsmasq">Dnsmasq<a href="https://blog.kiwireich.com/en/2024/01/30-01#dnsmasq" class="hash-link" aria-label="Direct link to Dnsmasq" title="Direct link to Dnsmasq" translate="no">​</a></h4>
-<p>It <em>ran</em> in Docker, sure, but because of IP subnetting and me not digging carefully into network mapping, the service appeared to be up while none of the clients could actually get DHCP or DNS working properly. After fighting with it forever, moving dnsmasq onto a standalone VM made everything work immediately without changing a single thing...</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-network-application">UniFi Network Application<a href="https://blog.kiwireich.com/en/2024/01/30-01#unifi-network-application" class="hash-link" aria-label="Direct link to UniFi Network Application" title="Direct link to UniFi Network Application" translate="no">​</a></h4>
-<p>This one was even more infuriating. Either the <strong>MongoDB</strong> version specified in the docs threw issues, or once MongoDB was sorted out, the controller refused to serve the web UI properly due to Java version mismatches... After wading through walls of documentation, I discovered that on <strong>Archlinux</strong> with <code>yay</code> installed, all you need is:</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">yay </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-S</span><span class="token plain"> unifi</span><br></div></code></pre></div></div>
-<p>And then just make sure the JRE version is 17... One single command took care of everything...</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas">XigmaNAS<a href="https://blog.kiwireich.com/en/2024/01/30-01#xigmanas" class="hash-link" aria-label="Direct link to XigmaNAS" title="Direct link to XigmaNAS" translate="no">​</a></h3>
-<p>Given the storage needs of the Docker backend and system backups, I mounted a ZFS Mirror NAS via NFS to the various servers for basic backups. Later on, I'll pair it with a self-hosted Git server for overall internal project management.</p>
-<p>Also, on my parents' old server I used to attach an HDD directly in ESXi as a TEMP drive for BT downloads and overflow storage, and during this migration I suffered horribly because certain VMs refused to boot without that HDD attached.</p>
-<p>So this time I mounted the Temp HDD inside XigmaNAS and exported it over NFS instead.</p>
-<h1>Pain Points Along the Way</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas-refusing-to-mount-the-temp-drive">XigmaNAS Refusing to Mount the Temp Drive<a href="https://blog.kiwireich.com/en/2024/01/30-01#xigmanas-refusing-to-mount-the-temp-drive" class="hash-link" aria-label="Direct link to XigmaNAS Refusing to Mount the Temp Drive" title="Direct link to XigmaNAS Refusing to Mount the Temp Drive" translate="no">​</a></h2>
-<p>For whatever reason, my existing XigmaNAS VM just wouldn't add the Temp drive, so in the end I had to spin up an extra VM with dedicated PCI Passthrough hardware running a separate XigmaNAS instance solely for exporting Temp storage.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-series-1">UniFi Series<a href="https://blog.kiwireich.com/en/2024/01/30-01#unifi-series-1" class="hash-link" aria-label="Direct link to UniFi Series" title="Direct link to UniFi Series" translate="no">​</a></h2>
-<p>As mentioned earlier, the cursed UniFi-Network-Application wouldn't behave properly in Docker... plus Dnsmasq didn't play nice either, so I ended up spinning up an extra VM.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="poor-wifi-ap-placement">Poor WiFi AP Placement<a href="https://blog.kiwireich.com/en/2024/01/30-01#poor-wifi-ap-placement" class="hash-link" aria-label="Direct link to Poor WiFi AP Placement" title="Direct link to Poor WiFi AP Placement" translate="no">​</a></h2>
-<p>My brain must have been eaten by something during the interior design phase, because the U6 In-Wall ended up in a terrible spot—facing away from two bedrooms and two bathrooms, leaving weak signal in all of them... So I had to add a U6 Pro, kicking off the UniFi asexual reproduction cycle ahead of schedule...</p>
-<h1>Conclusion</h1>
-<p>Living in a new home is wonderful, though the moving process itself is not... Getting new servers and redesigning the architecture is fun(?), whereas emergency-rescuing dying hardware and migrating mountains of data is definitely not...</p>
-<p>I'll update the wiki with the detailed config changes later on.</p>]]></content:encoded>
-            <category>Life</category>
-            <category>Linux</category>
             <category>Old-Blog</category>
         </item>
     </channel>

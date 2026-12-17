@@ -4,10 +4,49 @@
         <title>Kiwi Reich Blog</title>
         <link>https://blog.kiwireich.com/</link>
         <description>Kiwi Reich Blog</description>
-        <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[M2TW Mod 進展突破！]]></title>
+            <link>https://blog.kiwireich.com/2026/12/17-01</link>
+            <guid>https://blog.kiwireich.com/2026/12/17-01</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[燃燒大量 Token 之後的 M2TW Mod 實驗成果：國家政體轉換、戰略物資驅動的部隊 Re-Arm 與提拔機制、38 勢力縫合驗證 M2EX-Mod-Factory 架構，以及 M2TW Mod 兵種圖鑑網站的誕生。]]></description>
+            <content:encoded><![CDATA[<p>在燃燒了大量 Token 之後，我的理想 Mod 又往前邁進了一步。</p>
+<h1>目前的實驗成果</h1>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="國家更換">國家更換<a href="https://blog.kiwireich.com/2026/12/17-01#%E5%9C%8B%E5%AE%B6%E6%9B%B4%E6%8F%9B" class="hash-link" aria-label="國家更換的直接連結" title="國家更換的直接連結" translate="no">​</a></h2>
+<p>這個算是上週就完成的部分，已經可以用 Script 成功把玩家的國家進行轉換。實驗的標的就是「條頓騎士團 → 普魯士公國」。目前這套機制已經能夠穩定實現，代表未來無論是國家改制還是變更政體，都可以納入標準 Event 來處理。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="部隊-re-arm-與城內提拔將軍leader--heir">部隊 Re-Arm 與城內提拔將軍（Leader / Heir）<a href="https://blog.kiwireich.com/2026/12/17-01#%E9%83%A8%E9%9A%8A-re-arm-%E8%88%87%E5%9F%8E%E5%85%A7%E6%8F%90%E6%8B%94%E5%B0%87%E8%BB%8Dleader--heir" class="hash-link" aria-label="部隊 Re-Arm 與城內提拔將軍（Leader / Heir）的直接連結" title="部隊 Re-Arm 與城內提拔將軍（Leader / Heir）的直接連結" translate="no">​</a></h2>
+<p>這是這週內完成的新 Script，實際複雜度其實比標題看起來更高，也代表了幾個關鍵指標的測試都已經順利通過：</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="背景關鍵物資與條件">背景關鍵物資與條件<a href="https://blog.kiwireich.com/2026/12/17-01#%E8%83%8C%E6%99%AF%E9%97%9C%E9%8D%B5%E7%89%A9%E8%B3%87%E8%88%87%E6%A2%9D%E4%BB%B6" class="hash-link" aria-label="背景關鍵物資與條件的直接連結" title="背景關鍵物資與條件的直接連結" translate="no">​</a></h3>
+<p>因為 Re-Arm 的設計不是單純花錢就好，而是必須滿足足夠的戰略物資儲備（這是原版沒有的機制），所以這項測試成功，某種程度上算是把背景計算的物資系統最基本的部分打通了。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="script-核心的-unit-轉換">Script 核心的 Unit 轉換<a href="https://blog.kiwireich.com/2026/12/17-01#script-%E6%A0%B8%E5%BF%83%E7%9A%84-unit-%E8%BD%89%E6%8F%9B" class="hash-link" aria-label="Script 核心的 Unit 轉換的直接連結" title="Script 核心的 Unit 轉換的直接連結" translate="no">​</a></h3>
+<p>這部分主要是利用 M2EX 的 Script 功能來實現單位替換。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="在-unitinfo-介面底下增加-re-arm--promote-按鈕">在 UnitInfo 介面底下增加 Re-Arm / Promote 按鈕<a href="https://blog.kiwireich.com/2026/12/17-01#%E5%9C%A8-unitinfo-%E4%BB%8B%E9%9D%A2%E5%BA%95%E4%B8%8B%E5%A2%9E%E5%8A%A0-re-arm--promote-%E6%8C%89%E9%88%95" class="hash-link" aria-label="在 UnitInfo 介面底下增加 Re-Arm / Promote 按鈕的直接連結" title="在 UnitInfo 介面底下增加 Re-Arm / Promote 按鈕的直接連結" translate="no">​</a></h3>
+<p>這塊原本非常麻煩，但最後也順利攻克了。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="計算-leader--heir-的位置與條件進行-promote">計算 Leader / Heir 的位置與條件進行 Promote<a href="https://blog.kiwireich.com/2026/12/17-01#%E8%A8%88%E7%AE%97-leader--heir-%E7%9A%84%E4%BD%8D%E7%BD%AE%E8%88%87%E6%A2%9D%E4%BB%B6%E9%80%B2%E8%A1%8C-promote" class="hash-link" aria-label="計算 Leader / Heir 的位置與條件進行 Promote的直接連結" title="計算 Leader / Heir 的位置與條件進行 Promote的直接連結" translate="no">​</a></h3>
+<p>這裡也跌了幾跤，不過最後還是搞定了。</p>
+<p>綜合下來，我的 Mod 最核心的「國家改變」與「整套兵種轉換／提拔機制」，算是把地基都打好了。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwi-mod-10">Kiwi Mod 1.0<a href="https://blog.kiwireich.com/2026/12/17-01#kiwi-mod-10" class="hash-link" aria-label="Kiwi Mod 1.0的直接連結" title="Kiwi Mod 1.0的直接連結" translate="no">​</a></h2>
+<p>這個成果乍看之下沒什麼，但其實非常關鍵。所謂的 <code>Kiwi Mod 1.0</code>，說穿了就是一個「Mod 縫合怪」——以 <code>ROCSS@M2EX 1.0</code> 為基礎，把另外 15 個 Mod 縫合進去，弄出了一個包含 38 個勢力的測試版 Mod。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-規格實作">M2EX 規格實作<a href="https://blog.kiwireich.com/2026/12/17-01#m2ex-%E8%A6%8F%E6%A0%BC%E5%AF%A6%E4%BD%9C" class="hash-link" aria-label="M2EX 規格實作的直接連結" title="M2EX 規格實作的直接連結" translate="no">​</a></h3>
+<p>雖然 M2EX 文件寫了一堆什麼突破 Faction 限制云云，但實際上目前沒有一個既有 Mod 真的超過原版 31 個勢力的上限（這次算是實測驗證了）。不過地圖倒是要感謝 <code>ROCSS</code> 團隊，他們做出了一個 981 個省份的超巨大地圖，證明原版的 199 個省份限制確實是可以突破的。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-mod-factory-核心工具驗證成功">M2EX-Mod-Factory 核心工具驗證成功<a href="https://blog.kiwireich.com/2026/12/17-01#m2ex-mod-factory-%E6%A0%B8%E5%BF%83%E5%B7%A5%E5%85%B7%E9%A9%97%E8%AD%89%E6%88%90%E5%8A%9F" class="hash-link" aria-label="M2EX-Mod-Factory 核心工具驗證成功的直接連結" title="M2EX-Mod-Factory 核心工具驗證成功的直接連結" translate="no">​</a></h3>
+<p>雖然目前 <code>M2EX-Mod-Factory</code> 的 UI 還是亂七八糟，但這個實驗性的 <code>Kiwi Mod 1.0</code> 證明了這套工具的底層架構與運作模式是正確且高效的。嚴格來說，這個 Mod 並不是讓 <code>Antigravity</code> 直接拿著 ROCSS 手動修改各個設定檔做出來的，而是先解析完各個 Mod 後，再透過工具依據 JSON 設定把 Mod 拼出來——只不過目前還不是透過寫好的 UI 操作，而是讓 AI 自己去呼叫寫好的 Python 程式、跑 JSON 產出結果。</p>
+<p>這樣一來，後續只要把各個功能逐步模組化，就能開始透過工具去編寫真正的 <code>Kiwi Mod 1.x</code> 甚至 <code>2.x</code> 了。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mod-兵種圖鑑">Mod 兵種圖鑑<a href="https://blog.kiwireich.com/2026/12/17-01#mod-%E5%85%B5%E7%A8%AE%E5%9C%96%E9%91%91" class="hash-link" aria-label="Mod 兵種圖鑑的直接連結" title="Mod 兵種圖鑑的直接連結" translate="no">​</a></h2>
+<p>有做過 M2TW / RTW 模組的人都知道，除了各種文字設定囉嗦又容易出錯以外，另一個很累人的環節就是「兵模選用與移植」。其實這一塊透過 <code>M2EX-Mod-Factory</code> 已經基本解決了（想知道怎麼解決的可以去翻我的 Wiki）。</p>
+<p>但工具最終還是會面臨一個問題：它並不知道做 Mod 的人想把某個兵模設定成什麼定位、歸屬哪個勢力、該用什麼建築或條件來生產。以前 Modder 只能自己翻文件、進遊戲看兵模，然後一個一個手工調整；現在工具雖然已經可以透過 JSON 設定自動產出一大堆兵模設定、EDU 校正甚至建築對應，問題卻收斂到另一件事上——沒有一個可靠的圖鑑，作者很難邊挑邊寫。</p>
+<p>為了解決這個痛點，我順手弄了一個圖鑑網站：<a href="https://codex.kiwireich.com/" target="_blank" rel="noopener noreferrer" class="">Codex for M2TW Mods</a>。目前網站還在 Refine 中，等完成後就會成為一個完整的圖鑑百科；最終甚至可能不只限定在兵種，而是連相關的美術素材都會一併圖鑑化。</p>
+<h1>小結</h1>
+<p>好啦，我知道對於非 M2TW 玩家的讀者來說，這就是一篇「e04！你到底在講三小！？」的文章。但只要在 2006 年跟我一樣被 M2TW 震撼過心靈、這 20 年來一直念念不忘、心裡有著自己理想的 Mod 藍圖、然後又很肚爛 CA 死都不出 M3TW 的人，應該會跟我一樣激動吧！！</p>
+<p>不過講歸講，我還是建議老玩家可以先去抓 M2EX 回來用。當然，我更希望最終 M2EX 能進一步演變成類似 OpenTW 的開源全新引擎，讓我們可以直接套用 M2TW 的 Mod 格式進行遊戲，讓它真正變成一款 2026 年代規格的新作品。</p>]]></content:encoded>
+            <category>M2TW</category>
+            <category>AI</category>
+            <category>VibeCoding</category>
+        </item>
         <item>
             <title><![CDATA[愉快的 12 月？]]></title>
             <link>https://blog.kiwireich.com/2026/12/15-01</link>
@@ -411,7 +450,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <h1>日輕</h1>
 <p>本來我都去<a href="https://mobinovels.com/" target="_blank" rel="noopener noreferrer" class="">魔筆小說</a>去搜刮站長放上去的日輕電子書,但是後來因為站長有了千金不小心把站搞沒了,所以有段時間我就沒更新我自己的書庫...
 直到前一陣子我發現了一個好東西</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tampermonkey---greasy-fork---轻小说文库下载">Tampermonkey - Greasy Fork - 轻小说文库下载<a href="https://blog.kiwireich.com/2025/04/08-01#tampermonkey---greasy-fork---%E8%BD%BB%E5%B0%8F%E8%AF%B4%E6%96%87%E5%BA%93%E4%B8%8B%E8%BD%BD" class="hash-link" aria-label="Tampermonkey - Greasy Fork - 轻小说文库下载的直接連結" title="Tampermonkey - Greasy Fork - 轻小说文库下载的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tampermonkey---greasy-fork---轻小说文库下载">Tampermonkey - Greasy Fork - 轻小说文库下载<a href="https://blog.kiwireich.com/2025/04/08-01#tampermonkey---greasy-fork---%E8%BD%BB%E5%B0%8F%E8%AF%B4%E6%96%87%E5%BA%93%E4%B8%8B%E8%BD%BD" class="hash-link" aria-label="Tampermonkey - Greasy Fork - ��轻小说文库下载的直接連結" title="Tampermonkey - Greasy Fork - 轻小说文库下载的直接連結" translate="no">​</a></h2>
 <p>這個真的是福音,因為他可以把目前免費藏書量最多的<a href="https://www.wenku8.net/" target="_blank" rel="noopener noreferrer" class="">輕小說文庫</a>裡的小說自動轉換成<code>epub</code>格式並且塞進插圖跟封面後下載下來...</p>
 <img src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/Screenshot_20250408_160310.png" alt="Wenku8 download" style="width:1000px;height:auto">
 <p>注意事項</p>
@@ -427,7 +466,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="轉檔epub">轉檔<code>epub</code><a href="https://blog.kiwireich.com/2025/04/08-01#%E8%BD%89%E6%AA%94epub" class="hash-link" aria-label="轉檔epub的直接連結" title="轉檔epub的直接連結" translate="no">​</a></h2>
 <p>因為我都是用<code>kindle</code>在看書的,所以我會強制把txt轉成epub後保存起來,加上我現在大多數都在企鵝環境下工作,所以轉換用的程式自然就是企鵝可以用的
 你說為什麼不用網頁轉檔？主要是中式爽文的文字太多,網路上免費的轉檔網頁轉不了,而我又只想當免費仔..</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="txt2epub"><del>txt2epub</del><a href="https://blog.kiwireich.com/2025/04/08-01#txt2epub" class="hash-link" aria-label="txt2epub的直接連結" title="txt2epub��的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="txt2epub"><del>txt2epub</del><a href="https://blog.kiwireich.com/2025/04/08-01#txt2epub" class="hash-link" aria-label="txt2epub的直接連結" title="txt2epub的直接連結" translate="no">​</a></h3>
 <p><del><a href="https://github.com/kevinboone/txt2epub" target="_blank" rel="noopener noreferrer" class="">txt2epub github</a> - 有很多個同名的,我選了可以用<code>yay</code>安裝的這個,其他的基本上都是用<code>pip</code>安裝
 我在<code>Archlinux</code>下直接<code>yay -S txt2epub</code>就好了...</del></p>
 <p>~~基本語法</p>
@@ -437,7 +476,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <li class=""><del>這玩意是純粹的CLI command, 想要GUI的請用<code>pip</code>安裝其他python的txt2epub,我有看到<a href="https://github.com/k4yt3x/txt2epub" target="_blank" rel="noopener noreferrer" class="">有GUI的版本</a></del></li>
 <li class=""><del>轉換前文字得先確認為<code>unicode</code>不然會出問題</del></li>
 </ul>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kaf-cli">kaf-cli<a href="https://blog.kiwireich.com/2025/04/08-01#kaf-cli" class="hash-link" aria-label="kaf-cli的直接連結" title="kaf-cli的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kaf-cli">kaf-cli<a href="https://blog.kiwireich.com/2025/04/08-01#kaf-cli" class="hash-link" aria-label="kaf-cli的直接連結" title="kaf-cli的��直接連結" translate="no">​</a></h3>
 <p>之前我都用<code>txt2epub</code>來轉檔,但是發現轉好的檔案文字排版是一塌糊塗,所以我又換了一隻<a href="https://github.com/ystyle/kaf-cli" target="_blank" rel="noopener noreferrer" class="">kaf-cli</a>,一樣可以用<code>yay</code>直接安裝
 語法與<code>txt2epub</code>很類似</p>
 <p>節錄github上的說明如下</p>
@@ -472,7 +511,7 @@ Amazon官方的<a href="https://www.amazon.com/sendtokindle" target="_blank" rel
 <p>去年年底,我終於決定把客廳的電視補上,因為我實在受不了全家人擠在我的書房一起盯著一台32"寸的螢幕看電影....
 再三考慮下買了這台86"的便宜電視</p>
 <p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/000001_1737016623.webp" alt="" class="img_ev3q"></p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tv-box">TV BOX<a href="https://blog.kiwireich.com/2025/02/26-01#tv-box" class="hash-link" aria-label="TV BOX的直接連結" title="TV BOX��的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tv-box">TV BOX<a href="https://blog.kiwireich.com/2025/02/26-01#tv-box" class="hash-link" aria-label="TV BOX的直接連結" title="TV BOX的直接連結" translate="no">​</a></h2>
 <p>過了一陣子使用電視內建的Google TV後,發現我有分離字幕的影片很容易出現字幕不同步等問題,所以內心的野獸又忍不住了買了現時號稱最強效能的TV BOX - <code>Nvidia Shield TV Pro 2019</code>
 是的,雖然是2019年的東西但是居然還是目前效能最好的..真不知道是當初性能過剩還是其他家使用的硬體太摳門..</p>
 <img src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/000001_1739785749.webp" alt="" style="width:640px;height:auto">
@@ -484,7 +523,7 @@ Amazon官方的<a href="https://www.amazon.com/sendtokindle" target="_blank" rel
 <li class="">Gaming stream - 因為我沒用<code>Geforce Now</code>所以沒辦法給與評論但是我有使用<code>moonlight</code>串流過我的steam遊戲(Ace Combat 7)看起來還行而且他連結藍牙把手很順暢</li>
 </ul>
 <p>下一步大概就是開始在android不亂搞的前提下逐步改裝成娛樂中心的一部分(除了現在有用的emby以外,可能會透過moonlight把遊戲功能串流出來...或是另外跑類似什麼模擬器合集類的東西)</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gaming-server��考慮中">Gaming Server(考慮中)<a href="https://blog.kiwireich.com/2025/02/26-01#gaming-server%E8%80%83%E6%85%AE%E4%B8%AD" class="hash-link" aria-label="Gaming Server(考慮中)的直接連結" title="Gaming Server(考慮中)的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gaming-server考慮中">Gaming Server(考慮中)<a href="https://blog.kiwireich.com/2025/02/26-01#gaming-server%E8%80%83%E6%85%AE%E4%B8%AD" class="hash-link" aria-label="Gaming Server(考慮中)的直接連結" title="Gaming Server(考慮中)的直接連結" translate="no">​</a></h2>
 <p>最近我一直陷入<code>To be or Not to be</code>的狀態...
 起因是我其實真的想要的是弄一台有獨立GPU的NB來跑Linux的host(因為我現在除了用Steam deck的desktop mode以外就沒有實體的linux terminal可以用)而我其實是想要弄台企鵝來當daily drive（可作業用的玩具)
 考慮到單獨去買台新的NB似乎效益沒有弄台新的Gaming Server把現在擔任此角色的電競NB空出來改裝來的好,所以我就一頭栽進survey desktop的狀態
@@ -632,7 +671,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <p>Ansible是RedHat開發的一個自動化工具,透過python跟ssh,實現了一台<code>control machine</code> rules them all
 之前我也不是沒有試著用過,但是當時的我只覺得ansible是個又慢又複雜又難懂的東西....所以就稍微弄了點入門的就放棄了
 結果這次我不知道哪裡忽然開竅了,寫著寫著就越來越包山包海</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關的教學">相關的教學<a href="https://blog.kiwireich.com/2024/11/14-01#%E7%9B%B8%E9%97%9C%E7%9A%84%E6%95%99%E5%AD%B8" class="hash-link" aria-label="相關的教學的直接連結" title="相關的教學的直接�連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關的教學">相關的教學<a href="https://blog.kiwireich.com/2024/11/14-01#%E7%9B%B8%E9%97%9C%E7%9A%84%E6%95%99%E5%AD%B8" class="hash-link" aria-label="相關的教學的直接連結" title="相關的教學的直接連結" translate="no">​</a></h2>
 <p>補充一些想使用ansible的入門者參考的文獻與影片</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="documents">Documents<a href="https://blog.kiwireich.com/2024/11/14-01#documents" class="hash-link" aria-label="Documents的直接連結" title="Documents的直接連結" translate="no">​</a></h3>
 <ul>
@@ -747,7 +786,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-plugin-for-metadata">TubeArchivist-Plugin for metadata<a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-plugin-for-metadata" class="hash-link" aria-label="TubeArchivist-Plugin for metadata的直接連結" title="TubeArchivist-Plugin for metadata的直接連結" translate="no">​</a></h2>
 <p>雖然Tubearchivist抓下來的已經是影片檔,但是檔名是依Youtube ID建立的,根本不是給人看得metadata
 所以就會有人開發把youtube metadata弄下來轉到<code>emby/jellyfin</code>上讓人看到的是正確的東西的Plugin</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-emby"><a href="https://github.com/xinmans/tubearchivist-emby" target="_blank" rel="noopener noreferrer" class="">TubeArchivist-emby</a><a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-emby" class="hash-link" aria-label="tubearchivist-emby的直接連結" title="tubearchivist-emby��的直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-emby"><a href="https://github.com/xinmans/tubearchivist-emby" target="_blank" rel="noopener noreferrer" class="">TubeArchivist-emby</a><a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-emby" class="hash-link" aria-label="tubearchivist-emby的直接連結" title="tubearchivist-emby的直接連結" translate="no">​</a></h3>
 <p>因為<code>emby</code>沒有做成plugin的形式,所以得外掛一個Python的service去轉,基本上我弄了一個早上都沒成功,我又不想去debug python code...所以就打上放棄的印章</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tubearchivist-jf-plugin"><a href="https://github.com/tubearchivist/tubearchivist-jf-plugin" target="_blank" rel="noopener noreferrer" class="">TubeArchivist-JF-Plugin</a><a href="https://blog.kiwireich.com/2024/09/05-01#tubearchivist-jf-plugin" class="hash-link" aria-label="tubearchivist-jf-plugin的直接連結" title="tubearchivist-jf-plugin的直接連結" translate="no">​</a></h3>
 <p>為了可以動,我還去裝了<code>jellyfin</code>結果很成功...眉角就是</p>
@@ -765,7 +804,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <p>結論上來說,在我好不容易搞定IPTV一堆前置設定(嚴格說起來也不算搞定,因為最終我的節目表還是有問題)
 最後還是不能撥放...(同樣的連結我用<code>VLC</code>, 甚至Emby的IPTV Plugin都可以撥放電視節目
 但是Jellyfin就是error不能撥...所以我也放棄了..連同弄好的TA一起消滅</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xetve">Xetve<a href="https://blog.kiwireich.com/2024/09/05-01#xetve" class="hash-link" aria-label="Xetve的直接連結" title="Xetve的直接連�結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xetve">Xetve<a href="https://blog.kiwireich.com/2024/09/05-01#xetve" class="hash-link" aria-label="Xetve的直接連結" title="Xetve的直接連結" translate="no">​</a></h3>
 <p>這是一個IPTV用的Tuner跟Guide聚合工具,不過我到最後還是沒搞懂...</p>
 <h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="相關網頁">相關網頁<a href="https://blog.kiwireich.com/2024/09/05-01#%E7%9B%B8%E9%97%9C%E7%B6%B2%E9%A0%81" class="hash-link" aria-label="相關網頁的直接連結" title="相關網頁的直接連結" translate="no">​</a></h4>
 <ul>
@@ -840,99 +879,6 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
             <category>Linux</category>
             <category>Windows</category>
             <category>FreeBSD</category>
-            <category>Old-Blog</category>
-        </item>
-        <item>
-            <title><![CDATA[New Server! New IT Device!]]></title>
-            <link>https://blog.kiwireich.com/2024/01/30-01</link>
-            <guid>https://blog.kiwireich.com/2024/01/30-01</guid>
-            <pubDate>Tue, 30 Jan 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[新玩具～～～]]></description>
-            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>資訊</div><div class="admonitionContent_BuS1"><p>本文轉載自舊站存檔。</p></div></div>
-<p>前一陣子終於完成新家的裝潢及搬運,稟持著<ruby><font color="lightblue"><del>更新換代</del></font><rp>(</rp><rt><font color="red">喜新厭舊</font></rt><rp>)</rp></ruby>,新家的網路設備與相關Server我幾乎都換了,所以自然會有一些更換機器與設定的部份要來筆記一下</p>
-<h1>硬體介紹</h1>
-<ul>
-<li class="">
-<p>ASUS TS110-E14</p>
-<ul>
-<li class="">
-<p>這台現在是我的主要Esxi Server,目前跑以下VM</p>
-<ul>
-<li class="">
-<p>FreeBSD 14-release X1 : Gateway + Firewall</p>
-</li>
-<li class="">
-<p>Archlinux X1 : DHCPd + DNS + Unifi Network Application</p>
-</li>
-<li class="">
-<p>PhotonOS 5 X3 : Docker hosts for Containers</p>
-</li>
-<li class="">
-<p>Xigmanas 13 With PCI passthrough X2 : Server Backup and Temp</p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li class="">
-<p>HPE Microserver Gen8</p>
-<ul>
-<li class="">Xigmanas 13 : Main NAS for Media Center</li>
-</ul>
-</li>
-<li class="">
-<p>Unifi Switch Enterprise 8 PoE</p>
-<ul>
-<li class="">Main Switch</li>
-</ul>
-</li>
-<li class="">
-<p>Access Point U6 In-Wall</p>
-</li>
-<li class="">
-<p>Access Point U6 Pro(運送中)</p>
-</li>
-</ul>
-<h1>內容介紹</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi系列">Unifi系列<a href="https://blog.kiwireich.com/2024/01/30-01#unifi%E7%B3%BB%E5%88%97" class="hash-link" aria-label="Unifi系列的直接連結" title="Unifi系列的直接連結" translate="no">​</a></h2>
-<p>其實主打的就是一個騷包....</p>
-<p>想說把新家的IT基礎設備換成類商用等級的,並且可以用一個中控台直接apply設定到AP,應該會比較方便,並且剛好被老家之前換的<strong>TP-Link Deco X75</strong>雷到,高單價的Mesh AP居然沒有whitelist mode的MAC Address filter功能...</p>
-<p>原來想說房子不大用台<strong>U6 In-Wall</strong>就可以搞定,無奈位置不好電視牆背後的空間訊號都不好</p>
-<p>所以再買台<strong>U6 Pro</strong>來補一下</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="hpe-microserver-gen8">HPE Microserver Gen8<a href="https://blog.kiwireich.com/2024/01/30-01#hpe-microserver-gen8" class="hash-link" aria-label="HPE Microserver Gen8的直接連結" title="HPE Microserver Gen8的直接連結" translate="no">​</a></h2>
-<p>這台是舊機本來有兩台,不過因為老家的ASUS Server硬體掛了(10年左右也夠本了)所以得挪用一台回老家充當NAS使用,剩下的一台就直接<strong>10GbE NIC + 16TB HDD X4</strong>變成一台有<strong>48T</strong>可用空間的<strong>raidz1</strong> NAS</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="asus-ts110-e14">ASUS TS110-E14<a href="https://blog.kiwireich.com/2024/01/30-01#asus-ts110-e14" class="hash-link" aria-label="ASUS TS110-E14的直接連結" title="ASUS TS110-E14的直接連結" translate="no">​</a></h2>
-<p>這台沒什麼懸念就是<strong>Esxi Server</strong>,不過在建構基礎網路環境的時候還是很痛</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="freebsd-14-gateway">FreeBSD 14 Gateway<a href="https://blog.kiwireich.com/2024/01/30-01#freebsd-14-gateway" class="hash-link" aria-label="FreeBSD 14 Gateway的直接連結" title="FreeBSD 14 Gateway的直接連結" translate="no">​</a></h3>
-<p>沿用過去的習慣,Gateway還是選用老牌可靠的FreeBSD+pf+ipfw</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="網路架構">網路架構<a href="https://blog.kiwireich.com/2024/01/30-01#%E7%B6%B2%E8%B7%AF%E6%9E%B6%E6%A7%8B" class="hash-link" aria-label="網路架構的直接連結" title="網路架構的直接連結" translate="no">​</a></h4>
-<p>本來是想要全部用一個C class子網路搞定所有的（這樣可以簡化架構,只是沒有在我手上跟殘廢沒兩樣的DMZ區隔）結果發現因為<strong>NAT Loopback</strong>問題導致內部網路沒辦法Access<del>我對外的Service所以只能再次改回原來的WAN+LAN+DMZ的架構</del>修改pf設定後解決了這個問題-參考<a href="https://www.twbsd.org/cht/book/new/ch12.htm" target="_blank" rel="noopener noreferrer" class="">這裡</a></p>
-<div class="language-shell codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-shell codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># Nat Loopback</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">no nat on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> to </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">rdr on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"> to </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$ext_ip</span><span class="token plain"> port </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">25</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">165</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">993</span><span class="token plain"> </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token plain"> -</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">192.168</span><span class="token plain">.0.2</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">nat on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"> to </span><span class="token number" style="color:hsl(29, 54%, 61%)">192.168</span><span class="token plain">.0.2 port </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">25</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">165</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">993</span><span class="token plain"> </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token plain"> -</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><br></div></code></pre></div></div>
-<p>所以最終還是整回一個C Class subnet解決</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="archlinux-dnsmasqunifi">Archlinux Dnsmasq+Unifi<a href="https://blog.kiwireich.com/2024/01/30-01#archlinux-dnsmasqunifi" class="hash-link" aria-label="Archlinux Dnsmasq+Unifi的直接連結" title="Archlinux Dnsmasq+Unifi的直接連結" translate="no">​</a></h3>
-<p>這個算是本次的大型地雷的一部份,在原始的構想中我是打算把<strong>dnsmasq</strong>還有<strong>Unifi Network Application</strong>都用docker container掛起來就好了結果</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="dnsmasq">Dnsmasq<a href="https://blog.kiwireich.com/2024/01/30-01#dnsmasq" class="hash-link" aria-label="Dnsmasq的直接連結" title="Dnsmasq的直接連結" translate="no">​</a></h4>
-<p>用Docker是可以跑得起來,但是因為IP區段的關係加上我沒有認真去研究Mapping,所以就出現了,service雖然有跑起來,但是其他client根本沒有辦法正常跑dhcp跟dns,搞了半天一把dnsmasq移到獨立的VM上就好了什麼都不用改....</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-network-application">Unifi Network Application<a href="https://blog.kiwireich.com/2024/01/30-01#unifi-network-application" class="hash-link" aria-label="Unifi Network Application的直接連結" title="Unifi Network Application的直接連結" translate="no">​</a></h4>
-<p>這個就更氣人,不是依照說明搭配的<strong>mongodb</strong>有問題就是mongodb搞定後controller因為java問題無法正確跑出網頁...看了原來落落長的說明之後發現只需要在<strong>Archlinux</strong>有安裝yay的狀態下</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">yay </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-S</span><span class="token plain"> unifi</span><br></div></code></pre></div></div>
-<p>然後只要確認jre的version是17就好了....一行指定搞定所有.....</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas">XigmaNAS<a href="https://blog.kiwireich.com/2024/01/30-01#xigmanas" class="hash-link" aria-label="XigmaNAS的直接連結" title="XigmaNAS的直接連結" translate="no">​</a></h3>
-<p>有鑑於Docker後端及一些系統的備份需求,我掛了一個ZFS Mirror的NAS透過nfs掛到各server上進行基本備份, 後續會搭配自建的Git server一併做整體內部的專案管理</p>
-<p>另外,老家的機器之前是直接在Esxi上加HDD做TEMP供BT download或是其他系統需要的容量擴充使用,但是在這次的移機中我也飽受因為沒有同時加掛該HDD導致某些VM開不起來</p>
-<p>所以這次我就把Temp HDD掛在XigmaNAS內再走nfs export出去</p>
-<h1>酸爽的過程重點</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas無法加掛temp槽">XigmaNAS無法加掛Temp槽<a href="https://blog.kiwireich.com/2024/01/30-01#xigmanas%E7%84%A1%E6%B3%95%E5%8A%A0%E6%8E%9Btemp%E6%A7%BD" class="hash-link" aria-label="XigmaNAS無法加掛Temp槽的直接連結" title="XigmaNAS無法加掛Temp槽的直接連結" translate="no">​</a></h2>
-<p>不知道是啥原因,我的XigmaNAS就是沒辦法加上Temp槽,所以最後我只好再加開一台VM以及其配套PCI Passthrough的硬體去跑一個單獨的XigmaNAS專做Temp export使用</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi系列-1">Unifi系列<a href="https://blog.kiwireich.com/2024/01/30-01#unifi%E7%B3%BB%E5%88%97-1" class="hash-link" aria-label="Unifi系列的直接連結" title="Unifi系列的直接連結" translate="no">​</a></h2>
-<p>如同前面提到的,該死的Unifi-Network-Application沒辦法在Docker上好好的運作...加上Dnsmasq也不順所以最終多開了一台VM</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wifi-ap位置不良">WiFi AP位置不良<a href="https://blog.kiwireich.com/2024/01/30-01#wifi-ap%E4%BD%8D%E7%BD%AE%E4%B8%8D%E8%89%AF" class="hash-link" aria-label="WiFi AP位置不良的直接連結" title="WiFi AP位置不良的直接連結" translate="no">​</a></h2>
-<p>裝潢設計的時候大概我的腦子被什麼東西啃了,所以U6 In-Wall的安裝位置不好,會背對兩個臥室及兩個洗手間導致訊號不好...所以只好在加裝一顆U6 Pro提早達成Unifi無性增殖...</p>
-<h1>結論</h1>
-<p>住在新家是個很高興的事情,但是過程中的搬家卻不是....使用新的Server及變更架構是很高興(?)的事情,但是硬體爆掉得緊急救援以及大量資料搬遷卻不是....</p>
-<p>一些詳細的設定變更部份我會再update到wiki裡面去</p>]]></content:encoded>
-            <category>Life</category>
-            <category>Linux</category>
             <category>Old-Blog</category>
         </item>
     </channel>

@@ -4,10 +4,50 @@
         <title>Kiwi Reich Blog</title>
         <link>https://blog.kiwireich.com/ja/</link>
         <description>Kiwi Reich Blog</description>
-        <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
+        <item>
+            <title><![CDATA[M2TW Mod 開発が大きく前進！]]></title>
+            <link>https://blog.kiwireich.com/ja/2026/12/17-01</link>
+            <guid>https://blog.kiwireich.com/ja/2026/12/17-01</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[大量のトークンを消費して到達した M2TW Mod の実験成果：国家・政体転換、戦略物資に基づく部隊 Re-Arm と将軍抜擢、38 勢力統合による M2EX-Mod-Factory アーキテクチャ検証、そして兵種ビジュアル図鑑サイトの構築。]]></description>
+            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。</p></div></div>
+<p>大量のトークンを燃やした末に、理想の Mod がまた一歩前進しました。</p>
+<h1>現在の実験成果</h1>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="国家転換">国家転換<a href="https://blog.kiwireich.com/ja/2026/12/17-01#%E5%9B%BD%E5%AE%B6%E8%BB%A2%E6%8F%9B" class="hash-link" aria-label="国家転換 への直接リンク" title="国家転換 への直接リンク" translate="no">​</a></h2>
+<p>これは先週の時点で完成していた部分で、Script を使ってプレイヤーの国家を切り替えられるようになりました。実験対象は「ドイツ騎士団 → プロイセン公国」。すでに安定して動作しているため、今後は国家改制や政体変更もすべて標準 Event として組み込めます。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="部隊-re-arm-と城内での将軍抜擢leader--heir">部隊 Re-Arm と城内での将軍抜擢（Leader / Heir）<a href="https://blog.kiwireich.com/ja/2026/12/17-01#%E9%83%A8%E9%9A%8A-re-arm-%E3%81%A8%E5%9F%8E%E5%86%85%E3%81%A7%E3%81%AE%E5%B0%86%E8%BB%8D%E6%8A%9C%E6%93%A2leader--heir" class="hash-link" aria-label="部隊 Re-Arm と城内での将軍抜擢（Leader / Heir） への直接リンク" title="部隊 Re-Arm と城内での将軍抜擢（Leader / Heir） への直接リンク" translate="no">​</a></h2>
+<p>今週完成した新しい Script で、タイトル以上に中身は複雑です。いくつかの重要な技術指標のテスト完了を意味しています：</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="背景の戦略物資と条件判定">背景の戦略物資と条件判定<a href="https://blog.kiwireich.com/ja/2026/12/17-01#%E8%83%8C%E6%99%AF%E3%81%AE%E6%88%A6%E7%95%A5%E7%89%A9%E8%B3%87%E3%81%A8%E6%9D%A1%E4%BB%B6%E5%88%A4%E5%AE%9A" class="hash-link" aria-label="背景��の戦略物資と条件判定 への直接リンク" title="背景の戦略物資と条件判定 への直接リンク" translate="no">​</a></h3>
+<p>Re-Arm は単に資金を消費するだけでなく、十分な戦略物資の備蓄を満たす必要があります（バニラには存在しない仕組みです）。このテストが通ったことで、裏側で計算される物資システムの基本部分がひとまず開通しました。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="script-による-unit-変換のコア">Script による Unit 変換のコア<a href="https://blog.kiwireich.com/ja/2026/12/17-01#script-%E3%81%AB%E3%82%88%E3%82%8B-unit-%E5%A4%89%E6%8F%9B%E3%81%AE%E3%82%B3%E3%82%A2" class="hash-link" aria-label="Script による Unit 変換のコア への直接リンク" title="Script による Unit 変換のコア への直接リンク" translate="no">​</a></h3>
+<p>ここは M2EX の Script 機能を活用してユニットの置換を実現しています。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="unitinfo-ui-への-re-arm--promote-ボタン追加">UnitInfo UI への Re-Arm / Promote ボタン追加<a href="https://blog.kiwireich.com/ja/2026/12/17-01#unitinfo-ui-%E3%81%B8%E3%81%AE-re-arm--promote-%E3%83%9C%E3%82%BF%E3%83%B3%E8%BF%BD%E5%8A%A0" class="hash-link" aria-label="UnitInfo UI への Re-Arm / Promote ボタン追加 への直接リンク" title="UnitInfo UI への Re-Arm / Promote ボタン追加 への直接リンク" translate="no">​</a></h3>
+<p>ここは本来かなり厄介でしたが、無事に攻略できました。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="leader--heir-の位置と条件判定による-promote">Leader / Heir の位置と条件判定による Promote<a href="https://blog.kiwireich.com/ja/2026/12/17-01#leader--heir-%E3%81%AE%E4%BD%8D%E7%BD%AE%E3%81%A8%E6%9D%A1%E4%BB%B6%E5%88%A4%E5%AE%9A%E3%81%AB%E3%82%88%E3%82%8B-promote" class="hash-link" aria-label="Leader / Heir の位置と条件判定による Promote への直接リンク" title="Leader / Heir の位置と条件判定による Promote への直接リンク" translate="no">​</a></h3>
+<p>ここでも何度か躓きましたが、なんとか解決しました。</p>
+<p>これで、私の Mod の根幹となる「国家変更」と「兵種変換／抜擢メカニズム全体」の基礎固めはほぼ完了です。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiwi-mod-10">Kiwi Mod 1.0<a href="https://blog.kiwireich.com/ja/2026/12/17-01#kiwi-mod-10" class="hash-link" aria-label="Kiwi Mod 1.0 への直接リンク" title="Kiwi Mod 1.0 への直接リンク" translate="no">​</a></h2>
+<p>一見すると地味に見えますが、実はかなり大きな成果です。このいわゆる <code>Kiwi Mod 1.0</code> は、平たく言えば「Mod 継ぎ接ぎモンスター」——<code>ROCSS@M2EX 1.0</code> をベースに他の 15 個の Mod を統合し、38 勢力を含むテスト版 Mod を組み上げたものです。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-仕様の実証">M2EX 仕様の実証<a href="https://blog.kiwireich.com/ja/2026/12/17-01#m2ex-%E4%BB%95%E6%A7%98%E3%81%AE%E5%AE%9F%E8%A8%BC" class="hash-link" aria-label="M2EX 仕様の実証 への直接リンク" title="M2EX 仕様の実証 への直接リンク" translate="no">​</a></h3>
+<p>M2EX のドキュメントには Faction 上限突破だの何だのと書かれていますが、実際にバニラの 31 勢力上限を超えた Mod はこれまで存在しませんでした。一方でマップに関しては、981 プロヴィンスもの超巨大マップを作り上げ、バニラの 199 プロヴィンス制限を突破できることを証明した <code>ROCSS</code> チームに感謝です。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m2ex-mod-factory-コアツールの検証成功">M2EX-Mod-Factory コアツールの検証成功<a href="https://blog.kiwireich.com/ja/2026/12/17-01#m2ex-mod-factory-%E3%82%B3%E3%82%A2%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E6%A4%9C%E8%A8%BC%E6%88%90%E5%8A%9F" class="hash-link" aria-label="M2EX-Mod-Factory コアツールの検証成功 への直接リンク" title="M2EX-Mod-Factory コアツールの検証成功 への直接リンク" translate="no">​</a></h3>
+<p>現在 <code>M2EX-Mod-Factory</code> の UI はまだ散らかった状態ですが、この実験版 <code>Kiwi Mod 1.0</code> によって、ツールの基盤アーキテクチャと動作モデルが正しく、かつ高効率であることが証明されました。厳密に言えば、この Mod は <code>Antigravity</code> が ROCSS の設定ファイルを手作業で書き換えて作ったのではなく、各 Mod を解析したうえで JSON 設定を通してツールに組み立てさせたものです（まだ完成した UI ではなく、AI に Python コードと JSON を直接実行させて出力した形ではありますが）。</p>
+<p>今後各機能をモジュール化していけば、このツールを使って本格的な <code>Kiwi Mod 1.x</code> や <code>2.x</code> の制作に進めます。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mod-兵種ビジュアル図鑑">Mod 兵種ビジュアル図鑑<a href="https://blog.kiwireich.com/ja/2026/12/17-01#mod-%E5%85%B5%E7%A8%AE%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E5%9B%B3%E9%91%91" class="hash-link" aria-label="Mod 兵種ビジュアル図鑑 への直接リンク" title="Mod 兵種ビジュアル図鑑 への直接リンク" translate="no">​</a></h2>
+<p>M2TW や RTW の Mod 制作を経験した人なら分かると思いますが、煩雑でミスしやすいテキスト設定に加えて、もう一つ非常に骨が折れるのが「兵種モデルの選定と移植」です。この部分は <code>M2EX-Mod-Factory</code> によってほぼ解決済みです（具体的な仕組みは私の Wiki をご覧ください）。</p>
+<p>ただ、ツールにも最後に一つ課題が残ります。ツール側は「制作者がそのモデルをどんな兵種として設定し、どの勢力に所属させ、どの建物や条件で生産させたいか」までは分からないのです。従来は Modder が自分でファイルを探し、ゲームを起動してモデルを確認し、一つずつ手作業で調整していました。現在はツールが JSON 設定から大量のモデル設定・EDU 補正・建物対応を自動生成できるため、問題は一点に収斂しました——信頼できる図鑑がなければ、制作者がモデルを選びながら設定を書きにくい、ということです。</p>
+<p>そこで、ビジュアル図鑑サイト <a href="https://codex.kiwireich.com/" target="_blank" rel="noopener noreferrer" class="">Codex for M2TW Mods</a> を立ち上げました。現在もブラッシュアップ中ですが、完成すれば本格的な図鑑百科となり、最終的には兵種だけでなく関連する美術アセット全体も図鑑化する予定です。</p>
+<h1>まとめ</h1>
+<p>さて、M2TW プレイヤー以外の読者からすれば「おい、一体何の話をしているんだ！？」という記事だったと思います。ただ、2006 年に私と同じく M2TW に心を揺さぶられ、この 20 年間ずっと忘れられず、理想の Mod 像を抱き続け、そして CA が頑なに M3TW を出さないことに腹を立てている人なら、きっと私と同じように興奮してくれるはずです！！</p>
+<p>冗談はさておき、往年のプレイヤーにはまず M2EX を導入してみることをおすすめします。もちろん私の最終的な願いは、M2EX が最終的に OpenTW のようなオープンソースの新エンジンへと進化し、M2TW の Mod フォーマットをそのまま読み込んで 2026 年代仕様の新作として遊べるようになることです。</p>]]></content:encoded>
+            <category>M2TW</category>
+            <category>AI</category>
+            <category>VibeCoding</category>
+        </item>
         <item>
             <title><![CDATA[楽しい 12 月？]]></title>
             <link>https://blog.kiwireich.com/ja/2026/12/15-01</link>
@@ -180,7 +220,7 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="dell-latitude-5411">Dell Latitude 5411<a href="https://blog.kiwireich.com/ja/2026/09/01-01#dell-latitude-5411" class="hash-link" aria-label="Dell Latitude 5411 への直接リンク" title="Dell Latitude 5411 への直接リンク" translate="no">​</a></h4>
 <p>ゲーム用途という点では、独立 GPU もなくメモリも 8GB しかないため、正直まったく戦力にならないマシンです。しかしこのマシンが存在するおかげで、これまで Steam Deck が担っていた「ちょっとした Linux デスクトップ」の役割を置き換えることができました。
 だからこそ、Steam Deck を他の用途へ回す余裕が生まれたわけです。</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="msi-gl73">MSI GL73<a href="https://blog.kiwireich.com/ja/2026/09/01-01#msi-gl73" class="hash-link" aria-label="MSI GL73 への直接��リンク" title="MSI GL73 への直接リンク" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="msi-gl73">MSI GL73<a href="https://blog.kiwireich.com/ja/2026/09/01-01#msi-gl73" class="hash-link" aria-label="MSI GL73 への直接リンク" title="MSI GL73 への直接リンク" translate="no">​</a></h4>
 <p>NVIDIA RTX 2060 Mobile を搭載したこのゲーミングノート PC は、現在私が所有している中で最もゲーム性能が高いマシンであり、OS もゲームに最適な Windows です。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="問題点">問題点<a href="https://blog.kiwireich.com/ja/2026/09/01-01#%E5%95%8F%E9%A1%8C%E7%82%B9" class="hash-link" aria-label="問題点 への直接リンク" title="問題点 への直接リンク" translate="no">​</a></h3>
 <p>理想はとても素晴らしいのですが、現実はあまりに厳しく、手を付け始める前から問題が見つかりました。</p>
@@ -229,13 +269,13 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <ruby><font color="red" size="+3">しかし</font></ruby>、みんなそれまで待ちきれず、開発チームが修正する前に他の改造版を使ったり mod を当てたりしていました。その結果、改造版を使っていた環境ではそのまま新版にアップデートしても動かず、その後の苦難に満ちた経緯へと繋がってしまいました。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="紆余曲折の過程">紆余曲折の過程<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E7%B4%86%E4%BD%99%E6%9B%B2%E6%8A%98%E3%81%AE%E9%81%8E%E7%A8%8B" class="hash-link" aria-label="紆余曲折の過程 への直接リンク" title="紆余曲折の過程 への直接リンク" translate="no">​</a></h3>
 <p>このおじさんが<ruby><font color="lightblue"><del>当時のベストソリューションを積極的に導入した</del></font><rp>(</rp><rt><font color="red">6〜7ヶ月待てずにうっかり手を出した</font></rt><rp>)</rp></ruby>せいで、アップデート後は <code>lidarr</code> の config を丸ごと<ruby><font color="red" size="+3">すべて削除</font></ruby>してから、最初から再設定とファイルのインポートをやり直す羽目になりました....いやはや..本当に長くて骨の折れる作業でした....</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新旧の違い">新旧の違い<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E6%96%B0%E6%97%A7%E3%81%AE%E9%81%95%E3%81%84" class="hash-link" aria-label="新旧の�違い への直接リンク" title="新旧の違い への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新旧の違い">新旧の違い<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E6%96%B0%E6%97%A7%E3%81%AE%E9%81%95%E3%81%84" class="hash-link" aria-label="新旧の違い への直接リンク" title="新旧の違い への直接リンク" translate="no">​</a></h3>
 <p>最大の違いは、修正後の <code>lidarr</code> でも依然として <code>text search</code> を使って以前のようにアーティスト名やアルバム名を直接検索して <code>add new</code> することはできず、先に <code>Musicbrainz</code> でそのアーティストの <code>Artist ID</code> やアルバムの <code>Release group ID</code> を調べる必要がある点です。</p>
 <p>そして <code>lidarr</code> の <code>add new</code> で次のように入力します。</p>
 <div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">lidarr:</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&lt;</span><span class="token plain">artist ID/Release group ID</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><br></div></code></pre></div></div>
 <p>あとは以前と同様に、表示された候補から選んで <code>lidarr</code> に追加します。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="字幕関連">字幕関連<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E5%AD%97%E5%B9%95%E9%96%A2%E9%80%A3" class="hash-link" aria-label="字幕関連 への直接リンク" title="字幕関連 への直接リンク" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="経緯">経緯<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E7%B5%8C%E7%B7%AF" class="hash-link" aria-label="経緯 への直接リンク" title="経緯 への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="経緯">経緯<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E7%B5%8C%E7%B7%AF" class="hash-link" aria-label="経緯 への直接リンク" title="�経緯 への直接リンク" translate="no">​</a></h3>
 <p>大した理由ではありませんが、以前使っていた <code>ChineseSubtitle</code> の作者が忙しすぎて開発を放棄してしまったからです...</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="乗り換え先">乗り換え先<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E5%85%88" class="hash-link" aria-label="乗り換え先 への直接リンク" title="乗り換え先 への直接リンク" translate="no">​</a></h3>
 <p>少し探して <a href="https://www.bazarr.media/" target="_blank" rel="noopener noreferrer" class="">Bazarr</a> に乗り換えました。手順は同じようにシンプルで、docker で動かすだけです。</p>
@@ -636,7 +676,7 @@ Updated: 同僚の iOS 端末を借りて <code>singbox</code> アプリを試�
 <p>Ansible は RedHat が開発した自動化ツールで、Python と SSH を通じて 1 台の <code>control machine</code> rules them all を実現するものです。
 以前も試してみたことがなかったわけではありませんが、当時の私には Ansible は遅くて複雑で分かりにくいだけのツールに思えたので……入門的なところを少し触っただけで諦めてしまいました。
 ところが今回はどこかで急に開眼したのか、書いているうちにどんどんあれもこれも詰め込むようになってしまいました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="関連チュートリアル">関連チュートリアル<a href="https://blog.kiwireich.com/ja/2024/11/14-01#%E9%96%A2%E9%80%A3%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB" class="hash-link" aria-label="関��連チュートリアル への直接リンク" title="関連チュートリアル への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="関連チュートリアル">関連チュートリアル<a href="https://blog.kiwireich.com/ja/2024/11/14-01#%E9%96%A2%E9%80%A3%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB" class="hash-link" aria-label="関連チュートリアル への直接リンク" title="関連チュートリアル への直接リンク" translate="no">​</a></h2>
 <p>これから Ansible を使ってみたい入門者向けの参考ドキュメントと動画も紹介しておきます。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="documents">Documents<a href="https://blog.kiwireich.com/ja/2024/11/14-01#documents" class="hash-link" aria-label="Documents への直接リンク" title="Documents への直接リンク" translate="no">​</a></h3>
 <ul>
@@ -810,7 +850,7 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
 <p>ただ、あとになって気づいたのですが、ドライポット（乾鍋）と羊肉スープを二色鍋（鴛鴦鍋）で一緒にするのはやめた方がいいですね……汁なしの方が焦げついてしまいます……。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="パエリアなんちゃって版">パエリア（なんちゃって版）<a href="https://blog.kiwireich.com/ja/2024/03/28-01#%E3%83%91%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%AA%E3%82%93%E3%81%A1%E3%82%83%E3%81%A3%E3%81%A6%E7%89%88" class="hash-link" aria-label="パエリア（なんちゃって版） への直接リンク" title="パエリア（なんちゃって版） への直接リンク" translate="no">​</a></h2>
 <p>こちらは妻と子どもを連れて大有梯田公園へ遊びに行ったときにパエリアを食べて、「自分でも作ってみよう！」と急に思い立って作った試作第 1 号です。なんちゃって版と呼ぶのは、高価なサフランを使っていないからです……。</p>
-<p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/paella01.jpg" alt="パエリア（なんちゃって版）" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/paella01.jpg" alt="パエリア（なんちゃっ�て版）" class="img_ev3q"></p>
 <h1>おわりに</h1>
 <p>料理をするのは本当に楽しいですね……思わず自分用のレシピ集でも書こうかと思ってしまいます……（いや、レシピを書くには写真がたくさん要るからやっぱりやめておこう……）。
 うちの子はパスタが大好きみたいなので、今後はしばらく美味しいパスタの作り方を少し研究してみようと思います……。</p>
@@ -846,100 +886,6 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
             <category>Linux</category>
             <category>Windows</category>
             <category>FreeBSD</category>
-            <category>Old-Blog</category>
-        </item>
-        <item>
-            <title><![CDATA[New Server! New IT Device!]]></title>
-            <link>https://blog.kiwireich.com/ja/2024/01/30-01</link>
-            <guid>https://blog.kiwireich.com/ja/2024/01/30-01</guid>
-            <pubDate>Tue, 30 Jan 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[新しいおもちゃ～～～]]></description>
-            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。</p></div></div>
-<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は旧サイトのアーカイブから転載されたものです。</p></div></div>
-<p>先日ようやく新居の内装と引っ越しが完了しました。<ruby><font color="lightblue"><del>世代交代</del></font><rp>(</rp><rt><font color="red">新しいもの好き</font></rt><rp>)</rp></ruby>の精神にのっとり、新居のネットワーク機器や関連サーバーもほぼ一新したため、機材の入れ替えや設定まわりのメモを少し残しておこうと思います。</p>
-<h1>ハードウェア紹介</h1>
-<ul>
-<li class="">
-<p>ASUS TS110-E14</p>
-<ul>
-<li class="">
-<p>現在のメイン ESXi サーバー。目下以下の VM を稼働中</p>
-<ul>
-<li class="">
-<p>FreeBSD 14-release X1 : Gateway + Firewall</p>
-</li>
-<li class="">
-<p>Archlinux X1 : DHCPd + DNS + Unifi Network Application</p>
-</li>
-<li class="">
-<p>PhotonOS 5 X3 : コンテナ用 Docker ホスト</p>
-</li>
-<li class="">
-<p>Xigmanas 13 With PCI passthrough X2 : サーバーバックアップおよび Temp 用</p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li class="">
-<p>HPE Microserver Gen8</p>
-<ul>
-<li class="">Xigmanas 13 : メディアセンター用メイン NAS</li>
-</ul>
-</li>
-<li class="">
-<p>Unifi Switch Enterprise 8 PoE</p>
-<ul>
-<li class="">メインスイッチ</li>
-</ul>
-</li>
-<li class="">
-<p>Access Point U6 In-Wall</p>
-</li>
-<li class="">
-<p>Access Point U6 Pro (配送中)</p>
-</li>
-</ul>
-<h1>詳細紹介</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-シリーズ">Unifi シリーズ<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA" class="hash-link" aria-label="Unifi シリーズ への直接リンク" title="Unifi シリーズ への直接リンク" translate="no">​</a></h2>
-<p>狙いはズバリ、見栄えと自己満足です……。</p>
-<p>新居の IT インフラを準エンタープライズ級のものに入れ替え、1 つの管理コンソールから AP へ一括設定反映（apply）できるようにすれば楽だろうと思いました。ちょうど以前実家で導入した <strong>TP-Link Deco X75</strong> に痛い目（高価格帯の Mesh AP なのにホワイトリスト方式の MAC アドレスフィルタ機能がないとは……）に遭ったばかりだったこともあります。</p>
-<p>最初は家もそこまで広くないので <strong>U6 In-Wall</strong> 1 台で足りると思っていたのですが、設置場所が悪くテレビボード裏側の部屋の電波がかなり弱くなってしまいました。</p>
-<p>そのため <strong>U6 Pro</strong> をもう 1 台買い足して補完することにしました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="hpe-microserver-gen8">HPE Microserver Gen8<a href="https://blog.kiwireich.com/ja/2024/01/30-01#hpe-microserver-gen8" class="hash-link" aria-label="HPE Microserver Gen8 への直接リンク" title="HPE Microserver Gen8 への直接リンク" translate="no">​</a></h2>
-<p>こちらは旧環境から使っているマシンで元々 2 台ありました。ただ実家の ASUS サーバーのハードウェアが故障してしまったため（10 年ほど使ったので十分元は取りました）、1 台は実家へ移して NAS として使うことになりました。残った 1 台に <strong>10GbE NIC + 16TB HDD × 4</strong> を載せ、実効容量 <strong>48TB</strong> の <strong>raidz1</strong> NAS に仕立てています。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="asus-ts110-e14">ASUS TS110-E14<a href="https://blog.kiwireich.com/ja/2024/01/30-01#asus-ts110-e14" class="hash-link" aria-label="ASUS TS110-E14 への直接リンク" title="ASUS TS110-E14 への直接リンク" translate="no">​</a></h2>
-<p>こちらは迷うことなく <strong>ESXi サーバー</strong> として運用しますが、ベースとなるネットワーク環境の構築はやはりなかなか骨が折れました。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="freebsd-14-gateway">FreeBSD 14 Gateway<a href="https://blog.kiwireich.com/ja/2024/01/30-01#freebsd-14-gateway" class="hash-link" aria-label="FreeBSD 14 Gateway への直接リンク" title="FreeBSD 14 Gateway への直接リンク" translate="no">​</a></h3>
-<p>これまでの習慣通り、ゲートウェイには老舗で信頼性の高い FreeBSD + pf + ipfw を選択しました。</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="ネットワーク構成">ネットワーク構成<a href="https://blog.kiwireich.com/ja/2024/01/30-01#%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A7%8B%E6%88%90" class="hash-link" aria-label="ネットワーク構成 への直接リンク" title="ネットワーク構成 への直接リンク" translate="no">​</a></h4>
-<p>当初はすべてを 1 つの C クラスサブネットにまとめてシンプルにするつもりでした（自分の手元ではあまり意味をなしていなかった DMZ 分離をなくす形）。ところが <strong>NAT Loopback</strong> の問題により内部ネットワークから~~外部公開サービスにアクセスできなくなったため、再び元の WAN+LAN+DMZ 構成に戻すしかないかと思いましたが、~~pf の設定を修正してこの問題を解決できました（<a href="https://www.twbsd.org/cht/book/new/ch12.htm" target="_blank" rel="noopener noreferrer" class="">こちら</a>を参考）。</p>
-<div class="language-shell codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-shell codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># Nat Loopback</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">no nat on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> to </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">rdr on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"> to </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$ext_ip</span><span class="token plain"> port </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">25</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">165</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">993</span><span class="token plain"> </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token plain"> -</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">192.168</span><span class="token plain">.0.2</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">nat on </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><span class="token plain"> proto tcp from </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_net</span><span class="token plain"> to </span><span class="token number" style="color:hsl(29, 54%, 61%)">192.168</span><span class="token plain">.0.2 port </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">{</span><span class="token plain"> </span><span class="token number" style="color:hsl(29, 54%, 61%)">25</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">165</span><span class="token plain">, </span><span class="token number" style="color:hsl(29, 54%, 61%)">993</span><span class="token plain"> </span><span class="token punctuation" style="color:hsl(220, 14%, 71%)">}</span><span class="token plain"> -</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><span class="token plain"> </span><span class="token variable" style="color:hsl(207, 82%, 66%)">$int_if</span><br></div></code></pre></div></div>
-<p>というわけで、最終的には予定通り 1 つの C クラスサブネット構成に落ち着きました。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="archlinux-dnsmasq--unifi">Archlinux Dnsmasq + Unifi<a href="https://blog.kiwireich.com/ja/2024/01/30-01#archlinux-dnsmasq--unifi" class="hash-link" aria-label="Archlinux Dnsmasq + Unifi への直接リンク" title="Archlinux Dnsmasq + Unifi への直接リンク" translate="no">​</a></h3>
-<p>今回の大きなハマりポイントの一つがここでした。当初の構想では <strong>dnsmasq</strong> も <strong>Unifi Network Application</strong> も Docker コンテナでサクッと立てるつもりだったのですが……。</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="dnsmasq">Dnsmasq<a href="https://blog.kiwireich.com/ja/2024/01/30-01#dnsmasq" class="hash-link" aria-label="Dnsmasq への直接リンク" title="Dnsmasq への直接リンク" translate="no">​</a></h4>
-<p>Docker で起動自体はできるものの、IP セグメントの絡みと自分がマッピングを真面目に調査しなかったせいで、サービスは動いているのに他のクライアントがまったく正常に DHCP と DNS を使えない状態に。散々格闘した末、dnsmasq を独立した VM に移したら何も変えずにあっさり動きました……。</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-network-application">Unifi Network Application<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-network-application" class="hash-link" aria-label="Unifi Network Application への直接リンク" title="Unifi Network Application への直接リンク" translate="no">​</a></h4>
-<p>こちらはさらに厄介で、手順通りに合わせたはずの <strong>mongodb</strong> が動かないかと思えば、mongodb が解決したら今度は Java の問題でコントローラーの Web 画面が正しく表示されない始末……。延々と長いドキュメントを読んだ末、<strong>Archlinux</strong> に yay が入っていればこれだけで済むことが判明しました。</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">yay </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">-S</span><span class="token plain"> unifi</span><br></div></code></pre></div></div>
-<p>あとは JRE のバージョンが 17 であることを確認するだけ……。コマンド 1 行ですべて解決しました……。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas">XigmaNAS<a href="https://blog.kiwireich.com/ja/2024/01/30-01#xigmanas" class="hash-link" aria-label="XigmaNAS への直接リンク" title="XigmaNAS への直接リンク" translate="no">​</a></h3>
-<p>Docker のバックエンドや各種システムのバックアップ需要を見越して、ZFS Mirror 構成の NAS を構築し、NFS 経由で各サーバーへマウントして基本バックアップを取るようにしました。今後さらに自前の Git サーバーと連携させて内部プロジェクト全体を一元管理する予定です。</p>
-<p>また、実家のマシンでは以前 ESXi 上に直接 HDD を増設して BT ダウンロードなどの Temp 領域や容量拡張用に使っていましたが、今回のサーバー移行ではその HDD を同時にマウントし忘れたせいで一部の VM が起動しないトラブルに散々悩まされました。</p>
-<p>そこで今回は Temp 用 HDD を XigmaNAS 内にマウントし、そこから NFS でエクスポートする形に改めました。</p>
-<h1>苦戦したポイントまとめ</h1>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="xigmanas-に-temp-ドライブを追加できない問題">XigmaNAS に Temp ドライブを追加できない問題<a href="https://blog.kiwireich.com/ja/2024/01/30-01#xigmanas-%E3%81%AB-temp-%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C" class="hash-link" aria-label="XigmaNAS に Temp ドライブを追加できない問題 への直接リンク" title="XigmaNAS に Temp ドライブを追加できない問題 への直接リンク" translate="no">​</a></h2>
-<p>原因はよく分かりませんが、どうしても既存の XigmaNAS に Temp 用ドライブを追加できなかったため、最終的には独立した VM をもう 1 台立てて対応ハードウェアを PCI パススルーし、Temp エクスポート専用の XigmaNAS を別途走らせる羽目になりました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-シリーズ-1">Unifi シリーズ<a href="https://blog.kiwireich.com/ja/2024/01/30-01#unifi-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-1" class="hash-link" aria-label="Unifi シリーズ への直接リンク" title="Unifi シリーズ への直接リンク" translate="no">​</a></h2>
-<p>前述の通り、問題の Unifi-Network-Application がどうしても Docker 上でまともに動かず、さらに Dnsmasq も不調だったため、最終的に VM を 1 台余計に立てることになりました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wifi-ap-の設置場所ミス">WiFi AP の設置場所ミス<a href="https://blog.kiwireich.com/ja/2024/01/30-01#wifi-ap-%E3%81%AE%E8%A8%AD%E7%BD%AE%E5%A0%B4%E6%89%80%E3%83%9F%E3%82%B9" class="hash-link" aria-label="WiFi AP の設置場所ミス への直接リンク" title="WiFi AP の設置場所ミス への直接リンク" translate="no">​</a></h2>
-<p>内装設計のとき、自分の頭はいったい何かに齧られていたのか、U6 In-Wall の設置場所が悪く、2 つの寝室と 2 つのトイレに背中を向ける形になって電波が弱くなってしまいました……。おかげで U6 Pro を 1 台買い足し、早くも Unifi の無性生殖が始まってしまいました……。</p>
-<h1>まとめ</h1>
-<p>新居に住むのはとても嬉しいことですが、そこに至る引っ越し作業はまったく嬉しくありません……。新しいサーバーを導入して構成を変えるのは楽しい（？）ことですが、ハードウェアが壊れて緊急復旧したり大量のデータを移行したりするのは勘弁してほしいところです……。</p>
-<p>詳細な設定変更の内容については、また改めて Wiki の方へ追記していこうと思います。</p>]]></content:encoded>
-            <category>Life</category>
-            <category>Linux</category>
             <category>Old-Blog</category>
         </item>
     </channel>
