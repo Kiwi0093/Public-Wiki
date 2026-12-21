@@ -21,10 +21,17 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
       </div>
       <div className="card__body" style={{ fontSize: '0.9rem', paddingTop: '0.2rem' }}>
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
-          <li><a href="./HomeLab/Architecture/w-0001"><strong>Architecture（架構總覽）</strong></a></li>
-          <li><a href="./HomeLab/Linux/ArchLinux/w-0002"><strong>Linux</strong></a> / <a href="./HomeLab/FreeBSD/System/w-0042"><strong>FreeBSD</strong></a> / <a href="./HomeLab/Windows/w-0105"><strong>Windows</strong></a></li>
-          <li><a href="./HomeLab/Docker/Core/w-0048"><strong>Docker</strong></a> / <a href="./HomeLab/Network/Proxy/w-0076"><strong>Network</strong></a></li>
-          <li><a href="./HomeLab/Automation/KiwireichOps/w-0126"><strong>Automation (kiwireich-ops)</strong></a> / <a href="./HomeLab/Tools/SSH/w-0097"><strong>Tools</strong></a></li>
+          {/* CATEGORY_RECENT_HomeLab_START */}
+          <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/w-0140"><strong>kiwireich-ops (5) 目前使用現狀與節點納管盤點（2026-12）</strong></a></li>
+          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0128"><strong>kiwireich-ops (3) 無狀態 Ansible、Gitea Actions 與零信任金鑰輪換</strong></a></li>
+          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0127"><strong>kiwireich-ops (2) CLI 與零依賴 TUI 工具鏈</strong></a></li>
+          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0126"><strong>kiwireich-ops (1) 三層分離與跨混合雲私有雲控制平面架構</strong></a></li>
+          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0137"><strong>Docker - 輕量實用工具群：PairDrop、IT-Tools 與 Pingvin Share</strong></a></li>
+          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0136"><strong>Docker - UniFi Network Application：內網交換器與 AP 控制器</strong></a></li>
+          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0135"><strong>Docker - RomM：復古遊戲 ROM 庫與瀏覽器遊玩平台</strong></a></li>
+          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0134"><strong>Docker - Mealie：家庭食譜庫與採購清單管理</strong></a></li>
+          {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
       <div className="card__footer" style={{ borderTop: '1px solid var(--ifm-color-emphasis-100)', padding: '0.8rem 1rem' }}>
@@ -36,17 +43,25 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
   <div className="col col--4 margin-bottom--lg">
     <div className="card" style={{ height: '100%', border: '1px solid var(--ifm-color-emphasis-200)', borderRadius: '12px' }}>
       <div className="card__header" style={{ paddingBottom: '0.5rem' }}>
-        <h3>💻 <a href="./Dev/VibeCoding/Methodology/w-0122">Dev</a></h3>
+        <h3>💻 <a href="./vibe-coding-methodology">Dev</a></h3>
       </div>
       <div className="card__body" style={{ fontSize: '0.9rem', paddingTop: '0.2rem' }}>
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
-          <li><a href="./Dev/VibeCoding/Methodology/w-0122"><strong>Vibe Coding 實戰筆記</strong></a></li>
-          <li><a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops 開發復盤</strong></a></li>
-          <li><a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev</strong></a> / <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog & Wiki 改造</strong></a></li>
+          {/* CATEGORY_RECENT_Dev_START */}
+          <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0147"><strong>Docusaurus 改造 (4) i18n、fix-mdx.py 單一轉換邊界與雙 Repo Workflow 管線</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0146"><strong>Docusaurus 改造 (3) Wiki 頁面 CSS 與特殊區塊（側邊欄／首頁卡片／回饋條／最近更新）</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0145"><strong>Docusaurus 改造 (2) Blog 頁面 CSS 與特殊區塊（列表／內文／Archive／Tags）</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0144"><strong>Docusaurus 改造 (1) 整體 CSS、字體策略與 6 套 Neovim 主題色盤</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/Methodology/w-0143"><strong>AI 開發工具全域規則（Global Rules）放置路徑與個人設定範本</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog / Wiki 現代化改造：Obsidian SSOT、雙 Repo 單向同步與多語系自動管線</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev Vibe Coding 實戰：打造 M2EX-Mod-Factory 的 AI 協作架構</strong></a></li>
+          <li><code>2026-12-17</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding 實戰復盤：架構師立憲、優缺點與踩坑錄</strong></a></li>
+          {/* CATEGORY_RECENT_Dev_END */}
         </ul>
       </div>
       <div className="card__footer" style={{ borderTop: '1px solid var(--ifm-color-emphasis-100)', padding: '0.8rem 1rem' }}>
-        <small><a href="./Dev/VibeCoding/Methodology/w-0122">進入 Dev 筆記 →</a></small>
+        <small><a href="./vibe-coding-methodology">進入 Dev 筆記 →</a></small>
       </div>
     </div>
   </div>
@@ -58,10 +73,17 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
       </div>
       <div className="card__body" style={{ fontSize: '0.9rem', paddingTop: '0.2rem' }}>
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
-          <li><a href="./Games/PC/M2TW/w-0138"><strong>M2TW (M2EX-Mod-Factory)</strong></a></li>
-          <li><a href="./Games/PC/Battletech/w-0107"><strong>PC（Battletech / Pathfinder）</strong></a></li>
-          <li><a href="./Games/PS2/BerwickSaga/w-0115"><strong>PS2（Berwick Saga）</strong></a></li>
-          <li><a href="./Games/EmuDeck/w-0117"><strong>EmuDeck</strong></a></li>
+          {/* CATEGORY_RECENT_Games_START */}
+          <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/w-0142"><strong>M2EX-Mod-Factory (4) kiwi_mod_v1_0 實戰規格與 M2EX x64 踩坑紀錄</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/w-0141"><strong>M2EX-Mod-Factory (3) DB-First 架構、ROCSS 健檢與實機驗收閉環</strong></a></li>
+          <li><code>2026-12-17</code> <a href="./Games/PC/M2TW/w-0139"><strong>M2EX-Mod-Factory (2) 安裝部署與 Web 工坊使用指南</strong></a></li>
+          <li><code>2026-12-17</code> <a href="./Games/PC/M2TW/w-0138"><strong>M2EX-Mod-Factory (1) 工具概念與無素材配方架構</strong></a></li>
+          <li><code>2026-11-27</code> <a href="./Games/EmuDeck/w-0117"><strong>EmuDeck 安裝與跨平台配置 (Windows / Linux)</strong></a></li>
+          <li><code>2026-11-27</code> <a href="./Games/PC/PathfinderWoTR/w-0112"><strong>《Pathfinder: Wrath of the Righteous》巫妖骷髏夥伴存檔修改指南</strong></a></li>
+          <li><code>2026-11-27</code> <a href="./Games/PC/Battletech/w-0107"><strong>BattleTech Mod 修改總綱與實裝流程</strong></a></li>
+          <li><code>2026-09-01</code> <a href="./Games/PS2/BerwickSaga/w-0116"><strong>貝維克傳說（Berwick Saga）PS2 金手指與改造碼整理（AR2／RAW）</strong></a></li>
+          {/* CATEGORY_RECENT_Games_END */}
         </ul>
       </div>
       <div className="card__footer" style={{ borderTop: '1px solid var(--ifm-color-emphasis-100)', padding: '0.8rem 1rem' }}>
@@ -71,25 +93,6 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
   </div>
 
 </div>
-
----
-
-<!-- RECENT_UPDATES_START -->
-### 最近更新文章
-
-| 更新日期 | 分類 | 文章標題 |
-| :--- | :--- | :--- |
-| 2026-12-21 | `Dev` | [Docusaurus 改造 (4) i18n、`fix-mdx.py` 單一轉換邊界與雙 Repo Workflow 管線](./Dev/VibeCoding/BlogWiki/w-0147) |
-| 2026-12-21 | `Dev` | [Docusaurus 改造 (3) Wiki 頁面 CSS 與特殊區塊（側邊欄／首頁卡片／回饋條／最近更新）](./Dev/VibeCoding/BlogWiki/w-0146) |
-| 2026-12-21 | `Dev` | [Docusaurus 改造 (2) Blog 頁面 CSS 與特殊區塊（列表／內文／Archive／Tags）](./Dev/VibeCoding/BlogWiki/w-0145) |
-| 2026-12-21 | `Dev` | [Docusaurus 改造 (1) 整體 CSS、字體策略與 6 套 Neovim 主題色盤](./Dev/VibeCoding/BlogWiki/w-0144) |
-| 2026-12-21 | `Dev` | [AI 開發工具全域規則（Global Rules）放置路徑與個人設定範本](./Dev/VibeCoding/Methodology/w-0143) |
-| 2026-12-21 | `Games` | [M2EX-Mod-Factory (4) kiwi_mod_v1_0 實戰規格與 M2EX x64 踩坑紀錄](./Games/PC/M2TW/w-0142) |
-| 2026-12-21 | `Games` | [M2EX-Mod-Factory (3) DB-First 架構、ROCSS 健檢與實機驗收閉環](./Games/PC/M2TW/w-0141) |
-| 2026-12-21 | `HomeLab` | [kiwireich-ops (5) 目前使用現狀與節點納管盤點（2026-12）](./HomeLab/Automation/KiwireichOps/w-0140) |
-| 2026-12-21 | `Dev` | [Blog / Wiki 現代化改造：Obsidian SSOT、雙 Repo 單向同步與多語系自動管線](./Dev/VibeCoding/BlogWiki/w-0125) |
-| 2026-12-21 | `Dev` | [M2TW-Dev Vibe Coding 實戰：打造 M2EX-Mod-Factory 的 AI 協作架構](./Dev/VibeCoding/M2TW/w-0124) |
-<!-- RECENT_UPDATES_END -->
 
 ---
 
