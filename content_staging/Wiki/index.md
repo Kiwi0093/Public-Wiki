@@ -74,4 +74,23 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
 
 ---
 
+<!-- RECENT_UPDATES_START -->
+### 最近更新文章
+
+| 更新日期 | 分類 | 文章標題 |
+| :--- | :--- | :--- |
+| 2026-12-21 | `Dev` | [AI 開發工具全域規則（Global Rules）放置路徑與個人設定範本](./Dev/VibeCoding/Methodology/w-0143) |
+| 2026-12-21 | `Games` | [M2EX-Mod-Factory (4) kiwi_mod_v1_0 實戰規格與 M2EX x64 踩坑紀錄](./Games/PC/M2TW/w-0142) |
+| 2026-12-21 | `Games` | [M2EX-Mod-Factory (3) DB-First 架構、ROCSS 健檢與實機驗收閉環](./Games/PC/M2TW/w-0141) |
+| 2026-12-21 | `HomeLab` | [kiwireich-ops (5) 目前使用現狀與節點納管盤點（2026-12）](./HomeLab/Automation/KiwireichOps/w-0140) |
+| 2026-12-21 | `Dev` | [M2TW-Dev Vibe Coding 實戰：打造 M2EX-Mod-Factory 的 AI 協作架構](./Dev/VibeCoding/M2TW/w-0124) |
+| 2026-12-17 | `Games` | [M2EX-Mod-Factory (2) 安裝部署與 Web 工坊使用指南](./Games/PC/M2TW/w-0139) |
+| 2026-12-17 | `Games` | [M2EX-Mod-Factory (1) 工具概念與無素材配方架構](./Games/PC/M2TW/w-0138) |
+| 2026-12-17 | `Dev` | [Blog / Wiki 現代化改造：Obsidian SSOT、雙 Repo 單向同步與多語系自動管線](./Dev/VibeCoding/BlogWiki/w-0125) |
+| 2026-12-17 | `Dev` | [kiwireich-ops Vibe Coding 實戰復盤：架構師立憲、優缺點與踩坑錄](./Dev/VibeCoding/KiwireichOps/w-0123) |
+| 2026-12-17 | `Dev` | [我的 Vibe Coding 踩坑與實戰整理：從寫出一堆看不懂的東西到勉強能用](./Dev/VibeCoding/Methodology/w-0122) |
+<!-- RECENT_UPDATES_END -->
+
+---
+
 *最後由 **Kiwi0093** 更新 · Built with Docusaurus.*

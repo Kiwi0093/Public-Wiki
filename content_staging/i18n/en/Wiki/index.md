@@ -78,4 +78,23 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
 
 ---
 
+<!-- RECENT_UPDATES_START -->
+### Recently Updated
+
+| Updated | Category | Title |
+| :--- | :--- | :--- |
+| 2026-12-21 | `Dev` | [Global Rules Paths for AI Coding Tools & Personal Template](./Dev/VibeCoding/Methodology/w-0143) |
+| 2026-12-21 | `Games` | [M2EX-Mod-Factory (4) kiwi_mod_v1_0 Spec & M2EX x64 Playtest Pitfalls](./Games/PC/M2TW/w-0142) |
+| 2026-12-21 | `Games` | [M2EX-Mod-Factory (3) DB-First Architecture, ROCSS Audit & Acceptance Loop](./Games/PC/M2TW/w-0141) |
+| 2026-12-21 | `HomeLab` | [kiwireich-ops (5) Current Production Status & Fleet Inventory (2026-12)](./HomeLab/Automation/KiwireichOps/w-0140) |
+| 2026-12-21 | `Dev` | [M2TW-Dev Vibe Coding: Building M2EX-Mod-Factory with AI Guardrails](./Dev/VibeCoding/M2TW/w-0124) |
+| 2026-12-17 | `Games` | [M2EX-Mod-Factory (2) Deployment & Web Studio Guide](./Games/PC/M2TW/w-0139) |
+| 2026-12-17 | `Games` | [M2EX-Mod-Factory (1) Concept & Asset-Free Recipe Architecture](./Games/PC/M2TW/w-0138) |
+| 2026-12-17 | `Dev` | [Blog & Wiki Modernization: Obsidian SSOT, One-Way Dual-Repo Sync & i18n Pipeline](./Dev/VibeCoding/BlogWiki/w-0125) |
+| 2026-12-17 | `Dev` | [kiwireich-ops Vibe Coding Retrospective: Pros, Cons & Pitfalls](./Dev/VibeCoding/KiwireichOps/w-0123) |
+| 2026-12-17 | `Dev` | [My Vibe Coding Notes: From Unreadable Black-Box Output to Something Actually Usable](./Dev/VibeCoding/Methodology/w-0122) |
+<!-- RECENT_UPDATES_END -->
+
+---
+
 *Last updated by **Kiwi0093** · Built with Docusaurus.*

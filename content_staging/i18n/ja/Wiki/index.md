@@ -78,4 +78,23 @@ description: "HomeLab インフラ、Dev 開発ノート、Games メモをまと
 
 ---
 
+<!-- RECENT_UPDATES_START -->
+### 最近の更新記事
+
+| 更新日 | カテゴリ | タイトル |
+| :--- | :--- | :--- |
+| 2026-12-21 | `Dev` | [AI 開発ツールのグローバルルール配置パスと個人設定テンプレート](./Dev/VibeCoding/Methodology/w-0143) |
+| 2026-12-21 | `Games` | [M2EX-Mod-Factory (4) kiwi_mod_v1_0 実装仕様と M2EX x64 実機の罠](./Games/PC/M2TW/w-0142) |
+| 2026-12-21 | `Games` | [M2EX-Mod-Factory (3) DB-First アーキテクチャ、ROCSS 監査と実機受け入れ閉ループ](./Games/PC/M2TW/w-0141) |
+| 2026-12-21 | `HomeLab` | [kiwireich-ops (5) 現在の運用状況とノード管理棚卸し（2026-12）](./HomeLab/Automation/KiwireichOps/w-0140) |
+| 2026-12-21 | `Dev` | [M2TW-Dev Vibe Coding 実践：AI 協働による M2EX-Mod-Factory 開発](./Dev/VibeCoding/M2TW/w-0124) |
+| 2026-12-17 | `Games` | [M2EX-Mod-Factory (2) デプロイと Web スタジオ利用ガイド](./Games/PC/M2TW/w-0139) |
+| 2026-12-17 | `Games` | [M2EX-Mod-Factory (1) コンセプトとアセット非同梱レシピ構造](./Games/PC/M2TW/w-0138) |
+| 2026-12-17 | `Dev` | [Blog / Wiki モダン化改修：Obsidian SSOT、単方向同期と多言語パイプライン](./Dev/VibeCoding/BlogWiki/w-0125) |
+| 2026-12-17 | `Dev` | [kiwireich-ops Vibe Coding 振り返り：メリット・デメリットと踏んだ罠](./Dev/VibeCoding/KiwireichOps/w-0123) |
+| 2026-12-17 | `Dev` | [私の Vibe Coding 失敗と実践メモ：読めないコードの山から実用レベルへ](./Dev/VibeCoding/Methodology/w-0122) |
+<!-- RECENT_UPDATES_END -->
+
+---
+
 *Last updated by **Kiwi0093** · Built with Docusaurus.*
