@@ -4,10 +4,142 @@
         <title>Kiwi Reich Blog</title>
         <link>https://blog.kiwireich.com/</link>
         <description>Kiwi Reich Blog</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[推坑前先勸退：寫給 HomeLab 新手的誠實說明書]]></title>
+            <link>https://blog.kiwireich.com/2026/12/21-01</link>
+            <guid>https://blog.kiwireich.com/2026/12/21-01</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[想推坑朋友進 HomeLab，但道義上不能只給他看漂亮的 Dashboard。這篇整理 HomeLab 的真實好壞、分級路線圖，以及系統操作、網路概念和老手早就習以為常的隱藏技能。]]></description>
+            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>偷懶聲明</div><div class="admonitionContent_BuS1"><p>因為作者本人這次有點偷懶，這篇文章<strong>全文由 Google Gemini 產生</strong>（由作者提供觀點、修正方向與實際架構現狀後生成整理）。</p></div></div>
+<p>最近想把 <strong>HomeLab</strong> 推坑給前同事的先生。</p>
+<p>但仔細想一想，道義上好像不能只丟幾張漂亮的 Dashboard、手機自動備份相簿、私人影音牆的截圖過去，笑咪咪地說「超讚的，你也可以架一台喔！」。那跟只給人看露營網美照、卻沒告訴他半夜會冷、帳篷會漏水、回家還要曬帳篷洗裝備一樣不負責任。</p>
+<p>所以這篇就當作<strong>推坑前的誠實免責聲明</strong>：先把好壞攤開來講清楚，再拆解如果想做到不同程度，背後其實需要哪些系統操作能力、網路概念，還有一些我們這些折騰久了的老手可能早就習以為常、但對新手來說卻常常卡關的隱藏技能。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="一先講真相homelab-的好與壞">一、先講真相：HomeLab 的好與壞<a href="https://blog.kiwireich.com/2026/12/21-01#%E4%B8%80%E5%85%88%E8%AC%9B%E7%9C%9F%E7%9B%B8homelab-%E7%9A%84%E5%A5%BD%E8%88%87%E5%A3%9E" class="hash-link" aria-label="一、先講真相：HomeLab 的好與壞的直接連結" title="一、先講真相：HomeLab 的好與壞的直接連結" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="讓人上癮的好處">讓人上癮的好處<a href="https://blog.kiwireich.com/2026/12/21-01#%E8%AE%93%E4%BA%BA%E4%B8%8A%E7%99%AE%E7%9A%84%E5%A5%BD%E8%99%95" class="hash-link" aria-label="讓人上癮的好處的直接連結" title="讓人上癮的好處的直接連結" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>資料主權與隱私</strong>：照片、密碼、筆記、檔案都在自己家的硬碟上，不用擔心某天雲端服務漲價、改條款、壓縮畫質，或是莫名其妙鎖你帳號。</li>
+<li class=""><strong>成就感與折騰樂趣</strong>：從零把一個服務架起來、用自己的網址打開它、順手自動化掉生活裡的小麻煩，這種爽感很純粹，像大人版的樂高。</li>
+<li class=""><strong>低風險的實戰沙盒</strong>：很多你在公司不敢亂試的 Linux、Docker、網路、防火牆、監控、備份觀念，在家裡弄壞了頂多自己罵自己，學到的東西卻是紮紮實實的。</li>
+<li class=""><strong>高度客製化</strong>：商業產品給你什麼你就只能用什麼；自架的世界裡，只要你願意研究，幾乎什麼都能照自己的習慣拼出來。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="沒人會寫在封面上的壞處">沒人會寫在封面上的壞處<a href="https://blog.kiwireich.com/2026/12/21-01#%E6%B2%92%E4%BA%BA%E6%9C%83%E5%AF%AB%EF%BF%BD%E5%9C%A8%E5%B0%81%E9%9D%A2%E4%B8%8A%E7%9A%84%E5%A3%9E%E8%99%95" class="hash-link" aria-label="沒人會寫在封面上的壞處的直接連結" title="沒人會寫在封面上的壞處的直接連結" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>最貴的從來不是硬體，是時間</strong>：硬體一次買完很乾脆，但後續的升級相容性、Docker 映像檔改版、SSL 憑證過期、權限跑掉、莫名其妙連不上……這些都會默默吃掉你的週末。</li>
+<li class=""><strong>它不會真的幫你「省錢」</strong>：很多人入坑時說「為了省 Google One / Netflix 訂閱費」，結果算一算硬體、硬碟、電費（台灣夏天的冷氣跟 24 小時開機的機器），再加上「啊好像快滿了再買兩顆硬碟好了」——通常要跑很多年才回本，甚至根本沒打算回本。</li>
+<li class=""><strong>你會變成家裡的免費 IT 網管</strong>：只要你把家裡的網路、DNS 或常用服務交給 HomeLab 接管，哪天手滑改錯設定，全家人就一起斷網。這時候沒有人會誇你架構很漂亮，只會問你：「為什麼網路又壞了？」</li>
+<li class=""><strong>資料不見要自己扛</strong>：用 Google / iCloud，出事至少有人可以罵（雖然不一定賠你）；用 HomeLab，硬碟掛了、指令下錯 <code>rm -rf</code>、沒做好備份，全部都是自己對自己負責。</li>
+<li class=""><strong>噪音、發熱與空間</strong>：小主機還好，但如果你一路升級到多顆機械硬碟、舊伺服器或獨立機櫃，風扇聲跟炒豆子聲就會開始考驗你（以及另一半）的忍耐極限。</li>
+</ul>
+<div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>關於「家庭和諧指數（WAF: Wife Approval Factor）」與居家網路</div><div class="admonitionContent_BuS1"><p>我倒不覺得 HomeLab 絕對不能套用在整個家庭網路裡——事實上，<strong>自己接管並整合好整套居家網路，本來就是 HomeLab 很有價值的一環</strong>。關鍵不是「永遠別碰」，而是<strong>循序漸進</strong>：先確保有一個穩定會動的 NAT 網路環境，再慢慢往上疊加服務；實驗歸實驗，等測穩了再切進正式環境，才不會一邊學一邊把家人搞到崩潰。</p></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="二你想做到哪四個等級的能力階梯順便附上我的現狀對照">二、你想做到哪？四個等級的能力階梯（順便附上我的現狀對照）<a href="https://blog.kiwireich.com/2026/12/21-01#%E4%BA%8C%E4%BD%A0%E6%83%B3%E5%81%9A%E5%88%B0%E5%93%AA%E5%9B%9B%E5%80%8B%E7%AD%89%E7%B4%9A%E7%9A%84%E8%83%BD%E5%8A%9B%E9%9A%8E%E6%A2%AF%E9%A0%86%E4%BE%BF%E9%99%84%E4%B8%8A%E6%88%91%E7%9A%84%E7%8F%BE%E7%8B%80%E5%B0%8D%E7%85%A7" class="hash-link" aria-label="二、你想做到哪？四個等級的能力階梯（順便附上我的現狀對照）的直接連結" title="二、你想做到哪？四個等級的能力階梯（順便附上我的現狀對照）的直接連結" translate="no">​</a></h2>
+<p>HomeLab 不是只有「什麼都不會」跟「家裡放機櫃」兩種狀態。你可以先想清楚自己想停在哪一層：</p>
+<table><thead><tr><th style="text-align:left">等級</th><th style="text-align:left">常見玩法</th><th style="text-align:left">大概花多少心力</th><th style="text-align:left">適合誰</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Lv.0 現成套裝</strong></td><td style="text-align:left">買一台群暉 / 威聯通等商業 NAS，點滑鼠裝 App</td><td style="text-align:left">低（設定完偶爾看一下）</td><td style="text-align:left">只想安全存照片、備份檔案、穩定省心</td></tr><tr><td style="text-align:left"><strong>Lv.1 單機入門／自架 NAS</strong></td><td style="text-align:left">舊筆電、迷你主機或舊 PC 裝 Linux + Docker Compose（或 TrueNAS / OMV / XigmaNAS <strong>自架 NAS</strong>），跑幾個常用服務</td><td style="text-align:left">中低（週末偶爾折騰）</td><td style="text-align:left">想體驗自架樂趣與儲存自主，現在很多都有友善的網頁 GUI</td></tr><tr><td style="text-align:left"><strong>Lv.2 虛擬化與進階網路</strong></td><td style="text-align:left">上 <strong>Hypervisor（Proxmox / ESXi）</strong> 切多台 VM、建立穩定的 NAT / DNS / 反向代理、HTTPS 憑證、VPN 遠端連回家</td><td style="text-align:left">中高（開始需要讀文件與除錯）</td><td style="text-align:left">有興趣真的學系統與居家網路，想把不同服務與測試環境乾淨切開</td></tr><tr><td style="text-align:left"><strong>Lv.3 強迫症深坑</strong></td><td style="text-align:left">多節點依安全等級隔離、自建防火牆/路由、跨雲 Mesh VPN、儲存陣列分池、異地備份與自動化維運</td><td style="text-align:left">高（已經當興趣在養了）</td><td style="text-align:left">把折騰本身當娛樂，半夜看 Log 會微笑的人</td></tr></tbody></table>
+<p>好消息是：<strong>大部分人的需求停在 Lv.0 或 Lv.1 就非常舒服了。</strong> 不用一開始就被社群上那些滿牆硬碟架、滿滿燈號的照片嚇到，以為那才是「標準配備」。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="順便坦白我自己目前踩在-lv3-哪裡">順便坦白：我自己目前踩在 Lv.3 哪裡？<a href="https://blog.kiwireich.com/2026/12/21-01#%E9%A0%86%E4%BE%BF%E5%9D%A6%E7%99%BD%E6%88%91%E8%87%AA%E5%B7%B1%E7%9B%AE%E5%89%8D%E8%B8%A9%E5%9C%A8-lv3-%E5%93%AA%E8%A3%A1" class="hash-link" aria-label="順便坦白：我自己目前踩在 Lv.3 哪裡？的直接連結" title="順便坦白：我自己目前踩在 Lv.3 哪裡？的直接連結" translate="no">​</a></h3>
+<p>為了讓你知道我不是在紙上談兵（同時也是個活生生的反面教材），簡單把我目前的 HomeLab 現狀對照到上面這個階梯：</p>
+<ul>
+<li class=""><strong>硬體底座</strong>：原則上是最低花費平衡——一台 Tower Server + 實體老 NAS + 免費的 Oracle Cloud（OCI Free Tier）雲端實例。</li>
+<li class=""><strong>邊界閘道與居家網路</strong>：自建 <strong>FreeBSD 14.4 Gateway</strong>，負責 PF 防火牆、NAT、DNS 與跨雲 <strong>WireGuard Mesh</strong>。</li>
+<li class=""><strong>虛擬化核心（Hypervisor）</strong>：<strong>VMware ESXi</strong>，把服務依安全等級切到三台獨立的 <strong>Photon OS Docker VM</strong>：<!-- -->
+<ul>
+<li class=""><strong><code>Base</code>（管理核心）</strong>：Gitea + Runner、UniFi Controller、Portainer CE、NPM、Heimdall 等。</li>
+<li class=""><strong><code>Private</code>（私有媒體）</strong>：<code>*arr</code> 自動化管線、Emby、qBittorrent + Gluetun VPN、RomM、Suwayomi／Uchiyomi、PairDrop。</li>
+<li class=""><strong><code>Public / DMZ</code>（對外服務）</strong>：Traefik v3、Nextcloud、Immich、Vaultwarden、Navidrome、Calibre-Web、Mealie。</li>
+</ul>
+</li>
+<li class=""><strong>儲存層</strong>：3 台 <strong>XigmaNAS（FreeBSD 14.3, ZFS）</strong> 依用途分池（<code>media</code> 影音庫、<code>serdb</code> 服務資料與備份、<code>temp</code> 下載暫存緩衝）。</li>
+<li class=""><strong>雲端邊緣</strong>：3 台 <strong>OCI Free Tier VPS（Oracle Linux 10.3）</strong>，透過 WireGuard 串成跨雲邊緣節點（代理、分享、遠端工具站）。</li>
+<li class=""><strong>維運控制台</strong>：<strong>Arch Linux 工作站</strong>，搭配自製的 <code>kiwireich-ops</code> 工具與 AI 協作管理。</li>
+</ul>
+<p>（完整拓撲和設計原則可以去看站內 Wiki 的《HomeLab 架構總覽》。但再強調一次：<strong>完全不需要</strong>一入坑就照這套搞，這是好幾年慢慢演化出來的結果。）</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="三其實沒那麼嚇人現在的-linuxdocker-與基礎能力">三、其實沒那麼嚇人：現在的 Linux、Docker 與基礎能力<a href="https://blog.kiwireich.com/2026/12/21-01#%E4%B8%89%E5%85%B6%E5%AF%A6%E6%B2%92%E9%82%A3%E9%BA%BC%E5%9A%87%EF%BF%BD%E4%BA%BA%E7%8F%BE%E5%9C%A8%E7%9A%84-linuxdocker-%E8%88%87%E5%9F%BA%E7%A4%8E%E8%83%BD%E5%8A%9B" class="hash-link" aria-label="三、其實沒那麼嚇人：現在的 Linux、Docker 與基礎能力的直接連結" title="三、其實沒那麼嚇人：現在的 Linux、Docker 與基礎能力的直接連結" translate="no">​</a></h2>
+<p>先幫新手打一劑強心針：<strong>現在的 Linux 和 Docker 早就比十幾年前友善非常多了！</strong> 以前確實動不動就得盯著全黑終端機狂背指令，現在不管是桌面/伺服器發行版、自架 NAS 系統，還是 Docker 管理工具（像是 <strong>Portainer</strong>、<strong>Dockge</strong>、<strong>Nginx Proxy Manager</strong>、<strong>CasaOS</strong> 這類），<strong>很多都有漂亮好點的網頁 GUI</strong>。</p>
+<p>所以不要被名詞嚇到——平常操作大多數時候可以用滑鼠完成，真正需要一點基本功的，主要是「知道東西壞掉的時候該往哪裡看」：</p>
+<ol>
+<li class=""><strong>Linux 基礎操作與 SSH（不用背指令，會查就好）</strong>
+不用一上來就逼自己變終端機大師。會用 SSH 連進機器、看得懂基本操作（切換目錄、看檔案、查剩餘空間 <code>df -h</code> / <code>lsblk</code>），知道有 <code>nano</code> 這種好上手的文字編輯器，平常就很夠用了。</li>
+<li class=""><strong>純文字設定檔的觀念</strong>
+就算有 GUI，很多進階設定最後還是會對應到 <code>.yaml</code>、<code>.conf</code>、<code>.env</code> 這類純文字檔，習慣「看懂每一行大概在寫什麼」就不會慌。</li>
+<li class=""><strong>檔案權限與擁有者（Linux 經典小絆腳石）</strong>
+如果偶爾遇到 <code>Permission denied</code>，只要懂一點點讀寫權限、<code>UID</code> / <code>GID</code>，以及 Docker 裡常見的 <code>PUID=1000</code>、<code>PGID=1000</code> 在幹嘛，很快就能解開。</li>
+<li class=""><strong>看懂服務狀態與 Log</strong>
+遇到服務打不開，在 Portainer / Dockge 裡點一下 Logs 按鈕，或者下 <code>docker logs</code>、<code>systemctl status</code>，找出真正報錯的那一行，就成功一半了。</li>
+<li class=""><strong>磁碟與掛載的概念</strong>
+知道作業系統碟跟資料碟分開比較好、NAS 共用資料夾（SMB/NFS）怎麼掛載到主機上，避免大檔案不小心塞爆系統碟。</li>
+<li class=""><strong>容器（Docker &amp; Docker Compose）</strong>
+Docker 現在對新手真的非常友善。你只要先抓住三個觀念：<strong>Image（映像檔）</strong>、<strong>Container（跑起來的實例）</strong>、<strong>Volume（真正放資料、刪掉容器也不會不見的地方）</strong>，就能靠 GUI 或一份 <code>docker-compose.yml</code> 輕鬆把各種服務開起來。</li>
+</ol>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="四真正決定成敗的關鍵網路概念居家網路與-hypervisor">四、真正決定成敗的關鍵：網路概念、居家網路與 Hypervisor<a href="https://blog.kiwireich.com/2026/12/21-01#%E5%9B%9B%E7%9C%9F%E6%AD%A3%E6%B1%BA%E5%AE%9A%E6%88%90%E6%95%97%E7%9A%84%E9%97%9C%E9%8D%B5%E7%B6%B2%E8%B7%AF%E6%A6%82%E5%BF%B5%E5%B1%85%E5%AE%B6%E7%B6%B2%E8%B7%AF%E8%88%87-hypervisor" class="hash-link" aria-label="四、真正決定成敗的關鍵：網路概念、居家網路與 Hypervisor的直接連結" title="四、真正決定成敗的關鍵：網路概念、居家網路與 Hypervisor的直接連結" translate="no">​</a></h2>
+<p>老實說，很多人裝 Linux、裝 Docker、點 GUI 都超順利，真正卡關的往往是<strong>整體的居家網路（Home Network）怎麼規劃</strong>。</p>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>過來人的一句大實話</div><div class="admonitionContent_BuS1"><p><strong>只要先弄出一個成功會動的 NAT 網路環境，基本上就完成了 90%！</strong>
+剩下的進階玩法，其實就是建立在這張穩定的網路底座之上；而且只要你開始想認真玩多台服務，<strong>沒有 Hypervisor（虛擬化層，如 Proxmox / ESXi）幾乎什麼都做不了</strong>——它才是讓你從「單機跑點小東西」進化成「安全隔離、隨時能 Snapshot 還原」的關鍵。</p></div></div>
+<p>下面這幾個網路觀念只要通了，後面會順非常多：</p>
+<ul>
+<li class=""><strong>IP、區網、DHCP 與 Port（通訊埠）</strong>
+<ul>
+<li class="">家裡內網（例如 <code>192.168.1.0/24</code>）跟外部網際網路是兩個世界；IP 像是「大樓地址」，Port 像是「幾樓幾號房」。</li>
+<li class="">搞懂 DHCP 幫設備分配 IP、固定 IP（或靜態保留）怎麼設，一台主機才不會重開機就換地址。</li>
+</ul>
+</li>
+<li class=""><strong>NAT 與 Port Forwarding（通訊埠轉發）</strong>
+居家網路能正常對外上網、又能阻擋外面亂闖進來，靠的就是 NAT。把這個「正常會動的 NAT 邊界」先立穩，整個家裡的網路架構就完成 90% 了。</li>
+<li class=""><strong>DNS（網域名稱系統）</strong>
+DNS 就是網路世界的電話簿，負責把 <code>app.example.com</code> 翻譯成對應的 IP。很多「明明服務跑起來了卻打不開」的問題，追到最後都是 DNS 指向錯了，或是快取沒更新。</li>
+<li class=""><strong>反向代理（Reverse Proxy）與 HTTPS</strong>
+當你不想每次都背 <code>http://192.168.1.100:8080</code>，而是想用 <code>https://photos.example.com</code> 安全連線時，就需要一個「門房」（像是介面超友善的 <strong>Nginx Proxy Manager</strong>，或是 Caddy、Traefik）幫你統一收件、轉發並自動處理 TLS 憑證。</li>
+<li class=""><strong>防火牆與遠端連回家（VPN）</strong>
+<strong>千萬不要</strong>把資料庫、SSH、管理後台直接暴露到公網。想從外面安全連回家，現在最省心的方式直接用 <strong>VPN</strong>（新手強烈推薦 <strong>Tailscale</strong>，等有概念了再玩原生的 <strong>WireGuard</strong>）。</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="五老手早已習以為常卻很少特別提醒新手的隱藏技能">五、老手早已習以為常，卻很少特別提醒新手的「隱藏技能」<a href="https://blog.kiwireich.com/2026/12/21-01#%E4%BA%94%E8%80%81%E6%89%8B%E6%97%A9%E5%B7%B2%E7%BF%92%E4%BB%A5%E7%82%BA%E5%B8%B8%E5%8D%BB%E5%BE%88%E5%B0%91%E7%89%B9%E5%88%A5%E6%8F%90%E9%86%92%E6%96%B0%E6%89%8B%E7%9A%84%E9%9A%B1%E8%97%8F%E6%8A%80%E8%83%BD" class="hash-link" aria-label="五、老手早已習以為常，卻很少特別提醒新手的「隱藏技能」的直接連結" title="五、老手早已習以為常，卻很少特別提醒新手的「隱藏技能」的直接連結" translate="no">​</a></h2>
+<p>這一段我覺得其實比前面那些指令更重要。很多東西我們做久了覺得像呼吸一樣自然，但對剛入坑的人來說，才是真正決定「玩得開心」還是「玩到崩潰」的分水嶺：</p>
+<ol>
+<li class=""><strong>「RAID 不是備份」與 3-2-1 原則</strong>
+硬碟做鏡像（RAID 1）只能防「一顆硬碟壞掉」，防不了誤刪、勒索病毒、整台主機燒掉。真正重要的資料，一定要有另一份獨立的備份（最好還有一份在別的地方），而且<strong>偶爾要試著還原看看</strong>，沒驗證過的備份只是一種心理安慰。</li>
+<li class=""><strong>動手前先留退路（Snapshot / 備份設定檔）</strong>
+老手改大東西之前都會先拍個快照（Snapshot），或把 <code>docker-compose.yml</code> 備份一份。這樣就算改炸了，30 秒就能回到原本好好的狀態，不會被迫熬夜搶救。</li>
+<li class=""><strong>別只貼「壞掉了」三個字</strong>
+不管是問朋友、上網查還是問 AI，習慣先蒐集現場證據：<strong>你原本想做什麼、做了什麼操作、實際出現什麼錯誤訊息（完整文字，不是只拍半張螢幕）</strong>。學會讀報錯關鍵字，就能自己解決七成的問題。</li>
+<li class=""><strong>資料夾規劃跟命名習慣</strong>
+一開始隨便放 <code>/root/test</code>、<code>/home/user/tmp/docker2</code>，當下覺得沒差；半年後你要搬家或備份，你就會恨死半年前的自己。統一把設定、資料、暫存分開歸檔，後面省力很多。</li>
+<li class=""><strong>基本的資安直覺</strong>
+<ul>
+<li class="">密碼不要全部一樣，用密碼管理器。</li>
+<li class="">不要把帶有 API Key、Token、密碼的 <code>.env</code> 截圖傳到群組或推上公開 GitHub。</li>
+<li class="">系統跟容器記得定期更新，但不要盲目開啟「全部無腦自動更新」（更新完沒人看，炸了更痛苦）。</li>
+</ul>
+</li>
+<li class=""><strong>把 AI 當副駕駛，不要當自動駕駛</strong>
+現在有 AI 工具確實讓入門門檻低了一大截——看不懂的報錯貼給它、叫它解釋一份 <code>docker-compose.yml</code> 每一行在幹嘛，都非常有效率。但<strong>千萬不要無腦複製貼上你完全看不懂的指令去執行</strong>，尤其是前面帶 <code>sudo</code>、或牽涉到磁碟格式化與刪除的指令。AI 可以幫你省查資料的時間，但不能幫你承擔資料蒸發的後果。</li>
+</ol>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="六如果看完還沒被勸退怎麼開始最無痛">六、如果看完還沒被勸退，怎麼開始最無痛？<a href="https://blog.kiwireich.com/2026/12/21-01#%E5%85%AD%E5%A6%82%E6%9E%9C%E7%9C%8B%E5%AE%8C%E9%82%84%E6%B2%92%E8%A2%AB%E5%8B%B8%E9%80%80%E6%80%8E%E9%BA%BC%E9%96%8B%E5%A7%8B%E6%9C%80%E7%84%A1%E7%97%9B" class="hash-link" aria-label="六、如果看完還沒被勸退，怎麼開始最無痛？的直接連結" title="六、如果看完還沒被勸退，怎麼開始最無痛？的直接連結" translate="no">​</a></h2>
+<p>這裡其實有兩條路線可以選，看你自己的個性跟時間：</p>
+<ul>
+<li class=""><strong>求快路線（直接抄作業）</strong>：想省掉摸索期，可以直接拿我整理好的架構與成果去複製。好處是很快就能有一套會動的環境；缺點是整套一次搬過來，想真正搞懂、完全自己掌握的<strong>難度與複雜度最高</strong>——不過真的遇到問題可以一起交流，倒也沒那麼嚴重。</li>
+<li class=""><strong>循序漸進路線（自己搞定什麼才加什麼）</strong>：一步一步來，每加一個元件或服務，確定自己弄懂也跑穩了，再往下一層疊。速度慢一點，但每一層壞掉你都知道該往哪裡修，掌握感最好。</li>
+</ul>
+<p>不管選哪條路，起手式都可以抓這幾個原則：</p>
+<ol>
+<li class=""><strong>先拿閒置舊硬體玩</strong>：舊筆電或便宜的迷你主機就很夠用，不用一上來就花幾萬塊組大主機。</li>
+<li class=""><strong>循序漸進整併居家網路</strong>：一開始可以先讓實驗機乖乖接在既有網路上跑穩；等 NAT、DHCP、DNS 概念都清楚了，再一步步把路由與居家網路接軌，並記得搭配 Hypervisor（Proxmox / ESXi）切開不同角色與環境。</li>
+<li class=""><strong>一次只架一個真正想用的服務</strong>：例如先從相簿（Immich）、個人工具或影音庫開始，不要第一週就想一次蓋好一整套私有雲。</li>
+<li class=""><strong>遠端連線先用 Tailscale</strong>：省去研究公網 IP、DDNS、Port Forwarding、憑證暴露的早期挫折，先拿到成就感比較重要。</li>
+<li class=""><strong>記得把你的操作寫下來</strong>：用筆記記下「我裝了什麼、資料放在哪、怎麼還原」。三個月後的你一定會感謝今天的你。</li>
+</ol>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>最後一句老實話</div><div class="admonitionContent_BuS1"><p>HomeLab 最好的狀態，是<strong>你喜歡研究它的過程，而且就算它偶爾罷工，你也不會因此毀掉週末的心情</strong>。如果看完這篇覺得「聽起來好麻煩，我還是付費買雲端好了」——這其實是一個非常健康且理性的決定！如果你反而覺得「咦，好像有點好玩喔？」，那歡迎一起跳坑（到時候卡關再來找我聊，前提是你先截完整的 Log 給我看）。</p></div></div>]]></content:encoded>
+            <category>HomeLab</category>
+            <category>Linux</category>
+            <category>Network</category>
+            <category>Docker</category>
+        </item>
         <item>
             <title><![CDATA[M2TW Mod 進展突破！]]></title>
             <link>https://blog.kiwireich.com/2026/12/17-01</link>
@@ -450,7 +582,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <h1>日輕</h1>
 <p>本來我都去<a href="https://mobinovels.com/" target="_blank" rel="noopener noreferrer" class="">魔筆小說</a>去搜刮站長放上去的日輕電子書,但是後來因為站長有了千金不小心把站搞沒了,所以有段時間我就沒更新我自己的書庫...
 直到前一陣子我發現了一個好東西</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tampermonkey---greasy-fork---轻小说文库下载">Tampermonkey - Greasy Fork - 轻小说文库下载<a href="https://blog.kiwireich.com/2025/04/08-01#tampermonkey---greasy-fork---%E8%BD%BB%E5%B0%8F%E8%AF%B4%E6%96%87%E5%BA%93%E4%B8%8B%E8%BD%BD" class="hash-link" aria-label="Tampermonkey - Greasy Fork - ��轻小说文库下载的直接連結" title="Tampermonkey - Greasy Fork - 轻小说文库下载的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tampermonkey---greasy-fork---轻小说文库下载">Tampermonkey - Greasy Fork - 轻小说文库下载<a href="https://blog.kiwireich.com/2025/04/08-01#tampermonkey---greasy-fork---%E8%BD%BB%E5%B0%8F%E8%AF%B4%E6%96%87%E5%BA%93%E4%B8%8B%E8%BD%BD" class="hash-link" aria-label="Tampermonkey - Greasy Fork - 轻小说文库下载的直接連結" title="Tampermonkey - Greasy Fork - 轻小说文库下载的直接連結" translate="no">​</a></h2>
 <p>這個真的是福音,因為他可以把目前免費藏書量最多的<a href="https://www.wenku8.net/" target="_blank" rel="noopener noreferrer" class="">輕小說文庫</a>裡的小說自動轉換成<code>epub</code>格式並且塞進插圖跟封面後下載下來...</p>
 <img src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/Screenshot_20250408_160310.png" alt="Wenku8 download" style="width:1000px;height:auto">
 <p>注意事項</p>
@@ -476,7 +608,7 @@ C 2C12G 我也不知道要幹嘛,但是加入mesh</p>
 <li class=""><del>這玩意是純粹的CLI command, 想要GUI的請用<code>pip</code>安裝其他python的txt2epub,我有看到<a href="https://github.com/k4yt3x/txt2epub" target="_blank" rel="noopener noreferrer" class="">有GUI的版本</a></del></li>
 <li class=""><del>轉換前文字得先確認為<code>unicode</code>不然會出問題</del></li>
 </ul>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kaf-cli">kaf-cli<a href="https://blog.kiwireich.com/2025/04/08-01#kaf-cli" class="hash-link" aria-label="kaf-cli的直接連結" title="kaf-cli的��直接連結" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kaf-cli">kaf-cli<a href="https://blog.kiwireich.com/2025/04/08-01#kaf-cli" class="hash-link" aria-label="kaf-cli的直接連結" title="kaf-cli的直接連結" translate="no">​</a></h3>
 <p>之前我都用<code>txt2epub</code>來轉檔,但是發現轉好的檔案文字排版是一塌糊塗,所以我又換了一隻<a href="https://github.com/ystyle/kaf-cli" target="_blank" rel="noopener noreferrer" class="">kaf-cli</a>,一樣可以用<code>yay</code>直接安裝
 語法與<code>txt2epub</code>很類似</p>
 <p>節錄github上的說明如下</p>
@@ -682,7 +814,7 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="youtube教學影片">Youtube教學影片<a href="https://blog.kiwireich.com/2024/11/14-01#youtube%E6%95%99%E5%AD%B8%E5%BD%B1%E7%89%87" class="hash-link" aria-label="Youtube教學影片的直接連結" title="Youtube教學影片的直接連結" translate="no">​</a></h2>
 <p><a href="https://www.youtube.com/playlist?list=PLT98CRl2KxKEUHie1m24-wkyHpEsa4Y70" target="_blank" rel="noopener noreferrer" title="Playlist - Getting started with Ansible" class=""><img decoding="async" loading="lazy" src="http://img.youtube.com/vi/3RiVKs8GHYQ/0.jpg" alt="Getting Started with Ansible - Learn Linux TV" class="img_ev3q"></a></p>
 <p>Jay from Learn Linux TV會提供很多有用的Linux教學影片（不過基本上都是比較基本的教學）除了Ansible也可以翻翻其他的主題影片</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="先前的卡關點">先前的卡關點<a href="https://blog.kiwireich.com/2024/11/14-01#%E5%85%88%E5%89%8D%E7%9A%84%E5%8D%A1%E9%97%9C%E9%BB%9E" class="hash-link" aria-label="先前的卡關點的直接連結" title="先前的卡關點的直接連結" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="先前的卡關點">先前的卡關點<a href="https://blog.kiwireich.com/2024/11/14-01#%E5%85%88%E5%89%8D%E7%9A%84%E5%8D%A1%E9%97%9C%E9%BB%9E" class="hash-link" aria-label="先前的卡關點的直接連結" title="先�前的卡關點的直接連結" translate="no">​</a></h2>
 <p>我之前使用ansible主要卡在以下兩點</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="變數迴圈使用">變數/迴圈使用<a href="https://blog.kiwireich.com/2024/11/14-01#%E8%AE%8A%E6%95%B8%E8%BF%B4%E5%9C%88%E4%BD%BF%E7%94%A8" class="hash-link" aria-label="變數/迴圈使用的直接連結" title="變數/迴圈使用的直接連結" translate="no">​</a></h3>
 <p>ansible的迴圈功能基本上都會伴隨變數一起,若是不會定義<code>"{{  }}"</code>的Jinja2變數格式基本上就用不了迴圈
@@ -848,37 +980,6 @@ Cloudflare其實是可以把Domain的Email alias到Gmail透過設定後除了可
 因為我家小孩好像很喜歡吃義大利麵，所以後面應該會稍微花時間研究一下好吃的義大利麵怎麼做...</p>
 <p>另外上面照片的食物作法..我都不會放在wiki唷...</p>]]></content:encoded>
             <category>Life</category>
-            <category>Old-Blog</category>
-        </item>
-        <item>
-            <title><![CDATA[碎念 Version 2024-02]]></title>
-            <link>https://blog.kiwireich.com/2024/02/17-01</link>
-            <guid>https://blog.kiwireich.com/2024/02/17-01</guid>
-            <pubDate>Sat, 17 Feb 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[碎碎念]]></description>
-            <content:encoded><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>資訊</div><div class="admonitionContent_BuS1"><p>本文轉載自舊站存檔。</p></div></div>
-<p>同上一篇所述,最近因為搬家所以重新整理了<ruby><font color="lightblue"><del>家中的所有系統與服務</del></font><rp>(</rp><rt><font color="red">聯合艦隊</font></rt><rp>)</rp></ruby>除了上篇重點的硬體以外,我也想來<ruby><font color="lightblue"><del>Review一下軟體面</del></font><rp>(</rp><rt><font color="red">訴苦跟抱怨</font></rt><rp>)</rp></ruby></p>
-<h1>系統安裝</h1>
-<p>我之前在wiki上放了不少安裝的script,但是這次發現其實很多都用不到了(或是不需要寫成那樣了)</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="archlinux">Archlinux<a href="https://blog.kiwireich.com/2024/02/17-01#archlinux" class="hash-link" aria-label="Archlinux的直接連結" title="Archlinux的直接連結" translate="no">​</a></h2>
-<p>自從<code>Archlinux</code>提供了<code>archinstall</code>這個自動安裝script後..我就再也不需要自己寫Archlinux的安裝script了(當然啦要視需要裝很多台設定特化的還是可以寫...)主要是現在docker很方便所以也不需要那麼多台ＶＭ跑個別archlinux host所以自動設定好的安裝script的CP值就大幅度下降了...</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-network-application">Unifi Network Application<a href="https://blog.kiwireich.com/2024/02/17-01#unifi-network-application" class="hash-link" aria-label="Unifi Network Application的直接連結" title="Unifi Network Application的直接連結" translate="no">​</a></h3>
-<p>這玩意經過奮戰後,還是無法正常用docker來跑,(跟dnsmasq一樣)所以最終我就只好掛在一台</p>
-<p>Archlinux上,安裝上倒是很簡單,如上一篇所述,只需要把<code>AUR</code>內的裝上就好了</p>
-<p><del>不過我後來發現,可能是SSL的關係,後來我給他一個內部指向用的Domain卻沒辦法用該domain去access管理介面只能用<code>https://ip:8443</code>來連線</del>事後確認不是DN的問題是Vaultwarden的紀錄錯了所以才不能login....(已懺悔)</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="windows">Windows<a href="https://blog.kiwireich.com/2024/02/17-01#windows" class="hash-link" aria-label="Windows的直接連結" title="Windows的直接連結" translate="no">​</a></h2>
-<p>本來在Windows10以後安裝Windows就不需要花什麼時間跟精神了,現在又因為往Linux靠齊(我也不知道是不是這個緣故)導致Windows的cli工具也變好用了,所以我現在安裝程式都是用<code>winget</code>直接安裝,倒也不是這樣安裝就比較炫,只是單純的依靠winget安裝的程式可以很輕鬆地靠<code>winget</code>來update</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># 尋找XXX程式</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget search XXX</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># 安裝XXX程式</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget </span><span class="token function" style="color:hsl(207, 82%, 66%)">install</span><span class="token plain"> XXX</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># 移除XXX程式</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget uninstall XXX</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># 更新所有程式</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget update </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--all</span><br></div></code></pre></div></div>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="photonos">PhotonOS<a href="https://blog.kiwireich.com/2024/02/17-01#photonos" class="hash-link" aria-label="PhotonOS的直接連結" title="PhotonOS的直接連結" translate="no">​</a></h2>
-<p>這個其實沒什麼特別好設定的,就這次裝的5.0來說,基本上只要一開始IP設定是OK的,頂多就是</p>
-<p>在<code>/etc/fstab</code>裡面加上要加掛的NFS folder,然後記得要安裝<code>docker-compose</code>(現在可以直接用<code>yum install docker-compose</code>安裝就好了)以及<code>systemctl enable docker.service</code>還有<code>systemctl enable remote-fs.target</code>讓機器開機會自己跑docker還有加掛NFS folder就好了</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="docker">Docker<a href="https://blog.kiwireich.com/2024/02/17-01#docker" class="hash-link" aria-label="Docker的直接連結" title="Docker的直接連結" translate="no">​</a></h3>
-<p>經過測試,目前我怎麼測試<code>nfs-volume</code>都還是失敗的,所以我現在還是老方法的在本機上乖乖的建立docker volume然後用script自動備份到nfs folder內進行備份比較簡單</p>
-<h1>總結</h1>
-<p>我想我需要大改一下wiki內的資料,因為有蠻多東西現在沒用到了,script的方向大概也只會有個人化用途的,另外應該會花些時間再來研究ansible</p>]]></content:encoded>
-            <category>Linux</category>
-            <category>Windows</category>
-            <category>FreeBSD</category>
             <category>Old-Blog</category>
         </item>
     </channel>

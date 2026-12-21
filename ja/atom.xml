@@ -2,11 +2,118 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.kiwireich.com/ja/</id>
     <title>Kiwi Reich Blog</title>
-    <updated>2026-12-17T00:00:00.000Z</updated>
+    <updated>2026-12-21T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://blog.kiwireich.com/ja/"/>
     <subtitle>Kiwi Reich Blog</subtitle>
     <icon>https://blog.kiwireich.com/ja/data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNMjUxLjYxNSA3NC4yM2MtNzcuMDU4LjA2LTE1Mi40NTcgNTEuNzc0LTE4MS43IDg5LjAyMkMxLjQ3MyAyNTAuNDMtMzYuOTY0IDQyNy4xOTIgMjQ0LjIwOCAzODEuMjA5YzgyLjk4Ny0xMy41NzEgMTM1LjQ4MS05Mi45MzIgMTQ2LjU2LTE2My40M2MzOS4zNzYgMTMuODEyIDk5LjIyNS0yLjQxNiAxMDAuNTAzLTM4LjIzNmMxLjcxMy00OC4wMjgtODIuNjMtOTkuMzk1LTEzMC43NTYtNjAuNzRjLTMzLjIzOS0zMi4zMTEtNzEuMjY4LTQ0LjYwMi0xMDguOS00NC41NzNtMTg5LjM4NCAxMDEuNTRhOSA5IDAgMCAxIDkgOWE5IDkgMCAwIDEtOSA5YTkgOSAwIDAgMS05LTlhOSA5IDAgMCAxIDktOW0yNy4yNzggNTYuMTU0Yy04LjkwOCA0LjU0NS0xOC43MzYgNy42OTItMjkuMDU5IDkuMjQyYzIxLjk2IDQ0LjA1NCAyOS40MjcgOTIuNTkgNDUuNjEgMTM4LjQzMmMyLjc2MS0zMi40OTkgMi41ODgtOTQuOTctMTYuNTUxLTE0Ny42NzRNMjM4LjQ5NCA0MDEuNDI2YTIzOSAyMzkgMCAwIDEtMTguMTQxIDMuNzhsMjEuODg3IDQ1Ljc5OGExMTI1IDExMjUgMCAwIDAtNTguOTQ2IDEuMzg3bC0xMS44NDItNDQuMjE1Yy02LjQ1LS4zMS0xMi44MjYtLjktMTkuMTA1LTEuNzY0bDEyLjU5OCA0Ny4wNDFjLTcuMTAzLjQ2LTE0LjI5Ni45NjktMjEuNjY0IDEuNTc4bDEuNDg0IDE3LjkzOGM3Ni4yNy02LjMxIDEzNy45Ni00LjIyIDE4My40MDQtLjAwOGwxLjY2LTE3LjkyMmMtMTkuNjEzLTEuODE4LTQyLjE4OC0zLjIzNi02Ny41MjUtMy43OTN6Ii8+PC9zdmc+</icon>
+    <entry>
+        <title type="html"><![CDATA[沼に誘う前にまず引き止める：HomeLab 初心者向けの正直な説明書]]></title>
+        <id>https://blog.kiwireich.com/ja/2026/12/21-01</id>
+        <link href="https://blog.kiwireich.com/ja/2026/12/21-01"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[元同僚のご主人に HomeLab を勧めたいけれど、きれいな Dashboard だけ見せるのは道義的にどうかと思ったので、メリット・デメリット、スキル段階、ネットワーク概念、そして熟練者が無意識にやっている隠れスキルをまとめました。]]></summary>
+        <content type="html"><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。</p></div></div>
+<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>手抜き宣言</div><div class="admonitionContent_BuS1"><p>今回は筆者がちょっとサボりたかったため、この記事の<strong>原文はすべて Google Gemini によって生成</strong>されています（筆者が観点・修正方針・実際の構成を提供して整理したものです）。</p></div></div>
+<p>最近、元同僚のご主人に <strong>HomeLab</strong> を勧めてみようと思っています。</p>
+<p>ただ、よく考えてみると、きれいな Dashboard やスマホ写真の自動バックアップ、プライベート動画サーバーのスクショだけ送りつけて「最高だよ、君も作ってみなよ！」と笑うのは、道義的にちょっと無責任かなと。夜に凍えること、テントが雨漏りすること、帰宅後に道具を干して洗う手間を言わずに、映えるキャンプ写真だけ見せるのと同じです。</p>
+<p>というわけで、この記事は<strong>沼に誘う前の正直な免責事項</strong>です。まずは良い点も悪い点も全部テーブルに出して、どこまでやりたいかによって必要になる OS 操作、ネットワーク概念、そして慣れた人間が当たり前にやっているけれど初心者がつまずきやすい「隠れスキル」を整理してみました。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-まず現実からhomelab-のメリットとデメリット">1. まず現実から：HomeLab のメリットとデメリット<a href="https://blog.kiwireich.com/ja/2026/12/21-01#1-%E3%81%BE%E3%81%9A%E7%8F%BE%E5%AE%9F%E3%81%8B%E3%82%89homelab-%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88" class="hash-link" aria-label="1. まず現実から：HomeLab のメリットとデメリット への直接リンク" title="1. まず現実から：HomeLab のメリットとデメリット への直接リンク" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ハマるメリット">ハマるメリット<a href="https://blog.kiwireich.com/ja/2026/12/21-01#%E3%83%8F%E3%83%9E%E3%82%8B%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88" class="hash-link" aria-label="ハマるメリット への直接リンク" title="ハマるメリット への直接リンク" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>データ主権とプライバシー</strong>：写真・パスワード・メモ・ファイルがすべて自宅の HDD にあるので、突然の値上げや規約変更、画質圧縮、アカウント凍結に怯えずに済みます。</li>
+<li class=""><strong>達成感と弄る楽しさ</strong>：ゼロからサービスを立ち上げ、自分のドメインで開いて、ちょっとした面倒を自動化する感覚は「大人のレゴ」そのものです。</li>
+<li class=""><strong>低リスクな実践サンドボックス</strong>：職場で試すのが怖い Linux、Docker、ネットワーク、ファイアウォール、監視、バックアップも、自宅なら壊しても自分に怒られるだけで済み、確実に身につきます。</li>
+<li class=""><strong>高いカスタマイズ性</strong>：商用サービスは提供される機能しか使えませんが、セルフホストなら調べる気さえあれば自分の運用に合わせて組めます。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="表紙に書かれないデメリット">表紙に書かれないデメリット<a href="https://blog.kiwireich.com/ja/2026/12/21-01#%E8%A1%A8%E7%B4%99%E3%81%AB%E6%9B%B8%E3%81%8B%E3%82%8C%E3%81%AA%E3%81%84%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88" class="hash-link" aria-label="表紙に書かれないデメリット への直接リンク" title="表紙に書かれないデメリット への直接リンク" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>一番高いのはハードではなく「時間」</strong>：機材を買うのは一瞬ですが、アップデート互換性、Docker イメージの変更、TLS 証明書の期限切れ、権限ズレ、謎の接続エラー……これらが静かに週末を削ります。</li>
+<li class=""><strong>実はあまり「節約」にならない</strong>：「Google One や Netflix のサブスク代を浮かすため！」と始めたのに、機材・HDD・24 時間稼働の電気代（＋夏のエアコン）、「容量足りないし HDD 2 本足すか」を足し算すると、回収に何年もかかるか、そもそも回収しません。</li>
+<li class=""><strong>家庭内の無給 IT 担当者になる</strong>：自宅ネットワークや DNS、日常サービスを HomeLab に寄せた瞬間、設定ミスひとつで家族全員がネット難民になります。そのとき構成の美しさを褒めてくれる人はおらず、「なんでまたネット壊れたの？」と聞かれます。</li>
+<li class=""><strong>データ消失は自己責任</strong>：Google や iCloud なら文句を言う相手がいますが、HDD 故障、<code>rm -rf</code> の誤爆、バックアップ漏れは全部自分の責任です。</li>
+<li class=""><strong>騒音・発熱・場所</strong>：ミニ PC なら静かですが、HDD を複数台積んだり中古サーバーやラックに手を出すと、ファン音とカリカリ音が自分（とパートナー）の忍耐を試します。</li>
+</ul>
+<div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>「家庭内承認率（WAF: Wife Approval Factor）」と自宅ネットワーク</div><div class="admonitionContent_BuS1"><p>私は「HomeLab を自宅ネットワーク全体に入れてはいけない」とは思いません。むしろ<strong>自宅ネットワークを自分の管理下にきれいに統合すること自体、HomeLab の大きな醍醐味</strong>です。大事なのは「絶対に触らないこと」ではなく、<strong>段階的に進めること</strong>。まずは安定して動く NAT 環境を作り、検証してから本番へ切り替えれば、家族を巻き込んで崩壊せずに済みます。</p></div></div>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-どこまでやりたい4-段階のスキルラダー筆者の現状付き">2. どこまでやりたい？4 段階のスキルラダー（筆者の現状付き）<a href="https://blog.kiwireich.com/ja/2026/12/21-01#2-%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%84%E3%82%8A%E3%81%9F%E3%81%844-%E6%AE%B5%E9%9A%8E%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%83%A9%E3%83%80%E3%83%BC%E7%AD%86%E8%80%85%E3%81%AE%E7%8F%BE%E7%8A%B6%E4%BB%98%E3%81%8D" class="hash-link" aria-label="2. どこまでやりたい？4 段階のスキルラダー（筆者の現状付き） への直接リンク" title="2. どこまでやりたい？4 段階のスキルラダー（筆者の現状付き） への直接リンク" translate="no">​</a></h2>
+<p>HomeLab は「何も知らない」か「部屋にラックを置く」かの二択ではありません。まずは自分がどこに居たいかを決めて大丈夫です。</p>
+<table><thead><tr><th style="text-align:left">レベル</th><th style="text-align:left">よくある構成</th><th style="text-align:left">手間</th><th style="text-align:left">向いている人</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Lv.0 市販パッケージ</strong></td><td style="text-align:left">Synology / QNAP などの市販 NAS でアプリを入れるだけ</td><td style="text-align:left">低（たまに確認）</td><td style="text-align:left">写真保存・バックアップを安心して任せたい</td></tr><tr><td style="text-align:left"><strong>Lv.1 単機入門／自作 NAS</strong></td><td style="text-align:left">古いノート PC やミニ PC に Linux + Docker Compose（または TrueNAS / OMV / XigmaNAS などの<strong>自作 NAS</strong>）</td><td style="text-align:left">中低（週末に少し弄る）</td><td style="text-align:left">セルフホストを体験したい。今は Web GUI がとても親切</td></tr><tr><td style="text-align:left"><strong>Lv.2 仮想化と自宅ネット</strong></td><td style="text-align:left"><strong>Hypervisor（Proxmox / ESXi）</strong> で複数 VM を分割、安定した NAT / DNS / リバースプロキシ、HTTPS、VPN 遠隔接続</td><td style="text-align:left">中高（ドキュメント読解・デバッグ）</td><td style="text-align:left">システムや自宅ネットワークを本格的に学び、環境を分けたい</td></tr><tr><td style="text-align:left"><strong>Lv.3 こだわり深淵</strong></td><td style="text-align:left">セキュリティ層別マルチノード隔離、自作ファイアウォール/ルーター、クラウド跨ぎ Mesh VPN、ストレージプール分離、遠隔バックアップと自動化</td><td style="text-align:left">高（完全に趣味）</td><td style="text-align:left">弄ること自体が娯楽で、深夜のログを見て微笑む人</td></tr></tbody></table>
+<p>安心してください。<strong>大半の人は Lv.0 か Lv.1 で十分快適です。</strong> SNS の「壁一面の HDD ラック」を標準装備だと思って身構える必要はありません。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ついでに白状筆者は今-lv3-のどこにいるか">ついでに白状：筆者は今 Lv.3 のどこにいるか？<a href="https://blog.kiwireich.com/ja/2026/12/21-01#%E3%81%A4%E3%81%84%E3%81%A7%E3%81%AB%E7%99%BD%E7%8A%B6%E7%AD%86%E8%80%85%E3%81%AF%E4%BB%8A-lv3-%E3%81%AE%E3%81%A9%E3%81%93%E3%81%AB%E3%81%84%E3%82%8B%E3%81%8B" class="hash-link" aria-label="ついでに白状：筆者は今 Lv.3 のどこにいるか？ への直接リンク" title="ついでに白状：筆者は今 Lv.3 のどこにいるか？ への直接リンク" translate="no">​</a></h3>
+<p>机上の空論ではない証拠（兼、生きた反面教師）として、現在の HomeLab 構成を当てはめてみます。</p>
+<ul>
+<li class=""><strong>ハード基盤</strong>：最小コスト重視で、タワーサーバー 1 台＋年季の入った物理 NAS＋無料の Oracle Cloud（OCI Free Tier）インスタンス。</li>
+<li class=""><strong>ゲートウェイ＆自宅ネット</strong>：自作 <strong>FreeBSD 14.4 Gateway</strong> で PF ファイアウォール、NAT、DNS、クラウド跨ぎ <strong>WireGuard Mesh</strong> を担当。</li>
+<li class=""><strong>Hypervisor コア</strong>：<strong>VMware ESXi</strong> 上で、セキュリティレベル別に 3 台の <strong>Photon OS Docker VM</strong> へ分離。<!-- -->
+<ul>
+<li class=""><strong><code>Base</code>（管理コア）</strong>：Gitea + Runner、UniFi Controller、Portainer CE、NPM、Heimdall など。</li>
+<li class=""><strong><code>Private</code>（プライベート／メディア）</strong>：<code>*arr</code> 系、Emby、qBittorrent + Gluetun VPN、RomM、Suwayomi／Uchiyomi、PairDrop。</li>
+<li class=""><strong><code>Public / DMZ</code>（外部公開）</strong>：Traefik v3、Nextcloud、Immich、Vaultwarden、Navidrome、Calibre-Web、Mealie。</li>
+</ul>
+</li>
+<li class=""><strong>ストレージ層</strong>：3 台の <strong>XigmaNAS（FreeBSD 14.3, ZFS）</strong> を用途別プール（<code>media</code> / <code>serdb</code> / <code>temp</code>）に分離。</li>
+<li class=""><strong>クラウドエッジ</strong>：3 台の <strong>OCI Free Tier VPS（Oracle Linux 10.3）</strong> を WireGuard で接続（プロキシ、ファイル共有、遠隔ツール）。</li>
+<li class=""><strong>管理コンソール</strong>：<strong>Arch Linux ワークステーション</strong>＋自作ツール <code>kiwireich-ops</code> と AI 協働運用。</li>
+</ul>
+<p>（※全体トポロジーや設計原則は Wiki の「HomeLab アーキテクチャ概要」にあります。もちろん、最初からここまでやる必要は全くありません。）</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-実はそんなに怖くない今の-linux親切な-docker基礎スキル">3. 実はそんなに怖くない：今の Linux、親切な Docker、基礎スキル<a href="https://blog.kiwireich.com/ja/2026/12/21-01#3-%E5%AE%9F%E3%81%AF%E3%81%9D%E3%82%93%E3%81%AA%E3%81%AB%E6%80%96%E3%81%8F%E3%81%AA%E3%81%84%E4%BB%8A%E3%81%AE-linux%E8%A6%AA%E5%88%87%E3%81%AA-docker%E5%9F%BA%E7%A4%8E%E3%82%B9%E3%82%AD%E3%83%AB" class="hash-link" aria-label="3. 実はそんなに怖くない：今の Linux、親切な Docker、基礎スキル への直接リンク" title="3. 実はそんなに怖くない：今の Linux、親切な Docker、基礎スキル への直接リンク" translate="no">​</a></h2>
+<p>まず安心してほしいのは、<strong>今の Linux や Docker は 15 年前とは比べ物にならないほど親切だということ</strong>です。初日から真っ黒な画面でコマンドを丸暗記する必要はありません。自作 NAS も Docker 管理ツール（<strong>Portainer</strong>、<strong>Dockge</strong>、<strong>Nginx Proxy Manager</strong>、<strong>CasaOS</strong> など）も、<strong>ほとんどが分かりやすい Web GUI を持っています</strong>。</p>
+<p>普段の操作は大半がマウスで済みます。必要なのは「壊れたときにどこを見ればいいか」の基礎だけです。</p>
+<ol>
+<li class=""><strong>Linux 基礎と SSH（暗記不要）</strong>：SSH でログインし、フォルダ移動や容量確認（<code>df -h</code> / <code>lsblk</code>）、初心者向けの <code>nano</code> でテキスト編集ができれば十分です。</li>
+<li class=""><strong>プレーンテキスト設定の感覚</strong>：GUI を使っていても、裏では <code>.yaml</code> / <code>.conf</code> / <code>.env</code> といったテキストファイルにつながっている、と理解しておくと慌てません。</li>
+<li class=""><strong>ファイル権限と所有者</strong>：<code>Permission denied</code> に出会ったら、<code>UID</code>/<code>GID</code> や Docker の <code>PUID=1000</code> / <code>PGID=1000</code> の意味を知っていればすぐ解けます。</li>
+<li class=""><strong>状態確認とログ読解</strong>：Portainer / Dockge の Logs ボタン、または <code>docker logs</code> / <code>systemctl status</code> で最初のエラー行を見つけられれば半分解決です。</li>
+<li class=""><strong>ディスクとマウント</strong>：OS 用ディスクとデータ用を分け、SMB/NFS 共有フォルダの「マウント」感覚を押さえておけば、システム領域をパンクさせません。</li>
+<li class=""><strong>コンテナ（Docker &amp; Docker Compose）</strong>：まずは <strong>Image</strong>・<strong>Container</strong>・<strong>Volume</strong>（コンテナを作り直してもデータが残る場所）の 3 つだけ覚えれば OK です。</li>
+</ol>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-本当の関門ネットワーク概念自宅ネットhypervisor">4. 本当の関門：ネットワーク概念・自宅ネット・Hypervisor<a href="https://blog.kiwireich.com/ja/2026/12/21-01#4-%E6%9C%AC%E5%BD%93%E3%81%AE%E9%96%A2%E9%96%80%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A6%82%E5%BF%B5%E8%87%AA%E5%AE%85%E3%83%8D%E3%83%83%E3%83%88hypervisor" class="hash-link" aria-label="4. 本当の関門：ネットワーク概念・自宅ネット・Hypervisor への直接リンク" title="4. 本当の関門：ネットワーク概念・自宅ネット・Hypervisor への直接リンク" translate="no">​</a></h2>
+<p>実は Linux や Docker の GUI を触るまでは割とスムーズで、多くの人がつまずくのは<strong>自宅ネットワーク全体の設計</strong>です。</p>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>経験者からの本音</div><div class="admonitionContent_BuS1"><p><strong>まずはちゃんと動く NAT ネットワーク環境を 1 つ作れれば、実質 90% 完了です！</strong>
+残りはすべてその土台の上に乗る応用ですし、複数サービスを本気で運用し始めると、<strong>Hypervisor（Proxmox / ESXi）なしではほぼ何もできません</strong>。役割分離や変更前スナップショットの鍵が仮想化です。</p></div></div>
+<p>次のポイントさえ押さえれば、後が一気に楽になります。</p>
+<ul>
+<li class=""><strong>IP・LAN・DHCP・Port</strong>：自宅 LAN（例：<code>192.168.1.0/24</code>）とインターネットは別世界。IP が住所で Port が部屋番号。再起動で IP が変わらないよう固定割り当てを押さえます。</li>
+<li class=""><strong>NAT と Port Forwarding</strong>：外への通信を通しつつ、外からの無断侵入を防ぐ境界。まずここを安定稼働させます。</li>
+<li class=""><strong>DNS</strong>：<code>app.example.com</code> を IP に翻訳する電話帳。「動いているのに開けない」の半分は DNS かキャッシュです。</li>
+<li class=""><strong>リバースプロキシと HTTPS</strong>：<code>http://192.168.1.100:8080</code> を毎回覚えず、<code>https://photos.example.com</code> で安全にアクセスするための受付係（<strong>Nginx Proxy Manager</strong>、Caddy、Traefik など）。</li>
+<li class=""><strong>ファイアウォールと VPN</strong>：DB や SSH、管理画面を<strong>絶対に</strong>そのままインターネットへ公開しないこと。外出先からは <strong>VPN</strong>（初心者は <strong>Tailscale</strong>、慣れたら素の <strong>WireGuard</strong>）を使いましょう。</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="5-慣れた人が当たり前にやっている隠れスキル">5. 慣れた人が当たり前にやっている「隠れスキル」<a href="https://blog.kiwireich.com/ja/2026/12/21-01#5-%E6%85%A3%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%8A%E5%89%8D%E3%81%AB%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E9%9A%A0%E3%82%8C%E3%82%B9%E3%82%AD%E3%83%AB" class="hash-link" aria-label="5. 慣れた人が当たり前にやっている「隠れスキル」 への直接リンク" title="5. 慣れた人が当たり前にやっている「隠れスキル」 への直接リンク" translate="no">​</a></h2>
+<p>コマンド以上に、「楽しく続けられるか／深夜に心が折れるか」を分ける習慣です。</p>
+<ol>
+<li class=""><strong>「RAID はバックアップではない」と 3-2-1 原則</strong>：RAID は HDD 故障対策であって、誤削除・ランサムウェア・本体故障には効きません。別のバックアップを用意し、たまに復元テストしましょう。</li>
+<li class=""><strong>変更前に逃げ道を作る</strong>：大きな変更前に VM スナップショットや <code>docker-compose.yml</code> の控えを取っておけば、失敗しても 30 秒で戻せます。</li>
+<li class=""><strong>「壊れた」だけでなく状況証拠を渡す</strong>：人にも検索にも AI にも、何を試してどんなエラー文（全文）が出たかを渡すだけで解決率が跳ね上がります。</li>
+<li class=""><strong>最初のうちにフォルダ構成を整える</strong>：適当に <code>/root/test</code> や <code>/home/user/tmp/docker2</code> に置くと、半年後の自分が確実に恨みます。</li>
+<li class=""><strong>最低限のセキュリティ直感</strong>：パスワードマネージャーを使う、API Key や Token 入り <code>.env</code> をチャットや公開 Repo に貼らない、何でもかんでも無思考の自動更新にしない。</li>
+<li class=""><strong>AI は副操縦士であって自動運転ではない</strong>：ログの解説や <code>docker-compose.yml</code> 作成には最高ですが、<strong>意味が分からないコマンド（特に <code>sudo</code> や削除・フォーマット系）をそのまま実行しないこと</strong>。</li>
+</ol>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="6-まだ引き止められていない人へ2-つの始め方">6. まだ引き止められていない人へ：2 つの始め方<a href="https://blog.kiwireich.com/ja/2026/12/21-01#6-%E3%81%BE%E3%81%A0%E5%BC%95%E3%81%8D%E6%AD%A2%E3%82%81%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E4%BA%BA%E3%81%B82-%E3%81%A4%E3%81%AE%E5%A7%8B%E3%82%81%E6%96%B9" class="hash-link" aria-label="6. まだ引き止められていない人へ：2 つの始め方 への直接リンク" title="6. まだ引き止められていない人へ：2 つの始め方 への直接リンク" translate="no">​</a></h2>
+<p>性格や時間に合わせて、始め方は大きく 2 ルートあります。</p>
+<ul>
+<li class=""><strong>時短ルート（そのままコピー）</strong>：遠回りを省きたいなら、私の既存構成や成果をそのまま複製しても構いません。動くものはすぐ手に入りますが、<strong>全体を理解して自分で掌握する難易度・複雑さは最高レベル</strong>です（とはいえ困ったら一緒に相談できるので、そこまで深刻でもありません）。</li>
+<li class=""><strong>段階ルート（分かった分だけ足す）</strong>：1 つ理解して安定させてから次を足していく進め方。ゆっくりですが、壊れたときにどこを直せばいいか分かりやすく、納得感が高いです。</li>
+</ul>
+<p>どちらを選ぶにしても、最初のコツは同じです。</p>
+<ol>
+<li class=""><strong>まずは余っている機材から</strong>：古いノート PC や手頃なミニ PC で十分です。</li>
+<li class=""><strong>自宅ネットは段階的に統合する</strong>：最初は既存 LAN に繋いで動かし、NAT・DHCP・DNS に慣れてきたら Hypervisor（Proxmox / ESXi）と併せて少しずつ統合しましょう。</li>
+<li class=""><strong>本当に使いたいサービスを 1 つずつ</strong>：初週からプライベートクラウド一式を組もうとしないこと。</li>
+<li class=""><strong>遠隔アクセスはまず Tailscale</strong>：公開 IP や DDNS、ポート開放の苦労を後回しにして、まず成功体験を掴みましょう。</li>
+<li class=""><strong>やったことをメモに残す</strong>：3 ヶ月後の自分が必ず感謝します。</li>
+</ol>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>最後に本音をひとこと</div><div class="admonitionContent_BuS1"><p>HomeLab の一番いい状態は、<strong>調べる過程自体を楽しめて、たまに壊れても週末の機嫌までは壊れないこと</strong>です。「なんだか面倒そうだしクラウドに課金するわ」と思ったなら、それはとても健全で理性的な判断です。逆に「ちょっと面白そうかも？」と思ったなら、ぜひ一緒に沼へどうぞ（詰まったらログ全文を送ってくださいね）。</p></div></div>]]></content>
+        <category label="HomeLab" term="HomeLab"/>
+        <category label="Linux" term="Linux"/>
+        <category label="Network" term="Network"/>
+        <category label="Docker" term="Docker"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[M2TW Mod 開発が大きく前進！]]></title>
         <id>https://blog.kiwireich.com/ja/2026/12/17-01</id>
@@ -20,7 +127,7 @@
 <p>これは先週の時点で完成していた部分で、Script を使ってプレイヤーの国家を切り替えられるようになりました。実験対象は「ドイツ騎士団 → プロイセン公国」。すでに安定して動作しているため、今後は国家改制や政体変更もすべて標準 Event として組み込めます。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="部隊-re-arm-と城内での将軍抜擢leader--heir">部隊 Re-Arm と城内での将軍抜擢（Leader / Heir）<a href="https://blog.kiwireich.com/ja/2026/12/17-01#%E9%83%A8%E9%9A%8A-re-arm-%E3%81%A8%E5%9F%8E%E5%86%85%E3%81%A7%E3%81%AE%E5%B0%86%E8%BB%8D%E6%8A%9C%E6%93%A2leader--heir" class="hash-link" aria-label="部隊 Re-Arm と城内での将軍抜擢（Leader / Heir） への直接リンク" title="部隊 Re-Arm と城内での将軍抜擢（Leader / Heir） への直接リンク" translate="no">​</a></h2>
 <p>今週完成した新しい Script で、タイトル以上に中身は複雑です。いくつかの重要な技術指標のテスト完了を意味しています：</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="背景の戦略物資と条件判定">背景の戦略物資と条件判定<a href="https://blog.kiwireich.com/ja/2026/12/17-01#%E8%83%8C%E6%99%AF%E3%81%AE%E6%88%A6%E7%95%A5%E7%89%A9%E8%B3%87%E3%81%A8%E6%9D%A1%E4%BB%B6%E5%88%A4%E5%AE%9A" class="hash-link" aria-label="背景��の戦略物資と条件判定 への直接リンク" title="背景の戦略物資と条件判定 への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="背景の戦略物資と条件判定">背景の戦略物資と条件判定<a href="https://blog.kiwireich.com/ja/2026/12/17-01#%E8%83%8C%E6%99%AF%E3%81%AE%E6%88%A6%E7%95%A5%E7%89%A9%E8%B3%87%E3%81%A8%E6%9D%A1%E4%BB%B6%E5%88%A4%E5%AE%9A" class="hash-link" aria-label="背景の戦略物資と条件判定 への直接リンク" title="背景の戦略物資と条件判定 への直接リンク" translate="no">​</a></h3>
 <p>Re-Arm は単に資金を消費するだけでなく、十分な戦略物資の備蓄を満たす必要があります（バニラには存在しない仕組みです）。このテストが通ったことで、裏側で計算される物資システムの基本部分がひとまず開通しました。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="script-による-unit-変換のコア">Script による Unit 変換のコア<a href="https://blog.kiwireich.com/ja/2026/12/17-01#script-%E3%81%AB%E3%82%88%E3%82%8B-unit-%E5%A4%89%E6%8F%9B%E3%81%AE%E3%82%B3%E3%82%A2" class="hash-link" aria-label="Script による Unit 変換のコア への直接リンク" title="Script による Unit 変換のコア への直接リンク" translate="no">​</a></h3>
 <p>ここは M2EX の Script 機能を活用してユニットの置換を実現しています。</p>
@@ -261,7 +368,7 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <p>ずっと悩まされていた <code>lidarr</code> の API が <code>Musicbrainz</code> に接続できない問題を改善するため、自分の<ruby><font color="lightblue"><del>自動タダ見海賊版映像・音楽システム</del></font><rp>(</rp><rt><font color="red">自動マルチメディア収集システム</font></rt><rp>)</rp></ruby>にいくつか調整を加えました。</p>
 <h1>調整内容</h1>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="lidarr">Lidarr<a href="https://blog.kiwireich.com/ja/2026/02/04-01#lidarr" class="hash-link" aria-label="Lidarr への直接リンク" title="Lidarr への直接リンク" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="インシデント">インシデント<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%87%E3%83%B3%E3%83%88" class="hash-link" aria-label="インシデント への直接リンク" title="インシデント への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="インシデント">インシデント<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%87%E3%83%B3%E3%83%88" class="hash-link" aria-label="インシデント への直接リンク" title="インシデ��ント への直接リンク" translate="no">​</a></h3>
 <p>原因は <code>Musicbrainz</code> が API 関連の設定を変更したことで、<code>lidarr</code> が <code>Musicbrainz</code> から正常にメタデータを取得できなくなり、<code>lidarr</code> の機能が事実上死んでしまったことでした。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="対策">対策<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E5%AF%BE%E7%AD%96" class="hash-link" aria-label="対策 への直接リンク" title="対策 への直接リンク" translate="no">​</a></h3>
 <p>簡単に言うと、最終的な解決策は「<ruby><font color="lightgreen" size="+3">待つこと</font></ruby>」でした。実際、十分に待った後、<code>lidarr</code> の開発チームが <code>Musicbrainz</code> の新設定に対応した改修版 <code>lidarr</code> を提供してくれました（ただし text search の部分は相変わらずダメなままです）。
@@ -273,15 +380,15 @@ C 2C12G：何に使うかまだ決まっていませんが、Mesh に参加</p>
 <p>そして <code>lidarr</code> の <code>add new</code> で次のように入力します。</p>
 <div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">lidarr:</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&lt;</span><span class="token plain">artist ID/Release group ID</span><span class="token operator" style="color:hsl(207, 82%, 66%)">&gt;</span><br></div></code></pre></div></div>
 <p>あとは以前と同様に、表示された候補から選んで <code>lidarr</code> に追加します。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="字幕関連">字幕関連<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E5%AD%97%E5%B9%95%E9%96%A2%E9%80%A3" class="hash-link" aria-label="字幕関連 への直接リンク" title="字幕関連 への直接リンク" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="経緯">経緯<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E7%B5%8C%E7%B7%AF" class="hash-link" aria-label="経緯 への直接リンク" title="�経緯 への直接リンク" translate="no">​</a></h3>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="字幕関連">字幕関連<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E5%AD%97%E5%B9%95%E9%96%A2%E9%80%A3" class="hash-link" aria-label="字幕関連 への直接リンク" title="字幕関連 への直接リン��ク" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="経緯">経緯<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E7%B5%8C%E7%B7%AF" class="hash-link" aria-label="経緯 への直接リンク" title="経緯 への直接リンク" translate="no">​</a></h3>
 <p>大した理由ではありませんが、以前使っていた <code>ChineseSubtitle</code> の作者が忙しすぎて開発を放棄してしまったからです...</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="乗り換え先">乗り換え先<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E5%85%88" class="hash-link" aria-label="乗り換え先 への直接リンク" title="乗り換え先 への直接リンク" translate="no">​</a></h3>
 <p>少し探して <a href="https://www.bazarr.media/" target="_blank" rel="noopener noreferrer" class="">Bazarr</a> に乗り換えました。手順は同じようにシンプルで、docker で動かすだけです。</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="使用感">使用感<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E4%BD%BF%E7%94%A8%E6%84%9F" class="hash-link" aria-label="使用感 への直接リンク" title="使用感 への直接リンク" translate="no">​</a></h3>
 <p>Bazarr も基本的には Xrr ファミリーなので、他のマルチメディアシステムと非常によく連携します。ただ、字幕というものは何というか、見つかるものは見つかるし、見つからないものは見つからないので、「得票数の多い方が勝ち、少ない方が負け」と同じく真理ではあるけれど当たり前の話ですね...</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ネットワーク関連">ネットワーク関連<a href="https://blog.kiwireich.com/ja/2026/02/04-01#%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E9%96%A2%E9%80%A3" class="hash-link" aria-label="ネットワーク関連 への直接リンク" title="ネットワーク関連 への直接リンク" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="automedia-構成の調整">Automedia 構成の調整<a href="https://blog.kiwireich.com/ja/2026/02/04-01#automedia-%E6%A7%8B%E6%88%90%E3%81%AE%E8%AA%BF%E6%95%B4" class="hash-link" aria-label="Automedia 構成の調整 への直接リンク" title="Automedia 構成の調整 への直接リンク" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="automedia-構成の調整">Automedia 構成の調整<a href="https://blog.kiwireich.com/ja/2026/02/04-01#automedia-%E6%A7%8B%E6%88%90%E3%81%AE%E8%AA%BF%E6%95%B4" class="hash-link" aria-label="Automedia 構成の調整 への直接�リンク" title="Automedia 構成の調整 への直接リンク" translate="no">​</a></h3>
 <p>以前は参考資料の通りに automedia 構成全体（<code>radarr</code>、<code>sonarr</code>、<code>lidarr</code>、<code>jackett</code>... など）を <code>Gluten</code> の中にまとめて入れていたのですが、最近 <code>Gluten</code> の VPN の調子が少し悪く（実はいつから悪かったのかよく分かっていませんが）、
 最初は <code>jackett</code> + <code>flaresolverr</code> の挙動がおかしいことに気づいたので、このペアを <code>Gluten</code> から外に出しました。
 続いて <code>lidarr</code> の修正中（そう、上で書いたやつです...）に <code>add new</code> の search が繋がらないことが分かり...思い切って <code>lidarr</code> も <code>Gluten</code> から外に出したら直りました...
@@ -849,42 +956,12 @@ Jellyfin だとエラーになって再生できない……なのでこちら�
 <p>ただ、あとになって気づいたのですが、ドライポット（乾鍋）と羊肉スープを二色鍋（鴛鴦鍋）で一緒にするのはやめた方がいいですね……汁なしの方が焦げついてしまいます……。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="パエリアなんちゃって版">パエリア（なんちゃって版）<a href="https://blog.kiwireich.com/ja/2024/03/28-01#%E3%83%91%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%AA%E3%82%93%E3%81%A1%E3%82%83%E3%81%A3%E3%81%A6%E7%89%88" class="hash-link" aria-label="パエリア（なんちゃって版） への直接リンク" title="パエリア（なんちゃって版） への直接リンク" translate="no">​</a></h2>
 <p>こちらは妻と子どもを連れて大有梯田公園へ遊びに行ったときにパエリアを食べて、「自分でも作ってみよう！」と急に思い立って作った試作第 1 号です。なんちゃって版と呼ぶのは、高価なサフランを使っていないからです……。</p>
-<p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/paella01.jpg" alt="パエリア（なんちゃっ�て版）" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/Kiwi0093/graph/master/img/paella01.jpg" alt="パエリア（なんちゃって版）" class="img_ev3q"></p>
 <h1>おわりに</h1>
 <p>料理をするのは本当に楽しいですね……思わず自分用のレシピ集でも書こうかと思ってしまいます……（いや、レシピを書くには写真がたくさん要るからやっぱりやめておこう……）。
 うちの子はパスタが大好きみたいなので、今後はしばらく美味しいパスタの作り方を少し研究してみようと思います……。</p>
 <p>ちなみに、上の写真の料理の作り方は……どれも Wiki には載せませんよ……！</p>]]></content>
         <category label="Life" term="Life"/>
-        <category label="Old-Blog" term="Old-Blog"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[雑記 Version 2024-02]]></title>
-        <id>https://blog.kiwireich.com/ja/2024/02/17-01</id>
-        <link href="https://blog.kiwireich.com/ja/2024/02/17-01"/>
-        <updated>2024-02-17T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[雑談・ひとりごと]]></summary>
-        <content type="html"><![CDATA[<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は Google「Gemini」によって自動翻訳されたものであり、筆者は内容の正確性および表現について保証いたしません。</p></div></div>
-<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>備考</div><div class="admonitionContent_BuS1"><p>この記事は旧サイトのアーカイブから転載したものです。</p></div></div>
-<p>前回の記事でも触れましたが、最近引っ越しをしたのを機に<ruby><font color="lightblue"><del>家中のシステムとサービス</del></font><rp>(</rp><rt><font color="red">連合艦隊</font></rt><rp>)</rp></ruby>を整理し直しました。前回の記事ではハードウェア面を中心に書いたので、今回は<ruby><font color="lightblue"><del>ソフトウェア面の振り返り</del></font><rp>(</rp><rt><font color="red">愚痴と不満</font></rt><rp>)</rp></ruby>も書いていこうと思います。</p>
-<h1>OS のインストール</h1>
-<p>以前 Wiki にインストール用のスクリプトをいろいろ載せていましたが、今回整理してみて、その多くがもう不要になっている（あるいはあんな風に書く必要がなくなった）ことに気づきました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="arch-linux">Arch Linux<a href="https://blog.kiwireich.com/ja/2024/02/17-01#arch-linux" class="hash-link" aria-label="Arch Linux への直接リンク" title="Arch Linux への直接リンク" translate="no">​</a></h2>
-<p><code>Archlinux</code> が <code>archinstall</code> という自動インストールスクリプトを提供してくれるようになってからは、自分で Arch Linux のインストールスクリプトを書く必要がまったくなくなりました（もちろん、特化した設定で何台も構築するなら書いてもいいのですが……）。主に今は Docker がとても便利になり、個別の Arch Linux ホストごとに何台も VM を立てる必要がなくなったため、自動設定スクリプトを作るコスパが大きく下がったというのもあります。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="unifi-network-application">Unifi Network Application<a href="https://blog.kiwireich.com/ja/2024/02/17-01#unifi-network-application" class="hash-link" aria-label="Unifi Network Application への直接リンク" title="Unifi Network Application への直接リンク" translate="no">​</a></h3>
-<p>これについてはかなり格闘したのですが、（dnsmasq と同じく）どうしても Docker 上で正常に動かすことができず、最終的には Arch Linux マシン上に直接入れることにしました。インストール自体は前回書いた通り、<code>AUR</code> にあるパッケージを入れるだけなのでとても簡単です。</p>
-<p><del>ただ、あとから SSL の関係なのか、内部向けのドメインを割り当てたにもかかわらずそのドメインで管理画面にアクセスできず、<code>https://ip:8443</code> でしか接続できないことがありました</del> 事後に確認したところ、ドメイン名の問題ではなく Vaultwarden に保存していた認証情報が間違っていたせいでログインできなかっただけでした……（深く反省）。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="windows">Windows<a href="https://blog.kiwireich.com/ja/2024/02/17-01#windows" class="hash-link" aria-label="Windows への直接リンク" title="Windows への直接リンク" translate="no">​</a></h2>
-<p>もともと Windows 10 以降は Windows のインストール自体にそれほど時間や手間がかからなくなっていましたが、最近は Linux に寄せてきたのか（それが理由かはわかりませんが）Windows の CLI ツールもかなり使いやすくなりました。そのため、今はアプリを入れるときも <code>winget</code> で直接インストールしています。別にその方がカッコいいからというわけではなく、単に <code>winget</code> で入れたアプリなら <code>winget</code> で手軽にアップデートできるからです。</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-background-color:hsl(220, 13%, 18%);--prism-color:hsl(220, 14%, 71%)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="background-color:hsl(220, 13%, 18%);color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token comment" style="color:hsl(220, 10%, 40%)"># XXX プログラムを検索</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget search XXX</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># XXX プログラムをインストール</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget </span><span class="token function" style="color:hsl(207, 82%, 66%)">install</span><span class="token plain"> XXX</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># XXX プログラムをアンインストール</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget uninstall XXX</span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain"></span><span class="token comment" style="color:hsl(220, 10%, 40%)"># すべてのプログラムを更新</span><span class="token plain"></span><br></div><div class="token-line" style="color:hsl(220, 14%, 71%);text-shadow:0 1px rgba(0, 0, 0, 0.3)"><span class="token plain">winget update </span><span class="token parameter variable" style="color:hsl(207, 82%, 66%)">--all</span><br></div></code></pre></div></div>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="photonos">PhotonOS<a href="https://blog.kiwireich.com/ja/2024/02/17-01#photonos" class="hash-link" aria-label="PhotonOS への直接リンク" title="PhotonOS への直接リンク" translate="no">​</a></h2>
-<p>こちらは特に凝った設定をする必要がありません。今回入れた 5.0 で言えば、基本的に最初の IP 設定さえ問題なければ、あとは <code>/etc/fstab</code> にマウントしたい NFS フォルダを追記し、<code>docker-compose</code> をインストールして（今は <code>yum install docker-compose</code> でそのまま入ります）、<code>systemctl enable docker.service</code> と <code>systemctl enable remote-fs.target</code> を有効にして、起動時に自動で Docker の起動と NFS フォルダのマウントが行われるようにしておくだけです。</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="docker">Docker<a href="https://blog.kiwireich.com/ja/2024/02/17-01#docker" class="hash-link" aria-label="Docker への直接リンク" title="Docker への直接リンク" translate="no">​</a></h3>
-<p>いろいろ試してみたのですが、現状 <code>nfs-volume</code> はどうテストしても失敗してしまうため、今は昔ながらの方法で素直にローカルに Docker volume を作成し、スクリプトで自動的に NFS フォルダへバックアップする形にしています。こちらのほうがシンプルで確実です。</p>
-<h1>まとめ</h1>
-<p>今となっては使わなくなった情報もかなり多いので、Wiki の中身を大きく見直す必要がありそうです。スクリプトの方向性としても、これからは個人用途に特化したものだけになっていくと思います。あと、時間を見つけて Ansible も改めて勉強してみようと思います。</p>]]></content>
-        <category label="Linux" term="Linux"/>
-        <category label="Windows" term="Windows"/>
-        <category label="FreeBSD" term="FreeBSD"/>
         <category label="Old-Blog" term="Old-Blog"/>
     </entry>
 </feed>

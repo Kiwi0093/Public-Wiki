@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkkiwi_wiki=self.webpackChunkkiwi_wiki||[]).push([["4842"],{50774(e){e.exports=JSON.parse('{"metadata":{"permalink":"/en/page/18","page":18,"postsPerPage":5,"totalPages":18,"totalCount":86,"previousPage":"/en/page/17","blogDescription":"Kiwi\'s personal notes on Homelab, Linux, FreeBSD, and daily thoughts.","blogTitle":"Kiwi\'s Ramblings"}}')}}]);
