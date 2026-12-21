@@ -83,16 +83,16 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
 
 | Updated | Category | Title |
 | :--- | :--- | :--- |
+| 2026-12-21 | `Dev` | [Docusaurus Customization (4) i18n, fix-mdx.py Conversion Boundary & Dual-Repo Workflow](./Dev/VibeCoding/BlogWiki/w-0147) |
+| 2026-12-21 | `Dev` | [Docusaurus Customization (3) Wiki CSS & Special Sections (Sidebar / Home Cards / Feedback / Recent Updates)](./Dev/VibeCoding/BlogWiki/w-0146) |
+| 2026-12-21 | `Dev` | [Docusaurus Customization (2) Blog CSS & Special Sections (List / Post / Archive / Tags)](./Dev/VibeCoding/BlogWiki/w-0145) |
+| 2026-12-21 | `Dev` | [Docusaurus Customization (1) Global CSS, Font Strategy & 6 Neovim Palettes](./Dev/VibeCoding/BlogWiki/w-0144) |
 | 2026-12-21 | `Dev` | [Global Rules Paths for AI Coding Tools & Personal Template](./Dev/VibeCoding/Methodology/w-0143) |
 | 2026-12-21 | `Games` | [M2EX-Mod-Factory (4) kiwi_mod_v1_0 Spec & M2EX x64 Playtest Pitfalls](./Games/PC/M2TW/w-0142) |
 | 2026-12-21 | `Games` | [M2EX-Mod-Factory (3) DB-First Architecture, ROCSS Audit & Acceptance Loop](./Games/PC/M2TW/w-0141) |
 | 2026-12-21 | `HomeLab` | [kiwireich-ops (5) Current Production Status & Fleet Inventory (2026-12)](./HomeLab/Automation/KiwireichOps/w-0140) |
+| 2026-12-21 | `Dev` | [Blog & Wiki Modernization: Obsidian SSOT, One-Way Dual-Repo Sync & i18n Pipeline](./Dev/VibeCoding/BlogWiki/w-0125) |
 | 2026-12-21 | `Dev` | [M2TW-Dev Vibe Coding: Building M2EX-Mod-Factory with AI Guardrails](./Dev/VibeCoding/M2TW/w-0124) |
-| 2026-12-17 | `Games` | [M2EX-Mod-Factory (2) Deployment & Web Studio Guide](./Games/PC/M2TW/w-0139) |
-| 2026-12-17 | `Games` | [M2EX-Mod-Factory (1) Concept & Asset-Free Recipe Architecture](./Games/PC/M2TW/w-0138) |
-| 2026-12-17 | `Dev` | [Blog & Wiki Modernization: Obsidian SSOT, One-Way Dual-Repo Sync & i18n Pipeline](./Dev/VibeCoding/BlogWiki/w-0125) |
-| 2026-12-17 | `Dev` | [kiwireich-ops Vibe Coding Retrospective: Pros, Cons & Pitfalls](./Dev/VibeCoding/KiwireichOps/w-0123) |
-| 2026-12-17 | `Dev` | [My Vibe Coding Notes: From Unreadable Black-Box Output to Something Actually Usable](./Dev/VibeCoding/Methodology/w-0122) |
 <!-- RECENT_UPDATES_END -->
 
 ---
