@@ -27,14 +27,14 @@ description: "HomeLab インフラ、Dev 開発ノート、Games メモをまと
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最近の更新</strong></small></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0154"><strong>kiwireich-ops [インストール後 1] 配置パス・Token 隔離・キャッシュ構成</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0153"><strong>kiwireich-ops [インストール前 3] CUE 階層契約（schema/*.cue）</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [インストール前 2] Repo 構造と engine/ コンパイル・蒸留エンジン</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus 改修 (8) sync.yml・deploy.yml・updateManifest.js 解説</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus 改修 (7) fix-mdx.py 変換スクリプト解説</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus 改修 (6) カスタム .js と設定ファイルのコード解説</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus 改修 (5) custom.css のコード解説</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus 改修 (4) 自動公開・変換スクリプト・多言語管理</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0146"><strong>Docusaurus 改修 (3) Wiki のサイドバー・トップカード・フィードバック</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0145"><strong>Docusaurus 改修 (2) Blog のレイアウト・カード・タイムライン</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0144"><strong>Docusaurus 改修 (1) フォント・見た目・6 つの配色はどう作っているか</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
@@ -56,8 +56,8 @@ description: "HomeLab インフラ、Dev 開発ノート、Games メモをまと
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/Methodology/w-0143"><strong>AI 開発ツールのグローバルルール配置パスと個人設定テンプレート</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog / Wiki モダン化改修：Obsidian SSOT、単方向同期と多言語パイプライン</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev Vibe Coding 実践：AI 協働による M2EX-Mod-Factory 開発</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding 振り返り：メリット・デメリットと踏んだ罠</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./vibe-coding-methodology"><strong>私の Vibe Coding 失敗と実践メモ：読めないコードの山から実用レベルへ</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding 振り返り：メリット・デメリットと踏んだ罠</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./vibe-coding-methodology"><strong>私の Vibe Coding 失敗と実践メモ：読めないコードの山から実用レベルへ</strong></a></li>
           {/* CATEGORY_RECENT_Dev_END */}
         </ul>
       </div>

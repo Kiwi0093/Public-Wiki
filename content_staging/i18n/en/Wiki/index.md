@@ -27,14 +27,14 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0154"><strong>kiwireich-ops [After Install 1] Deployed Paths, Token Isolation &amp; Cache Layout</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0153"><strong>kiwireich-ops [Before Install 3] Layered CUE Contracts (schema/*.cue)</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [Before Install 2] Repo Layout &amp; engine/ Compiler/Distiller</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus Setup (8) sync.yml, deploy.yml &amp; updateManifest.js Walkthrough</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus Setup (7) fix-mdx.py Conversion Script Walkthrough</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus Setup (6) Custom .js Components &amp; Config Walkthrough</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus Setup (5) custom.css Code Walkthrough</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus Setup (4) Auto-Publishing, Syntax Conversion &amp; Languages</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0146"><strong>Docusaurus Setup (3) Wiki Sidebar, Home Cards &amp; Feedback Button</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0145"><strong>Docusaurus Setup (2) Blog Layout, Cards &amp; Timeline</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0144"><strong>Docusaurus Setup (1) Fonts, Look &amp; 6 Theme Palettes</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
@@ -56,8 +56,8 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/Methodology/w-0143"><strong>Global Rules Paths for AI Coding Tools &amp; Personal Template</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog &amp; Wiki Modernization: Obsidian SSOT, One-Way Dual-Repo Sync &amp; i18n Pipeline</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev Vibe Coding: Building M2EX-Mod-Factory with AI Guardrails</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding Retrospective: Pros, Cons &amp; Pitfalls</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./vibe-coding-methodology"><strong>My Vibe Coding Notes: From Unreadable Black-Box Output to Something Actually Usable</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding Retrospective: Pros, Cons &amp; Pitfalls</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./vibe-coding-methodology"><strong>My Vibe Coding Notes: From Unreadable Black-Box Output to Something Actually Usable</strong></a></li>
           {/* CATEGORY_RECENT_Dev_END */}
         </ul>
       </div>

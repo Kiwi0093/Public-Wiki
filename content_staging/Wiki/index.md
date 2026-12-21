@@ -23,14 +23,14 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0154"><strong>kiwireich-ops [安裝後 1] 安裝落地路徑、Token 隔離與快取配置</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0153"><strong>kiwireich-ops [安裝前 3] CUE 分層契約（schema/*.cue）與資料不變量</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [安裝前 2] Repo 目錄結構與 engine/ 編譯蒸餾引擎</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus 改造 (8) sync.yml、deploy.yml 與 updateManifest.js 說明</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus 改造 (7) fix-mdx.py 轉換腳本程式說明</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus 改造 (6) 客製 .js 元件與設定檔重點說明</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus 改造 (5) custom.css 重點程式說明</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus 改造 (4) 怎麼自動發布、轉語法、管多語系</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0146"><strong>Docusaurus 改造 (3) Wiki 頁面的側邊欄、首頁卡片與回饋按鈕</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0145"><strong>Docusaurus 改造 (2) Blog 頁面的排版、卡片與時間軸</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0144"><strong>Docusaurus 改造 (1) 全站字體、外觀與 6 套配色怎麼做的</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
@@ -52,8 +52,8 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/Methodology/w-0143"><strong>AI 開發工具全域規則（Global Rules）放置路徑與個人設定範本</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog / Wiki 現代化改造：Obsidian SSOT、雙 Repo 單向同步與多語系自動管線</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev Vibe Coding 實戰：打造 M2EX-Mod-Factory 的 AI 協作架構</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding 實戰復盤：架構師立憲、優缺點與踩坑錄</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./vibe-coding-methodology"><strong>我的 Vibe Coding 踩坑與實戰整理：從寫出一堆看不懂的東西到勉強能用</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding 實戰復盤：架構師立憲、優缺點與踩坑錄</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./vibe-coding-methodology"><strong>我的 Vibe Coding 踩坑與實戰整理：從寫出一堆看不懂的東西到勉強能用</strong></a></li>
           {/* CATEGORY_RECENT_Dev_END */}
         </ul>
       </div>
