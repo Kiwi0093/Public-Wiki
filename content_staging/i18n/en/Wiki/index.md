@@ -76,14 +76,14 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_Games_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
-          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/w-0142"><strong>M2EX-Mod-Factory (4) kiwi_mod_v1_0 Spec &amp; M2EX x64 Playtest Pitfalls</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/w-0141"><strong>M2EX-Mod-Factory (3) DB-First Architecture, ROCSS Audit &amp; Acceptance Loop</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Games/PC/M2TW/w-0139"><strong>M2EX-Mod-Factory (2) Deployment &amp; Web Studio Guide</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Games/PC/M2TW/w-0138"><strong>M2EX-Mod-Factory (1) Concept &amp; Asset-Free Recipe Architecture</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0157"><strong>M2EX-Mod-Factory [Workflow 4] Visual Codex (unit_model_catalog)</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Overview/w-0156"><strong>M2EX-Mod-Factory [Overview 3] Atlas Packing, Texture Gates &amp; Asset Auto-Fill</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Overview/w-0155"><strong>M2EX-Mod-Factory [Overview 2] Atom Registry, GOLD Freeze Protocol &amp; mod_exporter Split</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0142"><strong>M2EX-Mod-Factory [Workflow 3] kiwi_mod v1.0→v1.0.1 Spec, Re-Arm &amp; Pitfalls</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0141"><strong>M2EX-Mod-Factory [Workflow 2] DB-First, ROCSS Audit &amp; Acceptance Loop</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0139"><strong>M2EX-Mod-Factory [Workflow 1] Deployment, Web Studio &amp; Blueprint Snapshots</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Overview/w-0138"><strong>M2EX-Mod-Factory [Overview 1] Concept, Architecture &amp; Asset-Free Recipes</strong></a></li>
           <li><code>2026-11-27</code> <a href="./Games/EmuDeck/w-0117"><strong>EmuDeck Installation and Cross-Platform Configuration (Windows / Linux)</strong></a></li>
-          <li><code>2026-11-27</code> <a href="./Games/PC/PathfinderWoTR/w-0112"><strong>\&quot;Pathfinder: Wrath of the Righteous\&quot; Lich Skeleton Companion Save Editing Guide</strong></a></li>
-          <li><code>2026-11-27</code> <a href="./Games/PC/Battletech/w-0107"><strong>BattleTech Mod Modification Overview and Implementation Workflow</strong></a></li>
-          <li><code>2026-09-01</code> <a href="./Games/PS2/BerwickSaga/w-0116"><strong>Berwick Saga PS2 Cheat &amp; Action Replay Codes (AR2 / RAW)</strong></a></li>
           {/* CATEGORY_RECENT_Games_END */}
         </ul>
       </div>

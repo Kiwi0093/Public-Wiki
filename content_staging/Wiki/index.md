@@ -72,14 +72,14 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_Games_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
-          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/w-0142"><strong>M2EX-Mod-Factory (4) kiwi_mod_v1_0 實戰規格與 M2EX x64 踩坑紀錄</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/w-0141"><strong>M2EX-Mod-Factory (3) DB-First 架構、ROCSS 健檢與實機驗收閉環</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Games/PC/M2TW/w-0139"><strong>M2EX-Mod-Factory (2) 安裝部署與 Web 工坊使用指南</strong></a></li>
-          <li><code>2026-12-17</code> <a href="./Games/PC/M2TW/w-0138"><strong>M2EX-Mod-Factory (1) 工具概念與無素材配方架構</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0157"><strong>M2EX-Mod-Factory [實戰 4] Visual Codex（unit_model_catalog）視覺圖鑑</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Overview/w-0156"><strong>M2EX-Mod-Factory [架構 3] 圖集打包、貼圖防呆閘門與兵牌／文本補齊</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Overview/w-0155"><strong>M2EX-Mod-Factory [架構 2] Atom Registry、GOLD 凍結協議與 mod_exporter 拆分</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0142"><strong>M2EX-Mod-Factory [實戰 3] kiwi_mod v1.0→v1.0.1 規格、Re-Arm 驗證與踩坑錄</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0141"><strong>M2EX-Mod-Factory [實戰 2] DB-First 架構、ROCSS 健檢與實機驗收閉環</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Workflow/w-0139"><strong>M2EX-Mod-Factory [實戰 1] 安裝部署、Web 工坊與心智圖快照</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./Games/PC/M2TW/Overview/w-0138"><strong>M2EX-Mod-Factory [架構 1] 工具概念、三層架構與無素材配方模式</strong></a></li>
           <li><code>2026-11-27</code> <a href="./Games/EmuDeck/w-0117"><strong>EmuDeck 安裝與跨平台配置 (Windows / Linux)</strong></a></li>
-          <li><code>2026-11-27</code> <a href="./Games/PC/PathfinderWoTR/w-0112"><strong>《Pathfinder: Wrath of the Righteous》巫妖骷髏夥伴存檔修改指南</strong></a></li>
-          <li><code>2026-11-27</code> <a href="./Games/PC/Battletech/w-0107"><strong>BattleTech Mod 修改總綱與實裝流程</strong></a></li>
-          <li><code>2026-09-01</code> <a href="./Games/PS2/BerwickSaga/w-0116"><strong>貝維克傳說（Berwick Saga）PS2 金手指與改造碼整理（AR2／RAW）</strong></a></li>
           {/* CATEGORY_RECENT_Games_END */}
         </ul>
       </div>
