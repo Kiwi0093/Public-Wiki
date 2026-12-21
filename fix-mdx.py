@@ -3,6 +3,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -255,9 +256,14 @@ def build_git_lastmod_map(base_dir):
             ],
             text=True,
             encoding="utf-8",
-            stderr=subprocess.DEVNULL,
+            stderr=subprocess.PIPE,
         )
-    except (subprocess.SubprocessError, FileNotFoundError):
+    except (subprocess.SubprocessError, FileNotFoundError) as exc:
+        detail = getattr(exc, "stderr", None) or str(exc)
+        print(
+            f"[WARN] Failed to read git last_update history for content_staging: {detail.strip()}",
+            file=sys.stderr,
+        )
         return {}
 
     lastmod = {}

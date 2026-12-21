@@ -84,3 +84,11 @@
 - **小步迭代、先確認再修改**：每次調整 workflow、Docusaurus 設定、CSS、Theme 或 `fix-mdx.py` 時，僅針對明確範圍修改，說明變更內容與影響，不做未經討論的大規模重構。
 - **改動必驗證**：任何修改 `docusaurus.config.js`、`sidebars.js`、`src/`、`fix-mdx.py`、`package.json` 或 `.github/workflows/` 的變更，提交前須驗證能順利編譯現有 `content_staging/` 內容，不因設定錯誤或 MDX 衝突導致建置中斷。
 - **依賴可控性**：套件版本應採明確版號與鎖檔管理，避免使用浮動標籤（如 `latest`）造成無法重現的 CI 建置失敗。
+
+---
+
+## 7. 全域規則適用例外註記
+
+本 Repo 屬於既有 Docusaurus 靜態站編譯引擎，與全域開發規範之對齊與豁免範圍如下：
+- **已落實**：`fix-mdx.py` 僅使用 Python 標準庫、禁止靜默吞錯、具備 `test_fix_mdx.py`（`unittest`）單元測試、`.gitignore` 排除 `.env` / `.env.*`。
+- **刻意豁免**：暫不拆分 `fix-mdx.py` 為獨立 L0/L1/L2 目錄、暫不建立專案內 `.venv`（無第三方 Python 套件）、暫不補建 `docs/{zh-TW,en}/` 與 `WHITEBOARD.md`／`SPEC.md`、暫不為 Docusaurus 既有 JSON/YAML（`package.json`、`renovate.json`、`i18n/**/*.json`、workflow）建立額外 CUE schema。
