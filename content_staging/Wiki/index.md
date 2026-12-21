@@ -23,14 +23,14 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/w-0140"><strong>kiwireich-ops (5) 目前使用現狀與節點納管盤點（2026-12）</strong></a></li>
-          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0128"><strong>kiwireich-ops (3) 無狀態 Ansible、Gitea Actions 與零信任金鑰輪換</strong></a></li>
-          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0127"><strong>kiwireich-ops (2) CLI 與零依賴 TUI 工具鏈</strong></a></li>
-          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0126"><strong>kiwireich-ops (1) 三層分離與跨混合雲私有雲控制平面架構</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0137"><strong>Docker - 輕量實用工具群：PairDrop、IT-Tools 與 Pingvin Share</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0136"><strong>Docker - UniFi Network Application：內網交換器與 AP 控制器</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0135"><strong>Docker - RomM：復古遊戲 ROM 庫與瀏覽器遊玩平台</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0134"><strong>Docker - Mealie：家庭食譜庫與採購清單管理</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus 改造 (8) sync.yml、deploy.yml 與 updateManifest.js 說明</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus 改造 (7) fix-mdx.py 轉換腳本程式說明</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus 改造 (6) 客製 .js 元件與設定檔重點說明</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus 改造 (5) custom.css 重點程式說明</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus 改造 (4) 怎麼自動發布、轉語法、管多語系</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0146"><strong>Docusaurus 改造 (3) Wiki 頁面的側邊欄、首頁卡片與回饋按鈕</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0145"><strong>Docusaurus 改造 (2) Blog 頁面的排版、卡片與時間軸</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0144"><strong>Docusaurus 改造 (1) 全站字體、外觀與 6 套配色怎麼做的</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
@@ -49,14 +49,11 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_Dev_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0147"><strong>Docusaurus 改造 (4) i18n、fix-mdx.py 單一轉換邊界與雙 Repo Workflow 管線</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0146"><strong>Docusaurus 改造 (3) Wiki 頁面 CSS 與特殊區塊（側邊欄／首頁卡片／回饋條／最近更新）</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0145"><strong>Docusaurus 改造 (2) Blog 頁面 CSS 與特殊區塊（列表／內文／Archive／Tags）</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0144"><strong>Docusaurus 改造 (1) 整體 CSS、字體策略與 6 套 Neovim 主題色盤</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/Methodology/w-0143"><strong>AI 開發工具全域規則（Global Rules）放置路徑與個人設定範本</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog / Wiki 現代化改造：Obsidian SSOT、雙 Repo 單向同步與多語系自動管線</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev Vibe Coding 實戰：打造 M2EX-Mod-Factory 的 AI 協作架構</strong></a></li>
           <li><code>2026-12-17</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding 實戰復盤：架構師立憲、優缺點與踩坑錄</strong></a></li>
+          <li><code>2026-12-17</code> <a href="./vibe-coding-methodology"><strong>我的 Vibe Coding 踩坑與實戰整理：從寫出一堆看不懂的東西到勉強能用</strong></a></li>
           {/* CATEGORY_RECENT_Dev_END */}
         </ul>
       </div>

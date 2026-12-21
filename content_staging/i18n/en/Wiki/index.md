@@ -27,14 +27,14 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/w-0140"><strong>kiwireich-ops (5) Current Production Status &amp; Fleet Inventory (2026-12)</strong></a></li>
-          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0128"><strong>kiwireich-ops (3) Stateless Ansible, Gitea Actions &amp; Zero-Trust Key Rotation</strong></a></li>
-          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0127"><strong>kiwireich-ops (2) CLI &amp; Zero-Dependency TUI Toolchain</strong></a></li>
-          <li><code>2026-12-14</code> <a href="./HomeLab/Automation/KiwireichOps/w-0126"><strong>kiwireich-ops (1) Three-Tier Separation &amp; Hybrid Private Cloud Control Plane</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0137"><strong>Docker - Lightweight Utilities: PairDrop, IT-Tools &amp; Pingvin Share</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0136"><strong>Docker - UniFi Network Application: Switch &amp; AP Controller</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0135"><strong>Docker - RomM: Retro Game ROM Library &amp; Browser Emulator</strong></a></li>
-          <li><code>2026-12-06</code> <a href="./HomeLab/Docker/Services/w-0134"><strong>Docker - Mealie: Family Recipe Manager &amp; Meal Planner</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus Setup (8) sync.yml, deploy.yml &amp; updateManifest.js Walkthrough</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus Setup (7) fix-mdx.py Conversion Script Walkthrough</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus Setup (6) Custom .js Components &amp; Config Walkthrough</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus Setup (5) custom.css Code Walkthrough</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus Setup (4) Auto-Publishing, Syntax Conversion &amp; Languages</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0146"><strong>Docusaurus Setup (3) Wiki Sidebar, Home Cards &amp; Feedback Button</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0145"><strong>Docusaurus Setup (2) Blog Layout, Cards &amp; Timeline</strong></a></li>
+          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0144"><strong>Docusaurus Setup (1) Fonts, Look &amp; 6 Theme Palettes</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
@@ -53,14 +53,11 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_Dev_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0147"><strong>Docusaurus Customization (4) i18n, fix-mdx.py Conversion Boundary &amp; Dual-Repo Workflow</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0146"><strong>Docusaurus Customization (3) Wiki CSS &amp; Special Sections (Sidebar / Home Cards / Feedback / Recent Updates)</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0145"><strong>Docusaurus Customization (2) Blog CSS &amp; Special Sections (List / Post / Archive / Tags)</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0144"><strong>Docusaurus Customization (1) Global CSS, Font Strategy &amp; 6 Neovim Palettes</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/Methodology/w-0143"><strong>Global Rules Paths for AI Coding Tools &amp; Personal Template</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/BlogWiki/w-0125"><strong>Blog &amp; Wiki Modernization: Obsidian SSOT, One-Way Dual-Repo Sync &amp; i18n Pipeline</strong></a></li>
           <li><code>2026-12-21</code> <a href="./Dev/VibeCoding/M2TW/w-0124"><strong>M2TW-Dev Vibe Coding: Building M2EX-Mod-Factory with AI Guardrails</strong></a></li>
           <li><code>2026-12-17</code> <a href="./Dev/VibeCoding/KiwireichOps/w-0123"><strong>kiwireich-ops Vibe Coding Retrospective: Pros, Cons &amp; Pitfalls</strong></a></li>
+          <li><code>2026-12-17</code> <a href="./vibe-coding-methodology"><strong>My Vibe Coding Notes: From Unreadable Black-Box Output to Something Actually Usable</strong></a></li>
           {/* CATEGORY_RECENT_Dev_END */}
         </ul>
       </div>
