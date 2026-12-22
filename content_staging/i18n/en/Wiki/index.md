@@ -27,14 +27,14 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab Architecture (4) Design Decisions (ADR), Backups &amp; Operations</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0162"><strong>HomeLab Architecture (3) Service &amp; Data Flow Topology</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab Architecture (2) Network &amp; Perimeter Security Topology</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0160"><strong>HomeLab Architecture (1) Physical &amp; Virtualization Topology</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) Slimming, Sparse VHD &amp; Docker Desktop-Free Sandbox</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Native Windows Floating Search Box (DIY PowerToys Replacement)</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Misc/w-0099"><strong>Disk Space Analysis and Management Guide (du / ncdu / duf / gdu)</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Editor/Vi/w-0093"><strong>Neovim and NvChad Installation, Configuration, and Keybinding Reference</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Docker/Core/w-0050"><strong>Docker Disk Space Sudden Surge Troubleshooting and Cleanup Guide</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/ArchLinux/w-0002"><strong>Arch-Based Pacman / Yay Practical Commands and Maintenance Tips</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0154"><strong>kiwireich-ops [After Install 1] Deployed Paths, Token Isolation &amp; Cache Layout</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0153"><strong>kiwireich-ops [Before Install 3] Layered CUE Contracts (schema/*.cue)</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
