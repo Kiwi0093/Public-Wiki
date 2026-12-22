@@ -23,14 +23,14 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) 瘦身、Sparse VHD 與免 Docker Desktop 容器環境</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Windows 原生懸浮搜尋框（公司電腦不能裝 PowerToys 只好自己刻）</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Misc/w-0099"><strong>磁碟空間分析與管理指南（du / ncdu / duf / gdu）</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Editor/Vi/w-0093"><strong>Neovim 與 NvChad 安裝、設定暨快速鍵對照</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Docker/Core/w-0050"><strong>Docker 磁碟空間暴增排查與清理指南</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/ArchLinux/w-0002"><strong>Arch 系 Pacman / Yay 實用指令與維護技巧</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0154"><strong>kiwireich-ops [安裝後 1] 安裝落地路徑、Token 隔離與快取配置</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0153"><strong>kiwireich-ops [安裝前 3] CUE 分層契約（schema/*.cue）與資料不變量</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [安裝前 2] Repo 目錄結構與 engine/ 編譯蒸餾引擎</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus 改造 (8) sync.yml、deploy.yml 與 updateManifest.js 說明</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus 改造 (7) fix-mdx.py 轉換腳本程式說明</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus 改造 (6) 客製 .js 元件與設定檔重點說明</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus 改造 (5) custom.css 重點程式說明</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus 改造 (4) 怎麼自動發布、轉語法、管多語系</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>

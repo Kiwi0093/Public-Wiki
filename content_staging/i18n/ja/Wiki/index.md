@@ -27,14 +27,14 @@ description: "HomeLab インフラ、Dev 開発ノート、Games メモをまと
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最近の更新</strong></small></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) スリム化・Sparse VHD・Docker Desktop 不要環境</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Windows 純正フローティング検索ボックス（PowerToys 禁止環境の自作ランチャー）</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Misc/w-0099"><strong>ディスク容量の分析・管理ガイド（du / ncdu / duf / gdu）</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Editor/Vi/w-0093"><strong>Neovim と NvChad のインストール・設定およびショートカットキー対照</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Docker/Core/w-0050"><strong>Docker ディスク容量急増の切り分けとクリーンアップガイド</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/ArchLinux/w-0002"><strong>Arch 系 Pacman / Yay 実用コマンドとメンテナンス術</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0154"><strong>kiwireich-ops [インストール後 1] 配置パス・Token 隔離・キャッシュ構成</strong></a></li>
           <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0153"><strong>kiwireich-ops [インストール前 3] CUE 階層契約（schema/*.cue）</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [インストール前 2] Repo 構造と engine/ コンパイル・蒸留エンジン</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0151"><strong>Docusaurus 改修 (8) sync.yml・deploy.yml・updateManifest.js 解説</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0150"><strong>Docusaurus 改修 (7) fix-mdx.py 変換スクリプト解説</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0149"><strong>Docusaurus 改修 (6) カスタム .js と設定ファイルのコード解説</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0148"><strong>Docusaurus 改修 (5) custom.css のコード解説</strong></a></li>
-          <li><code>2026-12-21</code> <a href="./HomeLab/Network/Docusaurus/w-0147"><strong>Docusaurus 改修 (4) 自動公開・変換スクリプト・多言語管理</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
