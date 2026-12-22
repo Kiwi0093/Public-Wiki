@@ -33,8 +33,8 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
           <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0160"><strong>HomeLab Architecture (1) Physical &amp; Virtualization Topology</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) Slimming, Sparse VHD &amp; Docker Desktop-Free Sandbox</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Native Windows Floating Search Box (DIY PowerToys Replacement)</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Misc/w-0099"><strong>Disk Space Analysis and Management Guide (du / ncdu / duf / gdu)</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Editor/Vi/w-0093"><strong>Neovim and NvChad Installation, Configuration, and Keybinding Reference</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [Before Install 2] Repo Layout &amp; engine/ Compiler/Distiller</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0140"><strong>kiwireich-ops [After Install 4] Current 13-Node Fleet Status (2026-12)</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>

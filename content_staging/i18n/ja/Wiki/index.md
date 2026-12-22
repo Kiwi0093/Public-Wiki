@@ -33,8 +33,8 @@ description: "HomeLab インフラ、Dev 開発ノート、Games メモをまと
           <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0160"><strong>HomeLab アーキテクチャ (1) 物理・仮想化トポロジ</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) スリム化・Sparse VHD・Docker Desktop 不要環境</strong></a></li>
           <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Windows 純正フローティング検索ボックス（PowerToys 禁止環境の自作ランチャー）</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Misc/w-0099"><strong>ディスク容量の分析・管理ガイド（du / ncdu / duf / gdu）</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Tools/Editor/Vi/w-0093"><strong>Neovim と NvChad のインストール・設定およびショートカットキー対照</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [インストール前 2] Repo 構造と engine/ コンパイル・蒸留エンジン</strong></a></li>
+          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0140"><strong>kiwireich-ops [インストール後 4] 現行 13 ノード管理棚卸しと運用現況（2026-12）</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
