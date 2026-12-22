@@ -955,3 +955,44 @@ a[href*="#more"] {
   background: var(--kiwi-card-hover-bg);
   color: var(--kiwi-primary) !important;
 }
+
+/* ============================================================
+   SECTION 6: Mermaid Dark Mode (Bright lines, arrows & labels)
+   ============================================================ */
+[data-theme='dark'] .docusaurus-mermaid-container .flowchart-link,
+[data-theme='dark'] .docusaurus-mermaid-container .edgePath .path,
+[data-theme='dark'] .docusaurus-mermaid-container .edgePaths path,
+[data-theme='dark'] .docusaurus-mermaid-container .transition,
+[data-theme='dark'] .docusaurus-mermaid-container .relation,
+[data-theme='dark'] .docusaurus-mermaid-container .messageLine0,
+[data-theme='dark'] .docusaurus-mermaid-container .messageLine1 {
+  stroke: var(--kiwi-text) !important;
+  stroke-width: 1.8px !important;
+}
+
+[data-theme='dark'] .docusaurus-mermaid-container marker path,
+[data-theme='dark'] .docusaurus-mermaid-container .arrowheadPath,
+[data-theme='dark'] .docusaurus-mermaid-container .marker {
+  fill: var(--kiwi-text) !important;
+  stroke: var(--kiwi-text) !important;
+}
+
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel,
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel rect,
+[data-theme='dark'] .docusaurus-mermaid-container .labelBkg {
+  background-color: var(--kiwi-surface) !important;
+  fill: var(--kiwi-surface) !important;
+  color: var(--kiwi-text) !important;
+}
+
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel p,
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel span,
+[data-theme='dark'] .docusaurus-mermaid-container .messageText {
+  color: var(--kiwi-text) !important;
+  fill: var(--kiwi-text) !important;
+}
+
+[data-theme='dark'] .docusaurus-mermaid-container .cluster rect {
+  stroke: var(--kiwi-primary) !important;
+  stroke-opacity: 0.55;
+}

@@ -185,7 +185,7 @@ const config = {
       copyright: `Copyright © ${new Date().getFullYear()} Kiwireich. Built with Docusaurus.`,
     },
     mermaid: {
-      theme: { light: 'neutral', dark: 'forest' },
+      theme: { light: 'neutral', dark: 'dark' },
     },
     prism: {
       theme: prismThemes.oneLight,
