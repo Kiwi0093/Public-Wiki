@@ -23,14 +23,14 @@ description: "這是 Kiwi 的個人知識庫，收錄 HomeLab 基礎架構、Dev
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最新更新</strong></small></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab 架構 (4) 設計決策（ADR）、備份與維運策略</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0162"><strong>HomeLab 架構 (3) 服務與資料流拓撲</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab 架構 (2) 網路與邊界安全拓撲</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0160"><strong>HomeLab 架構 (1) 物理與虛擬化拓撲</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) 瘦身、Sparse VHD 與免 Docker Desktop 容器環境</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Windows 原生懸浮搜尋框（公司電腦不能裝 PowerToys 只好自己刻）</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [安裝前 2] Repo 目錄結構與 engine/ 編譯蒸餾引擎</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0140"><strong>kiwireich-ops [安裝後 4] 現行全網 13 節點納管盤點與運作現狀（2026-12）</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/System/w-0165"><strong>FreeBSD Gateway 內網服務：Dnsmasq（DHCP / 廣告封鎖 / iVentoy PXE / KMS SRV）與 mDNS Repeater</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0164"><strong>FreeBSD Gateway 主動防禦（CrowdSec + SSHGuard + 定期黑名單）與 TCP BBR 效能調優</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab 架構 (4) 設計決策（ADR）、備份與維運策略</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab 架構 (2) 網路與邊界安全拓撲</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Core/w-0130"><strong>Docker Compose 跨節點自動更新與 Volume 備份還原腳本</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0121"><strong>FreeBSD PF 與 dnctl（Dummynet）流量控制實戰設定</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Tools/SSH/w-0097"><strong>SSH 金鑰認證與連線設定基礎</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Services/w-0052"><strong>Docker - vlmcsd：本地 KMS 服務架設與授權趨勢分析</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>

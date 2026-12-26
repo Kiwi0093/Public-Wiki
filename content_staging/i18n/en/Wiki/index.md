@@ -27,14 +27,14 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab Architecture (4) Design Decisions (ADR), Backups &amp; Operations</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0162"><strong>HomeLab Architecture (3) Service &amp; Data Flow Topology</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab Architecture (2) Network &amp; Perimeter Security Topology</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Architecture/w-0160"><strong>HomeLab Architecture (1) Physical &amp; Virtualization Topology</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Linux/WSL/w-0159"><strong>WSL 2 (Arch Linux) Slimming, Sparse VHD &amp; Docker Desktop-Free Sandbox</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Windows/w-0158"><strong>Native Windows Floating Search Box (DIY PowerToys Replacement)</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0152"><strong>kiwireich-ops [Before Install 2] Repo Layout &amp; engine/ Compiler/Distiller</strong></a></li>
-          <li><code>2026-12-22</code> <a href="./HomeLab/Automation/KiwireichOps/AfterInstall/w-0140"><strong>kiwireich-ops [After Install 4] Current 13-Node Fleet Status (2026-12)</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/System/w-0165"><strong>FreeBSD Gateway LAN Services: Dnsmasq (DHCP / Adblock / iVentoy PXE / KMS SRV) &amp; mDNS Repeater</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0164"><strong>FreeBSD Gateway Active Defense (CrowdSec + SSHGuard + Scheduled Blocklist) &amp; TCP BBR Tuning</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab Architecture (4) Design Decisions (ADR), Backups &amp; Operations</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab Architecture (2) Network &amp; Perimeter Security Topology</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Core/w-0130"><strong>Docker Compose Multi-Node Auto-Update &amp; Volume Backup/Restore</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0121"><strong>FreeBSD PF and dnctl (Dummynet) Traffic Shaping Guide</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Tools/SSH/w-0097"><strong>SSH Key Authentication and Connection Settings Basics</strong></a></li>
+          <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Services/w-0052"><strong>vlmcsd Local KMS Service Setup and Authorization Trends Analysis</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
