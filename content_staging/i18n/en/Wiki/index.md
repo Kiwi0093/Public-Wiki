@@ -27,14 +27,14 @@ description: "Kiwi's personal knowledge base covering HomeLab architecture, Dev 
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>Recently Updated</strong></small></li>
+          <li><code>2026-12-28</code> <a href="./HomeLab/Linux/ArchLinux/w-0166"><strong>Running Antigravity Remote Control (agy) as a Persistent Service on Arch Linux</strong></a></li>
+          <li><code>2026-12-28</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0129"><strong>kiwireich-ops [Before Install 4] Sandbox Testing (kiwi-test), Extensions &amp; OpenLabOps</strong></a></li>
+          <li><code>2026-12-28</code> <a href="./HomeLab/Docker/Core/w-0048"><strong>Complete Setup Guide for Docker Engine and Docker Compose</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/System/w-0165"><strong>FreeBSD Gateway LAN Services: Dnsmasq (DHCP / Adblock / iVentoy PXE / KMS SRV) &amp; mDNS Repeater</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0164"><strong>FreeBSD Gateway Active Defense (CrowdSec + SSHGuard + Scheduled Blocklist) &amp; TCP BBR Tuning</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab Architecture (4) Design Decisions (ADR), Backups &amp; Operations</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab Architecture (2) Network &amp; Perimeter Security Topology</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Core/w-0130"><strong>Docker Compose Multi-Node Auto-Update &amp; Volume Backup/Restore</strong></a></li>
-          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0121"><strong>FreeBSD PF and dnctl (Dummynet) Traffic Shaping Guide</strong></a></li>
-          <li><code>2026-12-26</code> <a href="./HomeLab/Tools/SSH/w-0097"><strong>SSH Key Authentication and Connection Settings Basics</strong></a></li>
-          <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Services/w-0052"><strong>vlmcsd Local KMS Service Setup and Authorization Trends Analysis</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>

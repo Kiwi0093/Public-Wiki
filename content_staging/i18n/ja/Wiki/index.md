@@ -27,14 +27,14 @@ description: "HomeLab インフラ、Dev 開発ノート、Games メモをまと
         <ul style={{ paddingLeft: '1.2rem', marginBottom: 0 }}>
           {/* CATEGORY_RECENT_HomeLab_START */}
           <li style={{ listStyle: 'none', marginLeft: '-1.2rem', marginBottom: '0.4rem' }}><small><strong>最近の更新</strong></small></li>
+          <li><code>2026-12-28</code> <a href="./HomeLab/Linux/ArchLinux/w-0166"><strong>Arch Linux で Antigravity Remote Control（agy）を常駐サービス化する設定</strong></a></li>
+          <li><code>2026-12-28</code> <a href="./HomeLab/Automation/KiwireichOps/BeforeInstall/w-0129"><strong>kiwireich-ops [インストール前 4] サンドボックス検証（kiwi-test）・拡張・OpenLabOps 蒸留</strong></a></li>
+          <li><code>2026-12-28</code> <a href="./HomeLab/Docker/Core/w-0048"><strong>Docker Engine と Docker Compose の完全セットアップガイド</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/System/w-0165"><strong>FreeBSD Gateway LAN サービス：Dnsmasq（DHCP / 広告ブロック / iVentoy PXE / KMS SRV）＆ mDNS Repeater</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0164"><strong>FreeBSD Gateway 能動的防御（CrowdSec + SSHGuard + 定期ブロックリスト）＆ TCP BBR チューニング</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0163"><strong>HomeLab アーキテクチャ (4) 設計判断（ADR）・バックアップ・運用戦略</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/Architecture/w-0161"><strong>HomeLab アーキテクチャ (2) ネットワーク・境界セキュリティトポロジ</strong></a></li>
           <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Core/w-0130"><strong>Docker Compose 複数ノード自動更新・Volume バックアップ／復元スクリプト</strong></a></li>
-          <li><code>2026-12-26</code> <a href="./HomeLab/FreeBSD/Firewall/w-0121"><strong>FreeBSD PF と dnctl（Dummynet）による帯域制御設定ガイド</strong></a></li>
-          <li><code>2026-12-26</code> <a href="./HomeLab/Tools/SSH/w-0097"><strong>SSH 鍵認証と接続設定の基礎</strong></a></li>
-          <li><code>2026-12-26</code> <a href="./HomeLab/Docker/Services/w-0052"><strong>Docker - vlmcsd：ローカル KMS サービス構築とライセンス動向分析</strong></a></li>
           {/* CATEGORY_RECENT_HomeLab_END */}
         </ul>
       </div>
